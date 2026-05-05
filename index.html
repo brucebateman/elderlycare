@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Who Will Care? — Physical AI & Elderly Care in Asia 2030</title>
+<meta name="description" content="A policy and startup intelligence brief on the convergence of demographic collapse and Physical AI in East Asia. Built for decision-makers who need to act now.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=IBM+Plex+Mono:wght@400;500;600&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-inner">
+    <div class="nav-brand">THE LONGEVITY BRIEF</div>
+    <ul class="nav-links">
+      <li><a href="#crisis">The Crisis</a></li>
+      <li><a href="#immigration">Immigration</a></li>
+      <li><a href="#robots">Robot Ecosystem</a></li>
+      <li><a href="#vision2030">2030 Vision</a></li>
+      <li><a href="#market">Market</a></li>
+      <li><a href="#action">Act Now</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">A Policy & Startup Intelligence Brief · East Asia · 2026–2035</div>
+    <h1 class="hero-title">
+      <span class="line1">Who Will</span>
+      <span class="line2">Take Care</span>
+      <span class="line3">of You<br>When You're<br><em>Old?</em></span>
+    </h1>
+    <div class="hero-subtitle">Asia's birth rates have collapsed. Immigration cannot fill the gap. A new generation of Physical AI is the only answer that scales.</div>
+    <div class="hero-stats">
+      <div class="hstat">
+        <div class="hstat-num" data-target="0.72" data-decimals="2" data-prefix="" data-suffix="">0.72</div>
+        <div class="hstat-label">South Korea TFR 2023<br><span>lowest ever recorded</span></div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-num" data-target="690000" data-decimals="0" data-prefix="" data-suffix="+">0</div>
+        <div class="hstat-label">Japan's care worker<br><span>shortfall by 2040</span></div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-num" data-target="41.6" data-decimals="1" data-prefix="$" data-suffix="B">$0B</div>
+        <div class="hstat-label">Asia-Pacific Physical AI<br><span>elderly care TAM by 2035</span></div>
+      </div>
+    </div>
+    <a href="#crisis" class="hero-cta">Read the Brief ↓</a>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- SECTION INTRO BAND -->
+<div class="band band-amber">
+  <div class="band-inner">
+    <span>Three countries. One demographic cliff. No enough human caregivers. The window to deploy Physical AI is now.</span>
+  </div>
+</div>
+
+<!-- THE CRISIS -->
+<section id="crisis" class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">01</div>
+      <h2 class="section-title">The Demographic<br>Emergency</h2>
+      <p class="section-lead">Taiwan, Japan, and South Korea are collapsing in population at rates no policy has reversed. The care workforce of 2035 simply does not exist.</p>
+    </div>
+
+    <div class="tfr-table-wrap reveal">
+      <div class="table-title">Total Fertility Rate by Country — The Collapse in Numbers</div>
+      <div class="tfr-bar-chart" id="tfrChart">
+        <!-- Rendered by JS -->
+      </div>
+      <div class="table-note">Replacement rate = 2.1. Every country below this line is losing population. Sources: UN DESA, national statistics bureaus.</div>
+    </div>
+
+    <div class="cards-3 reveal">
+      <div class="country-card card-tw">
+        <div class="cc-flag">🇹🇼</div>
+        <div class="cc-name">Taiwan</div>
+        <div class="cc-tfr">0.87</div>
+        <div class="cc-label">TFR 2023 — Lowest ever for any country over 1M population</div>
+        <div class="cc-facts">
+          <div class="cc-fact"><span class="mono">1984</span> Fell below replacement</div>
+          <div class="cc-fact"><span class="mono">60–75 m²</span> Avg new apartment</div>
+          <div class="cc-fact"><span class="mono">16×</span> Price-to-income ratio, Taipei</div>
+          <div class="cc-fact"><span class="mono">275,000</span> Migrant caregivers (2024)</div>
+        </div>
+      </div>
+      <div class="country-card card-jp">
+        <div class="cc-flag">🇯🇵</div>
+        <div class="cc-name">Japan</div>
+        <div class="cc-tfr">1.20</div>
+        <div class="cc-label">TFR 2023 — 5th consecutive decline. Pop. shrinking since 2008.</div>
+        <div class="cc-facts">
+          <div class="cc-fact"><span class="mono">1974</span> Fell below replacement</div>
+          <div class="cc-fact"><span class="mono">34 m²</span> Avg Tokyo rental apt</div>
+          <div class="cc-fact"><span class="mono">48</span> Elderly per 100 workers now</div>
+          <div class="cc-fact"><span class="mono">690K+</span> Care worker gap by 2040</div>
+        </div>
+      </div>
+      <div class="country-card card-kr">
+        <div class="cc-flag">🇰🇷</div>
+        <div class="cc-name">South Korea</div>
+        <div class="cc-tfr">0.72</div>
+        <div class="cc-label">TFR 2023 — Lowest of any major economy in recorded history.</div>
+        <div class="cc-facts">
+          <div class="cc-fact"><span class="mono">1984</span> Fell below replacement</div>
+          <div class="cc-fact"><span class="mono">19×</span> Price-to-income ratio, Seoul</div>
+          <div class="cc-fact"><span class="mono">$1,200/mo</span> Avg private tutoring per child</div>
+          <div class="cc-fact"><span class="mono">440K+</span> Care worker gap by 2035</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dependency-section reveal">
+      <h3 class="subsection-title">The Dependency Ratio Cliff</h3>
+      <p class="subsection-body">The old-age dependency ratio measures how many elderly people (65+) exist per 100 working-age adults. When this exceeds 40, the tax base required to fund public elder care begins to compress unsustainably. Japan has already crossed this threshold. Taiwan and Korea will cross it before 2030.</p>
+      <div class="dep-bars" id="depBars">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <div class="pull-quote reveal">
+      <blockquote>"Japan alone faces a care worker shortfall that no realistic combination of domestic workforce expansion, immigration, or productivity improvement can fill. This is the fundamental market opening for Physical AI."</blockquote>
+      <cite>— Physical AI &amp; Elderly Care in Asia, Omdia 2026</cite>
+    </div>
+
+    <div class="crisis-context reveal">
+      <h3 class="subsection-title">Why Pro-Natalist Policies Have Failed</h3>
+      <div class="context-grid">
+        <div class="context-item">
+          <div class="context-icon">💰</div>
+          <div class="context-text">
+            <strong>$200 Billion Spent</strong>
+            South Korea has spent an estimated USD 200 billion on pro-natalist policies since 2006 — the most expensive per-capita fertility program in history. The TFR has continued to fall.
+          </div>
+        </div>
+        <div class="context-item">
+          <div class="context-icon">🏠</div>
+          <div class="context-text">
+            <strong>Housing Is the Core Driver</strong>
+            Seoul's price-to-income ratio for a median apartment reached 19.3x in 2022. Young couples cannot afford to form families. Cash bonuses do not change this calculus.
+          </div>
+        </div>
+        <div class="context-item">
+          <div class="context-icon">📚</div>
+          <div class="context-text">
+            <strong>The Education Trap</strong>
+            Korean families spend avg. $1,200/month per child on private tutoring. The rational response is fewer children. Cultural change outpaces policy change by decades.
+          </div>
+        </div>
+        <div class="context-item">
+          <div class="context-icon">👩‍💼</div>
+          <div class="context-text">
+            <strong>The Workplace-Childcare Gap</strong>
+            Women now exceed men in university graduation rates across all three countries, but the workplace infrastructure for working mothers lags by a generation.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMMIGRATION -->
+<section id="immigration" class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">02</div>
+      <h2 class="section-title">Why Immigration<br>Cannot Save Us</h2>
+      <p class="section-lead">The arithmetic is unforgiving. Even tripling immigration intake cannot close a shortfall measured in hundreds of thousands of skilled care workers.</p>
+    </div>
+
+    <div class="imm-comparison reveal">
+      <div class="imm-card">
+        <div class="imm-country">🇯🇵 Japan</div>
+        <div class="imm-program">Specified Skilled Worker (SSW) Visa</div>
+        <div class="imm-data">
+          <div class="imm-row"><span>Annual target (all sectors)</span><span class="mono">340,000</span></div>
+          <div class="imm-row"><span>Achieved by 2024</span><span class="mono">~200,000</span></div>
+          <div class="imm-row"><span>Care sector EPA workers placed (2008–2023)</span><span class="mono">&lt;6,000</span></div>
+          <div class="imm-row"><span>Care worker shortfall by 2040</span><span class="mono amber">690,000+</span></div>
+        </div>
+        <div class="imm-verdict">EPA language exams require JLPT N2–N3 fluency. This alone reduces the effective applicant pool to near zero.</div>
+      </div>
+      <div class="imm-card">
+        <div class="imm-country">🇰🇷 South Korea</div>
+        <div class="imm-program">Employment Permit System (EPS)</div>
+        <div class="imm-data">
+          <div class="imm-row"><span>Annual quota (all sectors)</span><span class="mono">50K–110K</span></div>
+          <div class="imm-row"><span>Design intention</span><span class="mono">Circular only</span></div>
+          <div class="imm-row"><span>Path to permanent residency?</span><span class="mono amber">No</span></div>
+          <div class="imm-row"><span>Care worker gap by 2035</span><span class="mono amber">440,000+</span></div>
+        </div>
+        <div class="imm-verdict">Korea would need 200,000–300,000 net immigrants annually just to stabilize its working-age population. Current intake: ~100,000 gross across all sectors.</div>
+      </div>
+      <div class="imm-card">
+        <div class="imm-country">🇹🇼 Taiwan</div>
+        <div class="imm-program">Foreign Domestic Caregiver System</div>
+        <div class="imm-data">
+          <div class="imm-row"><span>Migrant caregivers (2024)</span><span class="mono">~275,000</span></div>
+          <div class="imm-row"><span>% from Indonesia</span><span class="mono">~65%</span></div>
+          <div class="imm-row"><span>% of 2030 demand met</span><span class="mono amber">~15%</span></div>
+          <div class="imm-row"><span>Hours worked per day (typical)</span><span class="mono">16+</span></div>
+        </div>
+        <div class="imm-verdict">Taiwan's program is the most pragmatic — but Indonesia and the Philippines are themselves aging. Supply is plateauing before demand peaks.</div>
+      </div>
+    </div>
+
+    <div class="math-box reveal">
+      <div class="math-title">The Immigration Math</div>
+      <div class="math-content">
+        <p>To replace Japan's projected 690,000-person care worker shortfall through immigration alone would require recruiting and training a workforce equivalent to the entire population of <strong>Seattle</strong> — in care-specific skills, Japanese language, and cultural competence — over 15 years. This has never been achieved anywhere in human history for a single occupational category.</p>
+        <p>Immigration is necessary and valuable. It is simply insufficient at the scales the demographic arithmetic requires. Physical AI is not an alternative to immigration — it is the only solution that can operate at demographic scale.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROBOT ECOSYSTEM -->
+<section id="robots" class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">03</div>
+      <h2 class="section-title">The Robot<br>Ecosystem Today</h2>
+      <p class="section-lead">Six categories of Physical AI are converging toward a single care platform. Each has its own maturity curve, AI stack, and deployment timeline.</p>
+    </div>
+
+    <div class="maturity-legend reveal">
+      <div class="ml-item"><span class="dot dot-deployed"></span>Deployed at Scale</div>
+      <div class="ml-item"><span class="dot dot-commercial"></span>Early Commercial</div>
+      <div class="ml-item"><span class="dot dot-pilot"></span>Pilot Stage</div>
+      <div class="ml-item"><span class="dot dot-research"></span>Research / Pre-commercial</div>
+    </div>
+
+    <div class="robot-grid reveal">
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">🧹</div>
+          <div class="robot-meta">
+            <div class="robot-name">Cleaning &amp; Sanitation</div>
+            <div class="robot-maturity"><span class="dot dot-deployed"></span>Deployed at Scale</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>iRobot, Roborock, and UVD Robots have proven consumer acceptance at mass-market price points. UV-C disinfection robots reduce hospital-acquired infection rates measurably — clinically significant in elder care.</p>
+          <div class="robot-tech">
+            <div class="tech-tag">LiDAR SLAM</div>
+            <div class="tech-tag">RGB-D Vision</div>
+            <div class="tech-tag">Edge AI</div>
+          </div>
+          <div class="robot-relevance">In Japan, 15%+ of households already own a floor robot. For immuno-compromised elderly living alone, this is a health intervention, not a gadget.</div>
+        </div>
+      </div>
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">🍱</div>
+          <div class="robot-meta">
+            <div class="robot-name">Cooking &amp; Nutrition</div>
+            <div class="robot-maturity"><span class="dot dot-pilot"></span>Pilot Stage</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>Professional kitchen robots (Miso Robotics, Suzumo, Connected Robotics) are deployed in Japan's convenience store chains. Domestic cooking robots for medically compliant meal prep remain unsolved.</p>
+          <div class="robot-tech">
+            <div class="tech-tag">6-DoF Arms</div>
+            <div class="tech-tag">Force-Torque Sensing</div>
+            <div class="tech-tag">Food Vision AI</div>
+          </div>
+          <div class="robot-relevance">The "long tail problem" — infinite variability of ingredients, textures, vessels — is the core unsolved challenge. LLM-based task planning + better manipulation is the path.</div>
+        </div>
+      </div>
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">🦾</div>
+          <div class="robot-meta">
+            <div class="robot-name">Mobility &amp; Physical Assist</div>
+            <div class="robot-maturity"><span class="dot dot-pilot"></span>Pilot Stage</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>Cyberdyne's HAL exoskeleton is approved in Japan and Germany, used in 260+ institutions for neurological rehab. ROBEAR (RIKEN) demonstrated patient lifting but hasn't reached commercial deployment.</p>
+          <div class="robot-tech">
+            <div class="tech-tag">Pneumatic Actuators</div>
+            <div class="tech-tag">Bio-signal Detection</div>
+            <div class="tech-tag">Soft Robotics</div>
+          </div>
+          <div class="robot-relevance">Lifting a fallen person remains unsolved at consumer price points. This is the highest-urgency, hardest-to-solve problem in elder care robotics.</div>
+        </div>
+      </div>
+
+      <div class="robot-card robot-card-highlight">
+        <div class="robot-header">
+          <div class="robot-icon">🔍</div>
+          <div class="robot-meta">
+            <div class="robot-name">Monitoring &amp; Safety</div>
+            <div class="robot-maturity"><span class="dot dot-deployed"></span>Deployed at Scale</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>SECOM monitors 500,000+ elderly households in Japan. Fall detection accuracy exceeds 95% in controlled environments. mmWave radar monitors without cameras — privacy-preserving for Asian markets.</p>
+          <div class="robot-tech">
+            <div class="tech-tag">mmWave Radar</div>
+            <div class="tech-tag">Anomaly Detection AI</div>
+            <div class="tech-tag">Geofencing</div>
+          </div>
+          <div class="robot-relevance">30%+ of solo-elderly falls result in remaining on the floor for 1+ hour. Detection is solved. Safe autonomous response is the frontier.</div>
+        </div>
+      </div>
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">🤝</div>
+          <div class="robot-meta">
+            <div class="robot-name">Companion &amp; Emotional AI</div>
+            <div class="robot-maturity"><span class="dot dot-commercial"></span>Early Commercial</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>PARO is clinically validated, certified as a medical device in Europe, deployed in 6,000+ facilities. ElliQ uses LLM conversation to maintain daily dialogue — reduces reported loneliness scores measurably.</p>
+          <div class="robot-tech">
+            <div class="tech-tag">LLM Conversation</div>
+            <div class="tech-tag">Emotion Recognition</div>
+            <div class="tech-tag">Long-term Memory</div>
+          </div>
+          <div class="robot-relevance">Loneliness has mortality risk equivalent to smoking 15 cigarettes/day. This is not a wellness gadget — it is a clinical intervention with proven outcomes.</div>
+        </div>
+      </div>
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">📡</div>
+          <div class="robot-meta">
+            <div class="robot-name">Telepresence &amp; Family</div>
+            <div class="robot-maturity"><span class="dot dot-commercial"></span>Early Commercial</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>Double Robotics, OhmniLabs, Temi. Mobile telepresence bridges distance between adult children who've migrated to cities and elderly parents in their hometown — critical for Asia's urbanization pattern.</p>
+          <div class="robot-tech">
+            <div class="tech-tag">Autonomous Nav</div>
+            <div class="tech-tag">HD Video</div>
+            <div class="tech-tag">Remote Presence</div>
+          </div>
+          <div class="robot-relevance">This category merges into multi-function platforms. The 'screen-on-wheels' of today becomes the companion-and-care-robot of 2030.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="converge-block reveal">
+      <h3 class="subsection-title">The Convergence Vision: Home as Edge Server</h3>
+      <p class="subsection-body">The logical destination is not six separate robots — it is one converged platform operating within an intelligent ambient environment. The home itself becomes an edge server: every sensor, appliance, and communication device coordinated by local AI to support the elderly resident continuously.</p>
+      <div class="home-diagram">
+        <div class="home-center">
+          <div class="home-icon">🏠</div>
+          <div class="home-label">AI-Coordinated<br>Edge Environment</div>
+        </div>
+        <div class="home-spokes">
+          <div class="spoke"><div class="spoke-icon">🤖</div><div class="spoke-label">Humanoid Robot</div></div>
+          <div class="spoke"><div class="spoke-icon">📊</div><div class="spoke-label">Health Monitoring</div></div>
+          <div class="spoke"><div class="spoke-icon">💊</div><div class="spoke-label">Medication Mgmt</div></div>
+          <div class="spoke"><div class="spoke-icon">👨‍👩‍👧</div><div class="spoke-label">Family Portal</div></div>
+          <div class="spoke"><div class="spoke-icon">🛒</div><div class="spoke-label">Shopping & Errands</div></div>
+          <div class="spoke"><div class="spoke-icon">🏥</div><div class="spoke-label">Telehealth Link</div></div>
+          <div class="spoke"><div class="spoke-icon">🛡️</div><div class="spoke-label">Safety Alerts</div></div>
+          <div class="spoke"><div class="spoke-icon">🧠</div><div class="spoke-label">Dementia Support</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2030 VISION -->
+<section id="vision2030" class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">04</div>
+      <h2 class="section-title">The 2030<br>Vision</h2>
+      <p class="section-lead">What does an elderly person's day look like in 2030, assisted by Physical AI? And what needs to be true for that to happen?</p>
+    </div>
+
+    <div class="day-in-life reveal">
+      <div class="dil-header">A Day in the Life: Taipei, 2030</div>
+      <div class="dil-subtitle">Mrs. Chen, 81, living alone in a 65 m² apartment. Mild hypertension. Early-stage memory concerns.</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-time">06:45</div>
+          <div class="tl-content">
+            <div class="tl-title">Gentle Wake &amp; Vitals</div>
+            <div class="tl-body">Ambient sensors detect Mrs. Chen waking from her pattern of movement. The room brightens gradually. The companion unit greets her by name, notes her blood pressure and SpO2 overnight trend, and reminds her that her daughter will call this evening.</div>
+            <div class="tl-tech">mmWave radar · Continuous health AI · Long-term memory</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">07:30</div>
+          <div class="tl-content">
+            <div class="tl-title">Breakfast &amp; Medication</div>
+            <div class="tl-body">The compact kitchen assistant has prepared congee with the dietary parameters set by her cardiologist — low sodium, adjusted for her latest lab results synced from the clinic. The medication dispenser confirms her morning pills. She confirms verbally.</div>
+            <div class="tl-tech">Diet AI · EHR integration · Biometric verification</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">09:15</div>
+          <div class="tl-content">
+            <div class="tl-title">Morning Movement</div>
+            <div class="tl-body">The mobile platform guides Mrs. Chen through a physio-designed seated exercise routine, watching her range of motion with computer vision and noting that her left shoulder mobility has improved 8% since last month. It sends a brief update to her physiotherapist.</div>
+            <div class="tl-tech">Pose estimation AI · Telehealth integration · Progress tracking</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">14:00</div>
+          <div class="tl-content">
+            <div class="tl-title">The Unplanned Moment</div>
+            <div class="tl-body">Mrs. Chen slips in the bathroom. mmWave radar detects the fall pattern in under 300ms. The companion robot moves to the bathroom doorway. She's alert — the robot offers a stabilizing arm and guides her to a seated position on the floor, then to the bath chair, assessing for injury indicators. It alerts her daughter with a video summary. No ambulance needed.</div>
+            <div class="tl-tech">Fall detection · Payload-capable mobile arm · Injury assessment AI · Family alert</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">17:30</div>
+          <div class="tl-content">
+            <div class="tl-title">Family Call &amp; Evening</div>
+            <div class="tl-body">Her daughter's face fills the companion screen. They talk for 40 minutes. Afterward, Mrs. Chen tells the robot she's feeling anxious about the fall. It acknowledges this directly, revisits the incident factually, and schedules a brief check-in with her community nurse for tomorrow morning.</div>
+            <div class="tl-tech">Telepresence · Emotional AI · Escalation management</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="deployment-timeline reveal">
+      <h3 class="subsection-title">The Deployment Timeline: 2026–2035</h3>
+      <div class="dt-phases">
+        <div class="dt-phase">
+          <div class="dt-range">2026–2028</div>
+          <div class="dt-name">The Monitoring &amp; Companion Wave</div>
+          <div class="dt-desc">LLM-powered companion robots, ambient health networks, smart medication management. Government-subsidized deployment in public care facilities creates installed base and training data for next-gen systems.</div>
+          <div class="dt-price">Unit cost: $3,000–12,000</div>
+          <div class="dt-who">Who leads: SECOM, Intuition Robotics, ElliQ successors, Amazon Astro gen 2</div>
+        </div>
+        <div class="dt-phase">
+          <div class="dt-range">2028–2031</div>
+          <div class="dt-name">Light Physical Task Robots</div>
+          <div class="dt-desc">Compact mobile robots with single-arm manipulators handle object fetching, meal assistance, bathroom safety monitoring. Initial residential deployment in higher-income households and government programs.</div>
+          <div class="dt-price">Unit cost: $8,000–25,000</div>
+          <div class="dt-who">Who leads: Toyota HSR successors, 1X Technologies NEO, Fourier GR-1 domestic variants</div>
+        </div>
+        <div class="dt-phase dt-phase-frontier">
+          <div class="dt-range">2031–2035</div>
+          <div class="dt-name">The Physical Assist Horizon</div>
+          <div class="dt-desc">Multi-function platforms capable of patient transfers, bathing support, fall recovery begin regulatory approval and initial commercial deployment. Starts in facilities, moves to high-acuity home care programs.</div>
+          <div class="dt-price">Unit cost: $20,000–50,000 (full humanoid)</div>
+          <div class="dt-who">Who leads: TBD — this race is open</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="constraint-block reveal">
+      <h3 class="subsection-title">The Constraint No One Is Designing For</h3>
+      <p class="subsection-body">Current humanoid robots are designed for factory floors. Asian homes are not factories.</p>
+      <div class="constraint-table">
+        <div class="ct-header">
+          <div>Parameter</div>
+          <div>Tokyo Apt (avg)</div>
+          <div>Humanoid Robot (typical)</div>
+          <div>Challenge</div>
+        </div>
+        <div class="ct-row">
+          <div>Floor area</div><div class="mono">34 m²</div><div class="mono">Needs 3–5 m² operational</div><div class="amber-text">Severe constraint</div>
+        </div>
+        <div class="ct-row">
+          <div>Corridor width</div><div class="mono">75–90 cm</div><div class="mono">60–80 cm body + clearance</div><div class="amber-text">Borderline</div>
+        </div>
+        <div class="ct-row">
+          <div>Genkan step</div><div class="mono">10–20 cm</div><div class="mono">2–5 cm step limit</div><div class="amber-text">Requires arch. mod.</div>
+        </div>
+        <div class="ct-row">
+          <div>Tatami flooring</div><div class="mono">Soft, compressible</div><div class="mono">Designed for hard floors</div><div class="amber-text">Damage risk</div>
+        </div>
+        <div class="ct-row">
+          <div>Robot height</div><div class="mono">230–240 cm ceiling</div><div class="mono">160–180 cm robot</div><div class="green-text">Manageable</div>
+        </div>
+      </div>
+      <p class="subsection-body" style="margin-top:2rem">The companies that will win the Asian elder care market will not adapt Western factory humanoids. They will design purpose-built platforms with narrow-base locomotion, soft-foot systems for tatami, modular task architecture, and voice-first interaction tuned for elder users.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET -->
+<section id="market" class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">05</div>
+      <h2 class="section-title">The Market<br>Opportunity</h2>
+      <p class="section-lead">A $41.6B Asia-Pacific TAM by 2035. The window for early movers is now. Government procurement will be the primary demand driver.</p>
+    </div>
+
+    <div class="market-chart-wrap reveal">
+      <div class="mc-title">Asia-Pacific Physical AI Elderly Care TAM by Segment ($B)</div>
+      <div class="market-bars" id="marketBars">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <div class="players-section reveal">
+      <h3 class="subsection-title">Key Players &amp; Competitive Dynamics</h3>
+      <div class="players-grid">
+        <div class="player-card player-japan">
+          <div class="player-country">Japan</div>
+          <div class="player-list">
+            <div class="player-item"><strong>Cyberdyne</strong> — HAL exoskeleton, clinically approved</div>
+            <div class="player-item"><strong>Toyota</strong> — HSR, T-HR3; METI aligned</div>
+            <div class="player-item"><strong>Panasonic</strong> — Smart bathing, bed systems</div>
+            <div class="player-item"><strong>SECOM</strong> — 500K+ home monitoring subscribers</div>
+            <div class="player-item"><strong>SoftBank Robotics</strong> — Pepper, facility deployment</div>
+          </div>
+        </div>
+        <div class="player-card player-korea">
+          <div class="player-country">South Korea</div>
+          <div class="player-list">
+            <div class="player-item"><strong>Hyundai Robotics</strong> — Boston Dynamics + BD integration</div>
+            <div class="player-item"><strong>Samsung</strong> — Bot Chef, smart home ecosystem</div>
+            <div class="player-item"><strong>LG</strong> — Service robot series, CLOi platform</div>
+            <div class="player-item"><strong>KIRIA</strong> — Government certification &amp; subsidy programs</div>
+          </div>
+        </div>
+        <div class="player-card player-global">
+          <div class="player-country">Global Challengers</div>
+          <div class="player-list">
+            <div class="player-item"><strong>Fourier Intelligence (CN)</strong> — GR-1, rehab/care focus</div>
+            <div class="player-item"><strong>Unitree (CN)</strong> — H1/G1, extreme cost reduction</div>
+            <div class="player-item"><strong>1X Technologies (NO)</strong> — NEO, domestic humanoid</div>
+            <div class="player-item"><strong>Intuition Robotics (IL)</strong> — ElliQ, care operator partnerships</div>
+            <div class="player-item"><strong>Figure AI (US)</strong> — Foundation model approach</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="china-block reveal">
+      <div class="china-title">⚠️ The China Factor: Demographic Challenger + Robotics Competitor</div>
+      <div class="china-content">
+        <div class="china-stat">
+          <div class="china-num">400M</div>
+          <div class="china-label">Chinese citizens over 60 by 2035</div>
+        </div>
+        <div class="china-stat">
+          <div class="china-num">1.09</div>
+          <div class="china-label">China's official TFR 2022 (likely lower)</div>
+        </div>
+        <div class="china-text">
+          <p>China faces its own demographic emergency — created in part by the one-child policy enforced 1980–2015. This domestic pressure is accelerating state investment in humanoid robotics, producing platforms (Unitree, Fourier) at 50–70% lower cost than Western equivalents.</p>
+          <p>For Taiwan, Japan, and Korea: Chinese care robots deployed in their markets raise data sovereignty concerns. The intimate data generated by a care robot — health status, home layout, family relationships — flowing to foreign cloud servers is a genuine geopolitical risk that is now shaping certification frameworks.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="barriers-section reveal">
+      <h3 class="subsection-title">Adoption Barriers &amp; How to Clear Them</h3>
+      <div class="barriers-grid">
+        <div class="barrier">
+          <div class="barrier-name">Cost</div>
+          <div class="barrier-current">$30K–150K for capable care humanoid (2026)</div>
+          <div class="barrier-path">→ Scale manufacturing + actuator commoditization → $8–15K by 2032–2034. Government co-payment programs bridge the gap.</div>
+        </div>
+        <div class="barrier">
+          <div class="barrier-name">User Trust</div>
+          <div class="barrier-current">Initial skepticism — especially 70+ cohort</div>
+          <div class="barrier-path">→ 2–4 week facilitated trials consistently flip acceptance. Mandate trial programs in public care facilities. Let outcomes speak.</div>
+        </div>
+        <div class="barrier">
+          <div class="barrier-name">Regulatory Approval</div>
+          <div class="barrier-current">3–7 years for novel medical device categories</div>
+          <div class="barrier-path">→ Engage regulators now to shape classification frameworks. Japan METI, Korea MSIT, Taiwan MOHW need manufacturer input before rules ossify.</div>
+        </div>
+        <div class="barrier">
+          <div class="barrier-name">Maintenance &amp; Reliability</div>
+          <div class="barrier-current">A failed care robot is a safety incident</div>
+          <div class="barrier-path">→ Subscription maintenance contracts + remote diagnostics + safe degraded-mode fallback. Design for failure, not just for function.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POLICY + STARTUP CALLS TO ACTION -->
+<section id="action" class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">06</div>
+      <h2 class="section-title">Act Now:<br>For Policymakers<br>&amp; Founders</h2>
+      <p class="section-lead">The demographic clock does not wait for perfect technology. The decisions made in the next three years will determine who has access to Physical AI elder care in 2035.</p>
+    </div>
+
+    <div class="action-split reveal">
+      <div class="action-side">
+        <div class="action-tag">For Policymakers</div>
+        <div class="action-items">
+          <div class="action-item">
+            <div class="action-num">1</div>
+            <div class="action-text">
+              <strong>Create reimbursement pathways now.</strong>
+              Physical AI elder care must become coverable by long-term care insurance before deployment can scale. Japan's METI/MHLW model — combining R&amp;D subsidies with procurement reimbursement — is the template. Taiwan and Korea need equivalent frameworks within 2–3 years.
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">2</div>
+            <div class="action-text">
+              <strong>Shape regulatory classification before it hardens.</strong>
+              Care robots that touch human bodies will need medical device certification. Engage manufacturers now to define appropriate safety frameworks — frameworks that ensure safety without imposing 7-year approval timelines on a system that needs answers in 3.
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">3</div>
+            <div class="action-text">
+              <strong>Mandate data sovereignty in care robot certification.</strong>
+              The health and behavioral data generated by care robots is among the most sensitive data imaginable. Require local data processing and storage as a certification condition. This protects citizens and creates domestic competitive advantage.
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">4</div>
+            <div class="action-text">
+              <strong>Fund facilitated trial programs in public care facilities.</strong>
+              The evidence consistently shows: acceptance follows experience. Government-funded trials in municipal elder care centers generate the training data, user acceptance data, and social proof that private markets cannot generate alone.
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="action-side">
+        <div class="action-tag">For Founders &amp; Investors</div>
+        <div class="action-items">
+          <div class="action-item">
+            <div class="action-num">1</div>
+            <div class="action-text">
+              <strong>Design for the actual environment, not the factory floor.</strong>
+              The companies that will win Asian elder care built for 34 m² Tokyo apartments, not BMW factories. Narrow-base locomotion. Soft-foot tatami navigation. Voice-first interaction. Sub-50 cm operational clearance. This is a design brief, not a constraint.
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">2</div>
+            <div class="action-text">
+              <strong>The AI training data moat is being built right now.</strong>
+              Whoever accumulates the largest dataset of robot-human interactions in real care settings — falls, medication events, emotional crises, transfers — will have a decisive advantage in training next-gen care models. Prioritize deployment for data, not just for revenue.
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">3</div>
+            <div class="action-text">
+              <strong>Government procurement is your fastest path to scale.</strong>
+              Japan's care robot procurement system, Korea's KIRIA certification, Taiwan's LTC 2.0 — these are not red tape, they are purchase order pipelines. Get certified. Get on the lists. The volumes that come through public procurement dwarf consumer market early adoption.
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">4</div>
+            <div class="action-text">
+              <strong>The Tier 3 physical assist gap is the billion-dollar open problem.</strong>
+              Fall recovery, safe transfer, bathing assist — no company has achieved this at deployable cost in real home environments. The team that solves safe lifting for Asian home form factors, at under $20K unit cost, wins the next decade of this market.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="final-quote reveal">
+      <blockquote class="final-bq">Physical AI will not replace human caregivers in the 2026–2035 period. What it will accomplish is extend the effective coverage radius of human caregivers — providing continuous monitoring, daily task support, and safety assurance for elderly individuals between human visits. This is not a lesser outcome. It is precisely what enables elderly people to age in their own homes rather than in institutions — the overwhelming preference across all three cultures studied.</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">THE LONGEVITY BRIEF</div>
+    <div class="footer-sub">Research synthesis based on: UN DESA demographic projections · Japan NIPSSR · Korea Statistics Office · Taiwan DGBAS · Omdia Physical AI Series 2026 · IFR World Robotics Report · Japan Robot Strategy 2035 · WHO Global Ageing Report</div>
+    <div class="footer-note">This site is an open research brief for policy and startup communities. Share freely. Data reflects best available estimates as of mid-2026. Projections carry inherent uncertainty.</div>
+    <div class="footer-meta">Built with open data · GitHub Pages · <a href="https://github.com" target="_blank">View Source</a></div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
