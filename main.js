@@ -46,14 +46,14 @@ window.addEventListener('load', animateCounters);
 
 /* ── TFR CHART ───────────────────────────────────────────── */
 const tfrData = [
-  { name: 'Taiwan',      val2023: 0.87, color: '#0070C0' },
-  { name: 'South Korea', val2023: 0.72, color: '#003087' },
-  { name: 'Japan',       val2023: 1.20, color: '#D62828' },
-  { name: 'Italy',       val2023: 1.20, color: '#777' },
-  { name: 'Spain',       val2023: 1.16, color: '#888' },
-  { name: 'Germany',     val2023: 1.35, color: '#666' },
-  { name: 'China',       val2023: 1.09, color: '#C0392B' },
-  { name: 'USA',         val2023: 1.62, color: '#5D9EBF' },
+  { name: 'Taiwan',      val2024: 0.85, color: '#0070C0' },
+  { name: 'South Korea', val2024: 0.75, color: '#003087' },
+  { name: 'Japan',       val2024: 1.15, color: '#D62828' },
+  { name: 'Italy',       val2024: 1.18, color: '#777' },
+  { name: 'Spain',       val2024: 1.10, color: '#888' },
+  { name: 'Germany',     val2024: 1.36, color: '#666' },
+  { name: 'China',       val2024: 1.00, color: '#C0392B' },
+  { name: 'USA',         val2024: 1.63, color: '#5D9EBF' },
 ];
 const TFR_MAX = 2.5;
 const replacementPct = (2.1 / TFR_MAX * 100).toFixed(1);
@@ -63,18 +63,18 @@ function buildTFRChart() {
   if (!container) return;
 
   tfrData.forEach(d => {
-    const pct = (d.val2023 / TFR_MAX * 100).toFixed(1);
+    const pct = (d.val2024 / TFR_MAX * 100).toFixed(1);
     const row = document.createElement('div');
     row.className = 'tfr-country-row';
     row.innerHTML = `
       <div class="tfr-country-name">${d.name}</div>
       <div class="tfr-bar-container">
         <div class="tfr-bar" style="width:0%; background:${d.color}40; border-right:3px solid ${d.color}">
-          <span class="tfr-bar-label">${d.val2023}</span>
+          <span class="tfr-bar-label">${d.val2024}</span>
         </div>
         <div class="tfr-replacement" style="width:${replacementPct}%"></div>
       </div>
-      <div class="tfr-val">${d.val2023}</div>
+      <div class="tfr-val">${d.val2024}</div>
     `;
     container.appendChild(row);
   });
@@ -83,7 +83,7 @@ function buildTFRChart() {
   const obs = new IntersectionObserver(entries => {
     if (entries[0].isIntersecting) {
       document.querySelectorAll('.tfr-bar').forEach((bar, i) => {
-        const pct = (tfrData[i].val2023 / TFR_MAX * 100).toFixed(1);
+        const pct = (tfrData[i].val2024 / TFR_MAX * 100).toFixed(1);
         setTimeout(() => { bar.style.width = pct + '%'; }, i * 80);
       });
       obs.disconnect();

@@ -15,7 +15,7 @@ Built to make you think. Built to make you act.
 
 | Section | What You'll Learn |
 |---------|-------------------|
-| **The Demographic Emergency** | TFR collapse data for Taiwan (0.87), Korea (0.72), Japan (1.20). Dependency ratio projections. Why $200B in pro-natalist spending has failed. |
+| **The Demographic Emergency** | TFR collapse data for Taiwan (0.85), Korea (0.75), Japan (1.15). Dependency ratio projections. Why $200B in pro-natalist spending has failed. |
 | **Why Immigration Cannot Save Us** | Country-by-country analysis of Japan's SSW/EPA programs, Korea's EPS, Taiwan's migrant caregiver system. The arithmetic of the shortfall. |
 | **The Robot Ecosystem Today** | Six categories of Physical AI — cleaning, cooking, mobility assist, monitoring, companion, telepresence — with maturity ratings, AI stack, and elder care relevance. |
 | **The 2030 Vision** | A day in the life of an AI-assisted elderly resident in Taipei, 2030. Three-phase deployment timeline. The constraint no one is designing for: Asian home architecture. |
@@ -42,9 +42,9 @@ Built to make you think. Built to make you act.
 ## Key Facts At A Glance
 
 ```
-Taiwan TFR 2023:        0.87  ← Lowest ever for any country over 1M population
-South Korea TFR 2023:   0.72  ← Lowest of any major economy in recorded history  
-Japan TFR 2023:         1.20  ← 5th consecutive year of decline
+Taiwan TFR 2024:        0.85  ← 2025 prelim ~0.72, now lowest in the world
+South Korea TFR 2024:   0.75  ← First uptick in 9 years; still lowest in OECD
+Japan TFR 2024:         1.15  ← Record low; births fell below 700K for first time
 Japan dep. ratio 2024:  48    ← Elderly per 100 working-age adults
 Japan care gap by 2040: 690,000+ workers
 Asia-Pac TAM by 2035:   $41.6 billion
