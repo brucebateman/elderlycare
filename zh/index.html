@@ -44,7 +44,9 @@ nav ul a{text-decoration:none;color:var(--muted)}
 nav ul a:hover{color:var(--accent)}
 .lang{flex:none;padding:6px 14px;border:1.5px solid var(--accent);border-radius:999px;color:var(--accent);text-decoration:none;font-size:.85rem;font-weight:600;font-family:Inter,sans-serif}
 .lang:hover{background:var(--accent);color:#fff}
-@media(max-width:900px){nav ul{display:none}}
+nav ul li{white-space:nowrap}
+@media(max-width:1240px){nav ul{gap:14px;font-size:.84rem}}
+@media(max-width:1100px){nav ul{display:none}}
 
 /* hero */
 .hero{padding:110px 0 90px;border-top:none;background:
@@ -79,6 +81,8 @@ nav ul a:hover{color:var(--accent)}
 .card.gold{border-top:5px solid var(--gold)}
 .card ul{padding-left:1.1em;margin:.4em 0 0}
 .card li{margin-bottom:.35em}
+.card ol{padding-left:1.3em;margin:.4em 0 0}
+.card ol li{margin-bottom:.7em}
 .note{font-size:.88rem;color:var(--muted)}
 blockquote{margin:24px 0;padding:18px 24px;border-left:4px solid var(--warm);background:var(--warm-soft);border-radius:0 12px 12px 0;font-family:"Noto Serif TC",Fraunces,serif;font-size:1.2rem}
 
@@ -131,11 +135,13 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
     <a class="logo" href="#top">Elderly<span>Care</span>.io</a>
     <ul>
       <li><a href="#gap">照護缺口</a></li>
+      <li><a href="#asia">少子化與移工</a></li>
       <li><a href="#physical-ai">機器人與實體 AI</a></li>
       <li><a href="#tasks">它們能做什麼</a></li>
       <li><a href="#medicine">醫療</a></li>
       <li><a href="#day">2030／2035 的一天</a></li>
       <li><a href="#contrarian">逆向觀點</a></li>
+      <li><a href="#act">現在就行動</a></li>
       <li><a href="#future">2030 · 2035</a></li>
     </ul>
     <a class="lang" href="/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
@@ -193,10 +199,32 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
   </div>
 </section>
 
+<!-- 少子化與移工（併入 SilverTeck 亞洲報告） -->
+<section id="asia">
+  <div class="wrap">
+    <div class="kicker">02 · 少子化與移工</div>
+    <h2>東亞無法靠多生孩子或多引進移工來解決</h2>
+    <p class="lead">在台灣、韓國和日本，照護缺口取決於兩個數字：出生的嬰兒有多少，能引進的照護人力有多少。在 2035 年之前，這兩個數字都改善得不夠快。</p>
+    <div class="tbl"><table>
+      <tr><th>國家</th><th>2024 總生育率</th><th>2025 總生育率</th><th>發生了什麼</th></tr>
+      <tr><td><strong>台灣</strong></td><td>0.885</td><td><strong>0.695</strong></td><td>有紀錄以來最大跌幅。出生 107,812 人。現為全球最低（內政部） <span class="tag t-fact">有來源</span></td></tr>
+      <tr><td><strong>南韓</strong></td><td>0.75</td><td><strong>0.80</strong></td><td>連續第二年回升，2023 年低點為 0.72。出生約 25.45 萬人，為 2021 年以來最多 <span class="tag t-fact">有來源</span></td></tr>
+      <tr><td><strong>日本</strong></td><td>1.15</td><td><strong>1.14</strong></td><td>連續第 10 年下降。日本籍新生兒 671,236 人，為 1899 年以來最少 <span class="tag t-fact">有來源</span></td></tr>
+    </table></div>
+    <p class="note">人口替代水準為 2.1。即使韓國回升，也還不到替代水準的一半。</p>
+    <div class="grid g3">
+      <div class="card warm"><h3>錢買不到嬰兒</h3><p>韓國保健福祉部長官 2023 年在國會表示，自 2006 年以來約投入 320 兆韓元於低生育對策。生育率仍一路下滑到 2023 年。 <span class="tag t-fact">有來源</span></p><p>2025 年的回升主要來自 30 多歲的女性，也就是人數較多、較晚婚的 1990 年代初「回聲嬰兒潮」世代。我們認為這有一部分是世代人數效應，並不能證明政策終於奏效；等人數較少的世代進入 30 歲，回升就會消退。 <span class="tag t-syn">我們的觀點</span></p></div>
+      <div class="card accent"><h3>日本在引進工人，但照護人力仍不夠</h3><p>2025 年底，持「特定技能」身分者達創紀錄的 390,296 人；至 2029 年 3 月，所有產業合計上限約 80.5 萬人。照護仍是少數未開放「特定技能 2 號」的產業之一，而 2 號才能攜眷並無固定居留期限。相較之下，日本估計到 2040 年度需要再增加 57 萬名照護人員。 <span class="tag t-fact">有來源</span></p></div>
+      <div class="card gold"><h3>台灣的外籍看護模式正接近極限</h3><p>2026 年 6 月，台灣約有 21.2 萬名家庭外籍看護工，約四分之三來自印尼。幾乎沒有本地勞工願意做 24 小時住家照護。國發會推估 2030 年全體產業將短缺 48 萬名勞工。 <span class="tag t-fact">有來源</span> 輸出看護的國家自己也在老化，這個人力來源只會越來越緊。 <span class="tag t-syn">我們的觀點</span></p></div>
+    </div>
+    <p class="note" style="margin-top:18px">我們的觀點：引進移工是必要的，但它能爭取的是幾年，而不是幾十年。感測器和機器人每替照護人員省下一小時，就等於延伸了一支不會再增加的人力。較完整的亞洲報告（英文）請見 <a href="/asia/">elderlycare.io/asia</a>。</p>
+  </div>
+</section>
+
 <!-- ROBOTS VS PHYSICAL AI -->
 <section id="physical-ai">
   <div class="wrap">
-    <div class="kicker">02 · 分清差別</div>
+    <div class="kicker">03 · 分清差別</div>
     <h2>機器人不等於實體 AI</h2>
     <p class="lead">大家常把兩者都叫作「機器人」，但它們是不同的機器。這個差別，決定了什麼東西能安全地照顧一個人。</p>
     <blockquote>實體 AI 是一台擁有自主大腦的裝置。它能自己感知、推理、規劃並行動，環境改變時也能自行調整恢復。傳統機器人則只會照固定程式運作，或由人遠端操控。</blockquote>
@@ -236,7 +264,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- LAYERS -->
 <section id="layers">
   <div class="wrap">
-    <div class="kicker">03 · 如何到來</div>
+    <div class="kicker">04 · 如何到來</div>
     <h2>是三個層次，不是一台機器人</h2>
     <p class="lead">限制不在於 AI 有多聰明，而在於安全驗證、給付制度、單位成本，以及能否融入照護人員真實的工作流程。</p>
     <div class="layers">
@@ -250,7 +278,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- TASKS -->
 <section id="tasks">
   <div class="wrap">
-    <div class="kicker">04 · 機器人與實體 AI 實際會做什麼</div>
+    <div class="kicker">05 · 機器人與實體 AI 實際會做什麼</div>
     <h2>逐項任務：2030 與 2035</h2>
     <p class="lead">先看失敗的例子。在日本一家照護機構，員工拒絕使用移位機器人，因為它搬動住民的方式「像在搬行李」（James Wright，《Robots Won't Save Japan》，2023）。許多買來的機器人只用了幾個星期就被鎖進櫃子。感測器的採用率高，會接觸人體的機器人採用率低，這個落差才是關鍵事實。</p>
     <div class="tbl"><table>
@@ -280,7 +308,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- MEDICINE -->
 <section id="medicine">
   <div class="wrap">
-    <div class="kicker">05 · 醫療突破</div>
+    <div class="kicker">06 · 醫療突破</div>
     <h2>安靜的革命：更早發現退化</h2>
     <p class="lead">對照護需求而言，2030 年前最大的改變可能不是治癒疾病，而是便宜的早期診斷加上預防，讓照護提早好幾年移到家中進行。</p>
     <div class="tbl"><table>
@@ -301,7 +329,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- TECH STACK -->
 <section id="stack">
   <div class="wrap">
-    <div class="kicker">06 · 機器的內部</div>
+    <div class="kicker">07 · 機器的內部</div>
     <h2>瓶頸在記憶體和觸覺，不在智慧</h2>
     <div class="grid g2">
       <div class="card accent"><h3>大腦</h3><p>NVIDIA Jetson Thor 提供約 2,070 FP4 TFLOPS 的算力，但記憶體頻寬只有 273 GB/s。一個 70 億參數的機器人模型，光是讀一次自己的權重，花的時間就可能超過一個 20 毫秒的控制迴圈。<strong>限制機器人的是頻寬，不是 TOPS。</strong> <span class="tag t-syn">Omdia 分析</span></p></div>
@@ -325,7 +353,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- ECONOMICS & POLICY -->
 <section id="policy">
   <div class="wrap">
-    <div class="kicker">07 · 資金與政策</div>
+    <div class="kicker">08 · 資金與政策</div>
     <h2>照護是切入市場，因為亞洲政府有補助</h2>
     <p class="lead">照護機器人市場預估將從約 36 億美元（2026）成長到 100 億美元以上（2035）。 <span class="tag t-fcst">預測（Omdia）</span></p>
     <div class="grid g2">
@@ -341,7 +369,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- ETHICS -->
 <section id="ethics">
   <div class="wrap">
-    <div class="kicker">08 · 倫理與人的溫度</div>
+    <div class="kicker">09 · 倫理與人的溫度</div>
     <h2>尊嚴優先，效率其次</h2>
     <div class="grid g2">
       <div class="card accent"><h3>尊嚴</h3><p>會接觸人體的機器人，必須和照護人員一起設計，而不是替他們設計。照護人員最重視的是經營關係的時間，而不是做事的速度。</p></div>
@@ -355,7 +383,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- DAY IN LIFE -->
 <section id="day">
   <div class="wrap">
-    <div class="kicker">09 · 生活中的一天</div>
+    <div class="kicker">10 · 生活中的一天</div>
     <h2>林奶奶，85 歲，住在台北</h2>
     <p class="lead">同一個人，兩種未來。兩者都是根據上述證據建構的情境。 <span class="tag t-syn">我們的觀點</span></p>
     <div class="day">
@@ -376,7 +404,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- CONTRARIAN -->
 <section id="contrarian">
   <div class="wrap">
-    <div class="kicker">10 · 逆向觀點</div>
+    <div class="kicker">11 · 逆向觀點</div>
     <h2>炒作沒說對的地方</h2>
     <div class="takes">
       <div class="take"><h3>至少到 2032 年，環境 AI 加上簡單的機器人會勝過人形機器人</h3><p>日本受訪機構中約 47% 使用監測設備，而接觸式機器人的採用率卻停在 10% 左右。協作機器人與移動機器人的浪潮已經來了，人形機器人的故事還在很早期。</p></div>
@@ -384,6 +412,35 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
       <div class="take"><h3>瓶頸在記憶體和觸覺，不在智慧</h3><p>機器人用的 DRAM 越來越貴，力覺／觸覺感測也還沒能量產。長者照護比任何工廠工作都更需要輕柔而精準的力道。</p></div>
       <div class="take"><h3>遠端操控是隱藏的商業模式</h3><p>早期的居家人形機器人有一部分是遠端控制的。它們先是人力<em>套利</em>（遠端照護人員），之後才會變成人力<em>替代</em>。</p></div>
       <div class="take"><h3>要求獨立的證明</h3><p>減少 30% 護理工作量、孤獨感大幅下降等數據，都來自廠商或廠商的合作夥伴，而且沒有對照組。結果令人鼓舞，但還沒有被證實。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 現在就行動（併入 SilverTeck 亞洲報告） -->
+<section id="act">
+  <div class="wrap">
+    <div class="kicker">12 · 現在就行動</div>
+    <h2>未來三年該做什麼</h2>
+    <p class="lead">以下是建議，不是研究發現。2029 年左右之前做出的決定，將決定 2035 年誰能得到實體 AI 照護。 <span class="tag t-syn">我們的觀點</span></p>
+    <div class="grid g2">
+      <div class="card accent">
+        <h3>給政策制定者</h3>
+        <ol>
+          <li><strong>讓它可以給付。</strong>長照保險需要為監測設備和任務型機器人建立給付項目，部署才能擴大。日本把經產省研發經費與長照保險購置補助結合的做法，是可以參考的起點。</li>
+          <li><strong>趁規則定型前參與制定。</strong>現在就參與 ISO 13482 第二版和歐盟 AI 法案中接觸式照護的要求，避免一套三年內就需要答案的系統，卻要花七年才能取得核准。</li>
+          <li><strong>照護資料留在家裡。</strong>把健康與影像資料在裝置端或境內處理，列為認證條件。這能保護長者，也讓本地廠商在面對較便宜的進口平台時更有優勢。</li>
+          <li><strong>資助允許失敗的試驗。</strong>在公立照護機構進行有輔導、有對照組的試驗，讓下一批證據不再依賴廠商。</li>
+        </ol>
+      </div>
+      <div class="card warm">
+        <h3>給創業者與投資人</h3>
+        <ol>
+          <li><strong>為亞洲住家設計，而不是為工廠。</strong>小坪數公寓、玄關高低差、榻榻米和狹窄走廊，會難倒大多數為工廠設計的人形機器人。要窄底盤、軟腳底、以語音為主。</li>
+          <li><strong>為資料而部署，不只為營收。</strong>跌倒、移位、用藥和情緒困擾等真實照護事件，是區分贏家的訓練資料。</li>
+          <li><strong>把公部門採購當成銷售通路。</strong>日本的照護機器人補助清單、台灣長照 3.0、中國「每款產品至少 200 戶測試」的試點規定，都是採購訂單的管道。</li>
+          <li><strong>安全移位是尚未有人拿下的大獎。</strong>目前還沒有人證明，在真實住家中、以家庭負擔得起的價格，做到跌倒後扶起、移位或協助洗澡。</li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
@@ -404,6 +461,11 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
         <div class="url">lifein2035.ai →</div>
         <p>下一步：實體 AI 走進來。</p>
         <ul><li>2 萬美元的人形機器人來了，先進照護機構</li><li>每年 260 萬台人形機器人，其中有多少會從事照護</li><li>感測器成本從 3,500 美元降到 350 美元</li><li>ISO 13482 第二版與歐盟 AI 法案：「觸碰」的許可證</li></ul>
+      </a>
+      <a class="sister" href="/asia/">
+        <div class="url">亞洲報告（英文）→</div>
+        <p>關於台灣、日本、韓國的完整政策與新創報告。</p>
+        <ul><li>為什麼移工補不了缺口</li><li>六類機器人與各自的成熟度</li><li>為 30 平方公尺公寓與榻榻米設計</li><li>市場參與者與中國因素</li></ul>
       </a>
     </div>
   </div>
@@ -447,6 +509,17 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
       <li><a href="https://www.goldmansachs.com/insights/articles/the-global-market-for-robots-could-reach-38-billion-by-2035">高盛：人形機器人市場</a></li>
       <li><a href="https://www.cnbc.com/2025/04/29/how-to-play-a-5-trillion-market-for-humanoid-robots-by-2050.html">CNBC：摩根士丹利、美銀的人形機器人預測</a></li>
       <li><a href="https://www.oecd.org/en/publications/health-at-a-glance-europe-2024_b3704e14-en/full-report/component-76.html">OECD：《Health at a Glance: Europe 2024》</a></li>
+      <li><a href="https://www.taipeitimes.com/News/taiwan/archives/2026/04/06/2003855103">台北時報：台灣 2025 年總生育率 0.695（內政部）</a></li>
+      <li><a href="https://focustaiwan.tw/society/202603160014">中央社 Focus Taiwan：台灣 2025 年出生數</a></li>
+      <li><a href="https://www.koreatimes.co.kr/economy/20260225/no-of-newborns-hits-4-year-high-in-2025">Korea Times：韓國 2025 年出生數與生育率</a></li>
+      <li><a href="https://www.asiae.co.kr/en/article/2026022509505496898">亞洲經濟：韓國 2025 年回升由 30 多歲女性帶動</a></li>
+      <li><a href="https://www.asiae.co.kr/en/article/2023033115065594764">亞洲經濟：2006 年以來 320 兆韓元低生育對策</a></li>
+      <li><a href="https://www.nippon.com/en/japan-data/h02802/">Nippon.com：日本 2025 年出生數與生育率（厚生勞動省）</a></li>
+      <li><a href="https://www.nippon.com/en/news/yjj2026032700648">時事通信／Nippon.com：特定技能人數 390,296（2025 年底）</a></li>
+      <li><a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2025/12/23/japan-eyes-capping-foreign-workers-at-426000-under-new-training-system">The Star：日本特定技能至 2029 年 3 月上限約 80.5 萬</a></li>
+      <li><a href="https://focustaiwan.tw/society/202608290002">中央社 Focus Taiwan：21.2 萬名家庭看護工；國發會 2030 年缺工推估</a></li>
+      <li><a href="https://www.taipeitimes.com/News/front/archives/2026/04/26/2003856247">台北時報：幾乎沒有本地勞工從事住家照護</a></li>
+      <li><a href="https://taipeitimes.com/News/taiwan/archives/2024/08/09/2003821988">台北時報：77% 外籍看護來自印尼（2024）</a></li>
     </ol>
   </div>
 </section>

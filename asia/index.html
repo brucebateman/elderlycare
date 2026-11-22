@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div style="background:#1d2321;color:#f3efe8;font:14px/1.5 sans-serif;padding:10px 20px;text-align:center;position:fixed;bottom:0;left:0;right:0;z-index:1000;border-top:1px solid #3a4441">Part of <a href="/" style="color:#8fc7b5;font-weight:600">ElderlyCare.io</a> — the original Asia brief (mid-2026). Key fertility and workforce figures refreshed November 2026. <a href="/" style="color:#8fc7b5">← Main site</a></div>
 
 <!-- NAV -->
 <nav id="nav">
@@ -40,12 +41,12 @@
     <div class="hero-subtitle">Asia's birth rates have collapsed. Immigration cannot fill the gap. A new generation of Physical AI is the only answer that scales.</div>
     <div class="hero-stats">
       <div class="hstat">
-        <div class="hstat-num" data-target="0.72" data-decimals="2" data-prefix="" data-suffix="">0.72</div>
-        <div class="hstat-label">South Korea TFR 2023<br><span>lowest ever recorded</span></div>
+        <div class="hstat-num" data-target="0.695" data-decimals="3" data-prefix="" data-suffix="">0.695</div>
+        <div class="hstat-label">Taiwan TFR 2025<br><span>lowest in the world (MOI)</span></div>
       </div>
       <div class="hstat">
-        <div class="hstat-num" data-target="690000" data-decimals="0" data-prefix="" data-suffix="+">0</div>
-        <div class="hstat-label">Japan's care worker<br><span>shortfall by 2040</span></div>
+        <div class="hstat-num" data-target="570000" data-decimals="0" data-prefix="" data-suffix="">0</div>
+        <div class="hstat-label">Extra care workers Japan<br><span>needs by FY2040 (MHLW)</span></div>
       </div>
       <div class="hstat">
         <div class="hstat-num" data-target="41.6" data-decimals="1" data-prefix="$" data-suffix="B">$0B</div>
@@ -80,44 +81,44 @@
       <div class="tfr-bar-chart" id="tfrChart">
         <!-- Rendered by JS -->
       </div>
-      <div class="table-note">2024 official TFRs (latest finalized). Replacement rate = 2.1. Every country below this line is losing population. Sources: Statistics Korea, Japan MHLW, Taiwan MOI, Eurostat, US CDC NCHS, China NBS, UN DESA.</div>
+      <div class="table-note">2024 official TFRs. 2025: Taiwan 0.695, South Korea 0.80, Japan 1.14. Replacement rate = 2.1. Every country below this line is losing population. Sources: Statistics Korea, Japan MHLW, Taiwan MOI, Eurostat, US CDC NCHS, China NBS, UN DESA.</div>
     </div>
 
     <div class="cards-3 reveal">
       <div class="country-card card-tw">
         <div class="cc-flag">🇹🇼</div>
         <div class="cc-name">Taiwan</div>
-        <div class="cc-tfr">0.85</div>
-        <div class="cc-label">TFR 2024 — 2025 preliminary ~0.72, now lowest of any country worldwide</div>
+        <div class="cc-tfr">0.695</div>
+        <div class="cc-label">TFR 2025 (MOI), down from 0.885 in 2024 — sharpest fall on record, now the lowest in the world</div>
         <div class="cc-facts">
           <div class="cc-fact"><span class="mono">1984</span> Fell below replacement</div>
           <div class="cc-fact"><span class="mono">60–75 m²</span> Avg new apartment</div>
           <div class="cc-fact"><span class="mono">16×</span> Price-to-income ratio, Taipei</div>
-          <div class="cc-fact"><span class="mono">275,000</span> Migrant caregivers (2024)</div>
+          <div class="cc-fact"><span class="mono">~212,000</span> Live-in migrant caregivers (Jun 2026)</div>
         </div>
       </div>
       <div class="country-card card-jp">
         <div class="cc-flag">🇯🇵</div>
         <div class="cc-name">Japan</div>
-        <div class="cc-tfr">1.15</div>
-        <div class="cc-label">TFR 2024 — Record low. Births fell below 700,000 for first time ever.</div>
+        <div class="cc-tfr">1.14</div>
+        <div class="cc-label">TFR 2025 — 10th straight record low. 671,236 births to Japanese nationals.</div>
         <div class="cc-facts">
           <div class="cc-fact"><span class="mono">1974</span> Fell below replacement</div>
           <div class="cc-fact"><span class="mono">34 m²</span> Avg Tokyo rental apt</div>
           <div class="cc-fact"><span class="mono">48</span> Elderly per 100 workers now</div>
-          <div class="cc-fact"><span class="mono">690K+</span> Care worker gap by 2040</div>
+          <div class="cc-fact"><span class="mono">570K</span> Extra care workers needed by FY2040</div>
         </div>
       </div>
       <div class="country-card card-kr">
         <div class="cc-flag">🇰🇷</div>
         <div class="cc-name">South Korea</div>
-        <div class="cc-tfr">0.75</div>
-        <div class="cc-label">TFR 2024 — First uptick in 9 years; still lowest among OECD nations.</div>
+        <div class="cc-tfr">0.80</div>
+        <div class="cc-label">TFR 2025 — second straight rise (0.72 → 0.75 → 0.80), driven by women in their 30s.</div>
         <div class="cc-facts">
           <div class="cc-fact"><span class="mono">1984</span> Fell below replacement</div>
           <div class="cc-fact"><span class="mono">19×</span> Price-to-income ratio, Seoul</div>
           <div class="cc-fact"><span class="mono">$1,200/mo</span> Avg private tutoring per child</div>
-          <div class="cc-fact"><span class="mono">440K+</span> Care worker gap by 2035</div>
+          <div class="cc-fact"><span class="mono">254K</span> Births in 2025, highest since 2021</div>
         </div>
       </div>
     </div>
@@ -185,10 +186,10 @@
         <div class="imm-country">🇯🇵 Japan</div>
         <div class="imm-program">Specified Skilled Worker (SSW) Visa</div>
         <div class="imm-data">
-          <div class="imm-row"><span>Annual target (all sectors)</span><span class="mono">340,000</span></div>
-          <div class="imm-row"><span>Achieved by 2024</span><span class="mono">~200,000</span></div>
+          <div class="imm-row"><span>Cap through Mar 2029 (all sectors)</span><span class="mono">~805,000</span></div>
+          <div class="imm-row"><span>SSW holders, end 2025</span><span class="mono">~390,000</span></div>
           <div class="imm-row"><span>Care sector EPA workers placed (2008–2023)</span><span class="mono">&lt;6,000</span></div>
-          <div class="imm-row"><span>Care worker shortfall by 2040</span><span class="mono amber">690,000+</span></div>
+          <div class="imm-row"><span>Extra care workers needed by FY2040</span><span class="mono amber">570,000</span></div>
         </div>
         <div class="imm-verdict">EPA language exams require JLPT N2–N3 fluency. This alone reduces the effective applicant pool to near zero.</div>
       </div>
@@ -199,16 +200,16 @@
           <div class="imm-row"><span>Annual quota (all sectors)</span><span class="mono">50K–110K</span></div>
           <div class="imm-row"><span>Design intention</span><span class="mono">Circular only</span></div>
           <div class="imm-row"><span>Path to permanent residency?</span><span class="mono amber">No</span></div>
-          <div class="imm-row"><span>Care worker gap by 2035</span><span class="mono amber">440,000+</span></div>
+          <div class="imm-row"><span>Care worker gap by 2035</span><span class="mono amber">not verified</span></div>
         </div>
-        <div class="imm-verdict">Korea would need 200,000–300,000 net immigrants annually just to stabilize its working-age population. Current intake: ~100,000 gross across all sectors.</div>
+        <div class="imm-verdict">EPS is built for rotation, not settlement. Our view: Korea cannot staff long-term care through EPS without redesigning it. (Earlier net-immigration estimates here have been removed because we could not verify them.)</div>
       </div>
       <div class="imm-card">
         <div class="imm-country">🇹🇼 Taiwan</div>
         <div class="imm-program">Foreign Domestic Caregiver System</div>
         <div class="imm-data">
-          <div class="imm-row"><span>Migrant caregivers (2024)</span><span class="mono">~275,000</span></div>
-          <div class="imm-row"><span>% from Indonesia</span><span class="mono">~65%</span></div>
+          <div class="imm-row"><span>Live-in migrant caregivers (Jun 2026)</span><span class="mono">~212,000</span></div>
+          <div class="imm-row"><span>% from Indonesia (2024)</span><span class="mono">~77%</span></div>
           <div class="imm-row"><span>% of 2030 demand met</span><span class="mono amber">~15%</span></div>
           <div class="imm-row"><span>Hours worked per day (typical)</span><span class="mono">16+</span></div>
         </div>
@@ -219,7 +220,7 @@
     <div class="math-box reveal">
       <div class="math-title">The Immigration Math</div>
       <div class="math-content">
-        <p>To replace Japan's projected 690,000-person care worker shortfall through immigration alone would require recruiting and training a workforce equivalent to the entire population of <strong>Seattle</strong> — in care-specific skills, Japanese language, and cultural competence — over 15 years. This has never been achieved anywhere in human history for a single occupational category.</p>
+        <p>Filling Japan's 570,000 extra care jobs through immigration alone would mean recruiting and training a care workforce larger than many entire cities, with care skills, Japanese language and cultural competence, over about 15 years. This has never been achieved anywhere in human history for a single occupational category.</p>
         <p>Immigration is necessary and valuable. It is simply insufficient at the scales the demographic arithmetic requires. Physical AI is not an alternative to immigration — it is the only solution that can operate at demographic scale.</p>
       </div>
     </div>
@@ -684,7 +685,7 @@
     <div class="footer-brand">THE LONGEVITY BRIEF</div>
     <div class="footer-sub">Research synthesis based on: UN DESA demographic projections · Japan NIPSSR · Korea Statistics Office · Taiwan DGBAS · Omdia Physical AI Series 2026 · IFR World Robotics Report · Japan Robot Strategy 2035 · WHO Global Ageing Report</div>
     <div class="footer-note">This site is an open research brief for policy and startup communities. Share freely. Data reflects best available estimates as of mid-2026. Projections carry inherent uncertainty.</div>
-    <div class="footer-meta">Built with open data · GitHub Pages · <a href="https://github.com" target="_blank">View Source</a></div>
+    <div class="footer-meta">Built with open data · GitHub Pages · <a href="https://github.com/brucebateman/elderlycare" target="_blank">View Source</a></div>
   </div>
 </footer>
 

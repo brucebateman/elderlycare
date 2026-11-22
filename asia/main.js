@@ -46,7 +46,7 @@ window.addEventListener('load', animateCounters);
 
 /* ── TFR CHART ───────────────────────────────────────────── */
 const tfrData = [
-  { name: 'Taiwan',      val2024: 0.85, color: '#0070C0' },
+  { name: 'Taiwan',      val2024: 0.885, color: '#0070C0' },
   { name: 'South Korea', val2024: 0.75, color: '#003087' },
   { name: 'Japan',       val2024: 1.15, color: '#D62828' },
   { name: 'Italy',       val2024: 1.18, color: '#777' },

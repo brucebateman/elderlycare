@@ -1,7 +1,7 @@
 # Who Will Take Care of You When You're Old?
 ### Physical AI & Elderly Care in Asia — A Policy & Startup Intelligence Brief
 
-🌐 **Live site:** [https://[your-username].github.io/elderly-care-ai](https://github.com)
+🌐 **Live site:** [https://www.elderlycare.io/asia/](https://www.elderlycare.io/asia/) — part of [ElderlyCare.io](https://www.elderlycare.io)
 
 ---
 
@@ -42,11 +42,11 @@ Built to make you think. Built to make you act.
 ## Key Facts At A Glance
 
 ```
-Taiwan TFR 2024:        0.85  ← 2025 prelim ~0.72, now lowest in the world
-South Korea TFR 2024:   0.75  ← First uptick in 9 years; still lowest in OECD
-Japan TFR 2024:         1.15  ← Record low; births fell below 700K for first time
+Taiwan TFR 2025:        0.695 ← lowest in the world (MOI)
+South Korea TFR 2025:   0.80  ← second straight rise
+Japan TFR 2025:         1.14  ← 10th straight record low
 Japan dep. ratio 2024:  48    ← Elderly per 100 working-age adults
-Japan care gap by 2040: 690,000+ workers
+Japan extra care workers needed by FY2040: 570,000 (MHLW)
 Asia-Pac TAM by 2035:   $41.6 billion
 ```
 

@@ -44,7 +44,9 @@ nav ul{display:flex;gap:20px;list-style:none;margin:0 0 0 auto;padding:0;font-si
 .lang:hover{background:var(--accent);color:#fff}
 nav ul a{text-decoration:none;color:var(--muted)}
 nav ul a:hover{color:var(--accent)}
-@media(max-width:900px){nav ul{display:none}}
+nav ul li{white-space:nowrap}
+@media(max-width:1240px){nav ul{gap:14px;font-size:.84rem}}
+@media(max-width:1100px){nav ul{display:none}}
 
 /* hero */
 .hero{padding:110px 0 90px;border-top:none;background:
@@ -79,6 +81,8 @@ nav ul a:hover{color:var(--accent)}
 .card.gold{border-top:5px solid var(--gold)}
 .card ul{padding-left:1.1em;margin:.4em 0 0}
 .card li{margin-bottom:.35em}
+.card ol{padding-left:1.3em;margin:.4em 0 0}
+.card ol li{margin-bottom:.7em}
 .note{font-size:.88rem;color:var(--muted)}
 blockquote{margin:24px 0;padding:18px 24px;border-left:4px solid var(--warm);background:var(--warm-soft);border-radius:0 12px 12px 0;font-family:Fraunces,serif;font-size:1.25rem}
 
@@ -131,11 +135,13 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
     <a class="logo" href="#top">Elderly<span>Care</span>.io</a>
     <ul>
       <li><a href="#gap">Care gap</a></li>
-      <li><a href="#physical-ai">Robots vs Physical AI</a></li>
-      <li><a href="#tasks">What they'll do</a></li>
+      <li><a href="#asia">Births &amp; borders</a></li>
+      <li><a href="#physical-ai">Physical AI</a></li>
+      <li><a href="#tasks">Tasks</a></li>
       <li><a href="#medicine">Medicine</a></li>
-      <li><a href="#day">A day in 2030/2035</a></li>
-      <li><a href="#contrarian">Contrarian takes</a></li>
+      <li><a href="#day">A day in 2035</a></li>
+      <li><a href="#contrarian">Contrarian</a></li>
+      <li><a href="#act">Act now</a></li>
       <li><a href="#future">2030 · 2035</a></li>
     </ul>
     <a class="lang" href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換至繁體中文">中文</a>
@@ -193,10 +199,32 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
   </div>
 </section>
 
+<!-- BABIES & BORDERS (merged from the SilverTeck Asia brief) -->
+<section id="asia">
+  <div class="wrap">
+    <div class="kicker">02 · Babies and borders</div>
+    <h2>East Asia can't solve this with more births or more migrants</h2>
+    <p class="lead">In Taiwan, Korea and Japan the care gap comes down to two numbers: how few babies are born, and how few carers can be brought in. Neither is moving fast enough to matter before 2035.</p>
+    <div class="tbl"><table>
+      <tr><th>Country</th><th>Fertility rate 2024</th><th>Fertility rate 2025</th><th>What happened</th></tr>
+      <tr><td><strong>Taiwan</strong></td><td>0.885</td><td><strong>0.695</strong></td><td>Sharpest fall on record. 107,812 births. Now the lowest in the world (Ministry of the Interior) <span class="tag t-fact">Sourced</span></td></tr>
+      <tr><td><strong>South Korea</strong></td><td>0.75</td><td><strong>0.80</strong></td><td>Second straight rise, from a 0.72 low in 2023. About 254,500 births, the most since 2021 <span class="tag t-fact">Sourced</span></td></tr>
+      <tr><td><strong>Japan</strong></td><td>1.15</td><td><strong>1.14</strong></td><td>10th straight decline. 671,236 births to Japanese nationals, the fewest since 1899 <span class="tag t-fact">Sourced</span></td></tr>
+    </table></div>
+    <p class="note">Replacement level is 2.1. Even Korea's rebound leaves it at well under half of that.</p>
+    <div class="grid g3">
+      <div class="card warm"><h3>Money has not bought babies</h3><p>Korea's health minister told lawmakers in 2023 that about ₩320 trillion had gone into low-birth-rate measures since 2006. The rate kept falling until 2023. <span class="tag t-fact">Sourced</span></p><p>The 2025 rebound is led by women in their 30s from the larger early-1990s "echo boom" generation who married late. Our reading is that it is partly a cohort effect, not proof that policy finally worked, and it will fade as smaller cohorts reach their 30s. <span class="tag t-syn">Our view</span></p></div>
+      <div class="card accent"><h3>Japan is importing workers, but not enough carers</h3><p>A record 390,296 people held Specified Skilled Worker status at the end of 2025, against a cap of about 805,000 across all sectors through March 2029. Nursing care is one of the sectors still excluded from Type 2, the status that lets workers bring family and stay without a fixed end date. Compare that with the 570,000 extra care workers Japan says it needs by FY2040. <span class="tag t-fact">Sourced</span></p></div>
+      <div class="card gold"><h3>Taiwan's migrant-carer model is reaching its limit</h3><p>About 212,000 live-in family caregivers worked in Taiwan in June 2026, around three-quarters of them from Indonesia. Almost no local workers take 24-hour live-in jobs. The National Development Council projects a shortage of 480,000 workers across the economy by 2030. <span class="tag t-fact">Sourced</span> The countries that send carers are ageing too, so this supply will get tighter. <span class="tag t-syn">Our view</span></p></div>
+    </div>
+    <p class="note" style="margin-top:18px">Our view: immigration is necessary, but it buys years, not decades. Every hour of carer time that sensors and robots save stretches a human workforce that will not grow. The full, longer Asia brief is at <a href="/asia/">elderlycare.io/asia</a>.</p>
+  </div>
+</section>
+
 <!-- ROBOTS VS PHYSICAL AI -->
 <section id="physical-ai">
   <div class="wrap">
-    <div class="kicker">02 · Know the difference</div>
+    <div class="kicker">03 · Know the difference</div>
     <h2>A robot is not the same as physical AI</h2>
     <p class="lead">People say "robot" for both, but they are different machines. The difference decides what can safely care for a person.</p>
     <blockquote>Physical AI is a device with an autonomous brain. It perceives, reasons, plans and acts on its own, and it recovers when the world changes. A conventional robot follows a fixed program or a human operator.</blockquote>
@@ -236,7 +264,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- LAYERS -->
 <section id="layers">
   <div class="wrap">
-    <div class="kicker">03 · How it arrives</div>
+    <div class="kicker">04 · How it arrives</div>
     <h2>Three layers, not one robot</h2>
     <p class="lead">The limit is not how smart the AI is. It is safety validation, reimbursement, unit cost and fitting into how carers actually work.</p>
     <div class="layers">
@@ -250,7 +278,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- TASKS -->
 <section id="tasks">
   <div class="wrap">
-    <div class="kicker">04 · What robots and physical AI will actually do</div>
+    <div class="kicker">05 · What robots and physical AI will actually do</div>
     <h2>Task by task: 2030 vs 2035</h2>
     <p class="lead">Look at the failures first. In one Japanese care home, staff rejected a lifting robot because it moved residents "like a piece of luggage" (James Wright, <em>Robots Won't Save Japan</em>, 2023). Many purchased robots were used for a few weeks and then locked away. Adoption is high for sensors and low for robots that touch people. That split is the key fact.</p>
     <div class="tbl"><table>
@@ -280,7 +308,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- MEDICINE -->
 <section id="medicine">
   <div class="wrap">
-    <div class="kicker">05 · Medical breakthroughs</div>
+    <div class="kicker">06 · Medical breakthroughs</div>
     <h2>The quiet revolution: catching decline earlier</h2>
     <p class="lead">For care demand, the biggest change by 2030 is probably not a cure. It is cheap, early diagnosis plus prevention, which moves care into the home years earlier.</p>
     <div class="tbl"><table>
@@ -301,7 +329,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- TECH STACK -->
 <section id="stack">
   <div class="wrap">
-    <div class="kicker">06 · Inside the machine</div>
+    <div class="kicker">07 · Inside the machine</div>
     <h2>Memory and touch, not intelligence, are the bottleneck</h2>
     <div class="grid g2">
       <div class="card accent"><h3>The brain</h3><p>NVIDIA Jetson Thor delivers about 2,070 FP4 TFLOPS but only 273 GB/s of memory bandwidth. A 7B-parameter robot model can take longer to read its own weights than one 20 ms control loop allows. <strong>Bandwidth, not TOPS, limits the robot.</strong> <span class="tag t-syn">Omdia analysis</span></p></div>
@@ -325,7 +353,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- ECONOMICS & POLICY -->
 <section id="policy">
   <div class="wrap">
-    <div class="kicker">07 · Money &amp; policy</div>
+    <div class="kicker">08 · Money &amp; policy</div>
     <h2>Care is the wedge market, because Asia subsidizes it</h2>
     <p class="lead">The eldercare robot market is estimated to grow from about $3.6B (2026) to $10B+ (2035). <span class="tag t-fcst">Forecast (Omdia)</span></p>
     <div class="grid g2">
@@ -341,7 +369,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- ETHICS -->
 <section id="ethics">
   <div class="wrap">
-    <div class="kicker">08 · Ethics &amp; the human touch</div>
+    <div class="kicker">09 · Ethics &amp; the human touch</div>
     <h2>Dignity first, then efficiency</h2>
     <div class="grid g2">
       <div class="card accent"><h3>Dignity</h3><p>Robots that touch people must be designed with carers, not for them. What carers value most is time for relationship, not task speed.</p></div>
@@ -355,7 +383,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- DAY IN LIFE -->
 <section id="day">
   <div class="wrap">
-    <div class="kicker">09 · A day in the life</div>
+    <div class="kicker">10 · A day in the life</div>
     <h2>Mrs. Lin, 85, Taipei</h2>
     <p class="lead">One person, two futures. Both are scenarios built from the evidence above. <span class="tag t-syn">Our view</span></p>
     <div class="day">
@@ -376,7 +404,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
 <!-- CONTRARIAN -->
 <section id="contrarian">
   <div class="wrap">
-    <div class="kicker">10 · Contrarian takes</div>
+    <div class="kicker">11 · Contrarian takes</div>
     <h2>What the hype gets wrong</h2>
     <div class="takes">
       <div class="take"><h3>Ambient AI plus simple robots beats humanoids until at least 2032</h3><p>About 47% of surveyed Japanese facilities use monitoring devices, while contact robots stalled near 10%. The cobot and mobile-robot wave is already here. The humanoid story is early.</p></div>
@@ -384,6 +412,35 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
       <div class="take"><h3>The bottleneck is memory and touch, not intelligence</h3><p>Robot DRAM is getting expensive and force/tactile sensing is not industrialized. Elder care needs gentle, precise force more than any factory job does.</p></div>
       <div class="take"><h3>Teleoperation is the hidden business model</h3><p>Early home humanoids are partly remote-controlled. They are labor <em>arbitrage</em> (remote carers) before they become labor <em>replacement</em>.</p></div>
       <div class="take"><h3>Demand independent proof</h3><p>The 30% nursing-workload cut and the large loneliness drops come from vendors or vendor partners, without control groups. They are encouraging, but they are not yet proven.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACT NOW (merged from the SilverTeck Asia brief) -->
+<section id="act">
+  <div class="wrap">
+    <div class="kicker">12 · Act now</div>
+    <h2>What to do in the next three years</h2>
+    <p class="lead">These are recommendations, not findings. The decisions made before about 2029 will decide who gets physical-AI care in 2035. <span class="tag t-syn">Our view</span></p>
+    <div class="grid g2">
+      <div class="card accent">
+        <h3>For policymakers</h3>
+        <ol>
+          <li><strong>Make it reimbursable.</strong> Long-term-care insurance needs payment codes for monitoring and task robots before deployment can scale. Japan's pairing of METI R&amp;D money with care-insurance purchase subsidies is a starting template.</li>
+          <li><strong>Shape the rules before they set.</strong> Help write the contact-care requirements under ISO 13482 v2 and the EU AI Act now, so approval does not take seven years for a system that needs answers in three.</li>
+          <li><strong>Keep care data at home.</strong> Make on-device or in-country processing of health and video data a condition of certification. It protects residents, and it gives local makers an edge against cheaper imported platforms.</li>
+          <li><strong>Fund trials that can fail.</strong> Pay for facilitated trials in public care homes with control groups, so the next round of evidence is independent of vendors.</li>
+        </ol>
+      </div>
+      <div class="card warm">
+        <h3>For founders &amp; investors</h3>
+        <ol>
+          <li><strong>Design for Asian homes, not factory floors.</strong> Small apartments, raised entry steps, tatami and narrow corridors defeat most humanoids built for factories. Think narrow base, soft feet and voice first.</li>
+          <li><strong>Deploy for data, not just revenue.</strong> Real care events, such as falls, transfers, medication and distress, are the training data that will separate the winners.</li>
+          <li><strong>Treat public procurement as the sales channel.</strong> Japan's care-robot subsidy lists, Taiwan's Long-Term Care 3.0 and China's 200-household pilot rule are purchase-order pipelines.</li>
+          <li><strong>Safe lifting is the open prize.</strong> No one has yet shown fall recovery, transfers or bathing help working in a real home at a price families can pay.</li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
@@ -404,6 +461,11 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
         <div class="url">lifein2035.ai →</div>
         <p>The next step: physical AI walks in.</p>
         <ul><li>The $20k humanoid arrives, in institutions first</li><li>2.6 million humanoids a year, and how many will care</li><li>Sensor cost from $3,500 to $350</li><li>ISO 13482 v2 and the EU AI Act: the license to touch</li></ul>
+      </a>
+      <a class="sister" href="/asia/">
+        <div class="url">The Asia brief →</div>
+        <p>The longer policy and startup brief on Taiwan, Japan and Korea.</p>
+        <ul><li>Why immigration cannot close the gap</li><li>Six robot categories and how mature each is</li><li>Designing for 30 m² apartments and tatami</li><li>Market players and the China factor</li></ul>
       </a>
     </div>
   </div>
@@ -447,6 +509,17 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
       <li><a href="https://www.goldmansachs.com/insights/articles/the-global-market-for-robots-could-reach-38-billion-by-2035">Goldman Sachs — humanoid robot market</a></li>
       <li><a href="https://www.cnbc.com/2025/04/29/how-to-play-a-5-trillion-market-for-humanoid-robots-by-2050.html">CNBC — Morgan Stanley, BofA humanoid forecasts</a></li>
       <li><a href="https://www.oecd.org/en/publications/health-at-a-glance-europe-2024_b3704e14-en/full-report/component-76.html">OECD — Health at a Glance: Europe 2024</a></li>
+      <li><a href="https://www.taipeitimes.com/News/taiwan/archives/2026/04/06/2003855103">Taipei Times — Taiwan 2025 fertility rate 0.695 (MOI)</a></li>
+      <li><a href="https://focustaiwan.tw/society/202603160014">Focus Taiwan — Taiwan 2025 births</a></li>
+      <li><a href="https://www.koreatimes.co.kr/economy/20260225/no-of-newborns-hits-4-year-high-in-2025">Korea Times — Korea 2025 births and fertility rate</a></li>
+      <li><a href="https://www.asiae.co.kr/en/article/2026022509505496898">Asia Economy — Korea's 2025 rebound led by women in their 30s</a></li>
+      <li><a href="https://www.asiae.co.kr/en/article/2023033115065594764">Asia Economy — ₩320 trillion on low-birth measures since 2006</a></li>
+      <li><a href="https://www.nippon.com/en/japan-data/h02802/">Nippon.com — Japan 2025 births and fertility rate (MHLW)</a></li>
+      <li><a href="https://www.nippon.com/en/news/yjj2026032700648">Jiji / Nippon.com — 390,296 Specified Skilled Workers (end 2025)</a></li>
+      <li><a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2025/12/23/japan-eyes-capping-foreign-workers-at-426000-under-new-training-system">The Star — Japan's ~805,000 SSW cap through March 2029</a></li>
+      <li><a href="https://focustaiwan.tw/society/202608290002">Focus Taiwan — 212,000 live-in caregivers; NDC 2030 shortage</a></li>
+      <li><a href="https://www.taipeitimes.com/News/front/archives/2026/04/26/2003856247">Taipei Times — almost no local workers in live-in care</a></li>
+      <li><a href="https://taipeitimes.com/News/taiwan/archives/2024/08/09/2003821988">Taipei Times — 77% of migrant carers from Indonesia (2024)</a></li>
     </ol>
   </div>
 </section>
