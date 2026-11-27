@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>誰來照顧？— 2030 年亞洲的實體 AI 與長者照護</title>
+<meta content="一份關於東亞人口崩落與實體 AI 交會的政策與新創情報報告，寫給必須現在就採取行動的決策者。" name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&amp;display=swap" rel="stylesheet"/>
+<link href="/asia/style.css" rel="stylesheet"/>
+<!--lang-switch--><style id="lang-switch-css">.lang-switch{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:36px;padding:6px 12px;border:1px solid currentColor;border-radius:6px;font-size:14px;font-weight:600;line-height:1;text-decoration:none;white-space:nowrap;opacity:.85}.lang-switch:hover{opacity:1}html[lang^="zh"] body{word-break:normal;line-break:strict}html[lang^="zh"] .eyebrow,html[lang^="zh"] small{letter-spacing:.04em}#nav .lang-switch{color:var(--amber);border-color:var(--amber);margin-left:1.25rem;font-family:inherit;letter-spacing:0}@media (max-width:640px){#nav .lang-switch{margin-left:auto;margin-right:14px}}</style><link rel="alternate" hreflang="en" href="https://www.elderlycare.io/asia/"><link rel="alternate" hreflang="zh-Hant" href="https://www.elderlycare.io/zh/asia/"><link rel="alternate" hreflang="x-default" href="https://www.elderlycare.io/asia/"><!--/lang-switch--></head>
+<body>
+<div style="background:#1d2321;color:#f3efe8;font:14px/1.5 sans-serif;padding:10px 20px;text-align:center;position:fixed;bottom:0;left:0;right:0;z-index:1000;border-top:1px solid #3a4441">屬於 <a href="/zh/" style="color:#8fc7b5;font-weight:600">ElderlyCare.io</a> 的一部分 — 原始的亞洲報告（2026 年年中）。主要的生育率與勞動力數據已於 2026 年 11 月更新。 <a href="/zh/" style="color:#8fc7b5">← 回到主站</a></div>
+<!-- NAV -->
+<nav id="nav">
+<div class="nav-inner">
+<div class="nav-brand">長壽簡報</div>
+<ul class="nav-links">
+<li><a href="#crisis">人口危機</a></li>
+<li><a href="#immigration">移民</a></li>
+<li><a href="#robots">機器人生態系</a></li>
+<li><a href="#vision2030">2030 願景</a></li>
+<li><a href="#market">市場</a></li>
+<li><a href="#action">立即行動</a></li>
+</ul><!--lang-switch--><a id="lang-switch" class="lang-switch" href="/asia/" hreflang="en" lang="en" aria-label="Switch to English">EN</a><!--/lang-switch-->
+<button class="nav-toggle" onclick="toggleMenu()">☰</button>
+</div>
+</nav>
+<!-- HERO -->
+<section id="hero">
+<div class="hero-bg"></div>
+<div class="hero-content">
+<div class="hero-eyebrow">政策與新創情報報告 · 東亞 · 2026–2035</div>
+<h1 class="hero-title">
+<span class="line1">當你老了，</span>
+<span class="line2">誰來</span>
+<span class="line3">照顧<br/>年老的<br/><em>你？</em></span>
+</h1>
+<div class="hero-subtitle">亞洲的出生率已經崩落，移民補不了這個缺口。新一代的實體 AI，是唯一能夠規模化的答案。</div>
+<div class="hero-stats">
+<div class="hstat">
+<div class="hstat-num" data-decimals="3" data-prefix="" data-suffix="" data-target="0.695">0.695</div>
+<div class="hstat-label">台灣 2025 年總生育率<br/><span>全球最低（內政部）</span></div>
+</div>
+<div class="hstat">
+<div class="hstat-num" data-decimals="0" data-prefix="" data-suffix="" data-target="570000">0</div>
+<div class="hstat-label">日本照護人力缺口<br/><span>至 2040 財年需增加的人數（厚生勞動省）</span></div>
+</div>
+<div class="hstat">
+<div class="hstat-num" data-decimals="1" data-prefix="$" data-suffix="B" data-target="41.6">$0B</div>
+<div class="hstat-label">亞太實體 AI<br/><span>2035 年長者照護潛在市場規模</span></div>
+</div>
+</div>
+<a class="hero-cta" href="#crisis">閱讀報告 ↓</a>
+</div>
+<div class="scroll-indicator">
+<div class="scroll-dot"></div>
+</div>
+</section>
+<!-- SECTION INTRO BAND -->
+<div class="band band-amber">
+<div class="band-inner"><span>三個國家，同一道人口懸崖，照顧者的人手遠遠不夠。部署實體 AI 的時機就是現在。</span></div>
+</div>
+<!-- THE CRISIS -->
+<section class="section" id="crisis">
+<div class="container">
+<div class="section-header">
+<div class="section-number">01</div>
+<h2 class="section-title">人口結構<br/>緊急狀態</h2>
+<p class="section-lead">台灣、日本與南韓的人口正以任何政策都扭轉不了的速度萎縮。2035 年所需的照護人力，根本不存在。</p>
+</div>
+<div class="tfr-table-wrap reveal">
+<div class="table-title">各國總生育率 — 用數字看崩落</div>
+<div class="tfr-bar-chart" id="tfrChart">
+<!-- Rendered by JS -->
+</div>
+<div class="table-note">2024 年官方總生育率。2025 年：台灣 0.695、南韓 0.80、日本 1.14。人口替代水準 = 2.1，低於這條線的國家，人口都在減少。資料來源：韓國統計廳、日本厚生勞動省、台灣內政部、歐盟統計局、美國 CDC NCHS、中國國家統計局、聯合國經濟和社會事務部（UN DESA）。</div>
+</div>
+<div class="cards-3 reveal">
+<div class="country-card card-tw">
+<div class="cc-flag">🇹🇼</div>
+<div class="cc-name">台灣</div>
+<div class="cc-tfr">0.695</div>
+<div class="cc-label">2025 年總生育率（內政部），從 2024 年的 0.885 下滑 — 有紀錄以來最大跌幅，現為全球最低</div>
+<div class="cc-facts">
+<div class="cc-fact"><span class="mono">1984</span> 跌破人口替代水準</div>
+<div class="cc-fact"><span class="mono">60–75 m²</span> 新建公寓平均坪數</div>
+<div class="cc-fact"><span class="mono">16×</span> 台北房價所得比</div>
+<div class="cc-fact"><span class="mono">~212,000</span> 住家外籍看護工（2026 年 6 月）</div>
+</div>
+</div>
+<div class="country-card card-jp">
+<div class="cc-flag">🇯🇵</div>
+<div class="cc-name">日本</div>
+<div class="cc-tfr">1.14</div>
+<div class="cc-label">2025 年總生育率 — 連續第 10 年創新低。日本國籍新生兒 671,236 人。</div>
+<div class="cc-facts">
+<div class="cc-fact"><span class="mono">1974</span> 跌破人口替代水準</div>
+<div class="cc-fact"><span class="mono">34 m²</span> 東京出租公寓平均面積</div>
+<div class="cc-fact"><span class="mono">48</span> 目前每 100 名工作人口對應的長者人數</div>
+<div class="cc-fact"><span class="mono">570K</span> 至 2040 財年需增加的照護人力</div>
+</div>
+</div>
+<div class="country-card card-kr">
+<div class="cc-flag">🇰🇷</div>
+<div class="cc-name">南韓</div>
+<div class="cc-tfr">0.80</div>
+<div class="cc-label">2025 年總生育率 — 連續第二年回升（0.72 → 0.75 → 0.80），主要來自 30 多歲女性。</div>
+<div class="cc-facts">
+<div class="cc-fact"><span class="mono">1984</span> 跌破人口替代水準</div>
+<div class="cc-fact"><span class="mono">19×</span> 首爾房價所得比</div>
+<div class="cc-fact"><span class="mono">$1,200/月</span> 每名孩子平均補習費</div>
+<div class="cc-fact"><span class="mono">254K</span> 2025 年新生兒數，2021 年以來最高</div>
+</div>
+</div>
+</div>
+<div class="dependency-section reveal">
+<h3 class="subsection-title">扶老比懸崖</h3>
+<p class="subsection-body">扶老比衡量每 100 名工作年齡成人要對應多少名長者（65 歲以上）。一旦超過 40，支撐公共長照所需的稅基就會被壓縮到難以為繼。日本已經越過這條線，台灣和韓國將在 2030 年前跨越。</p>
+<div class="dep-bars" id="depBars">
+<!-- Rendered by JS -->
+</div>
+</div>
+<div class="pull-quote reveal">
+<blockquote>「單是日本，照護人力的缺口就大到任何實際可行的組合都補不了 — 無論是擴大國內勞動力、引進移民，還是提升生產力。這正是實體 AI 最根本的市場機會。」</blockquote>
+<cite>— Physical AI &amp; Elderly Care in Asia，Omdia 2026</cite>
+</div>
+<div class="crisis-context reveal">
+<h3 class="subsection-title">鼓勵生育政策為何失敗</h3>
+<div class="context-grid">
+<div class="context-item">
+<div class="context-icon">💰</div>
+<div class="context-text"><strong>砸下 2,000 億美元</strong> 南韓自 2006 年以來，在鼓勵生育政策上估計已花費 2,000 億美元 — 是史上人均最昂貴的生育計畫。總生育率卻持續下滑。</div>
+</div>
+<div class="context-item">
+<div class="context-icon">🏠</div>
+<div class="context-text"><strong>房價才是核心因素</strong> 2022 年，首爾中位數公寓的房價所得比達到 19.3 倍。年輕夫妻負擔不起成家，現金補助改變不了這個算計。</div>
+</div>
+<div class="context-item">
+<div class="context-icon">📚</div>
+<div class="context-text"><strong>教育陷阱</strong> 韓國家庭每名孩子的補習費平均每月 1,200 美元。理性的反應就是少生。文化的改變，比政策的改變慢了好幾十年。</div>
+</div>
+<div class="context-item">
+<div class="context-icon">👩‍💼</div>
+<div class="context-text"><strong>職場與托育的落差</strong> 三個國家的女性大學畢業率都已超過男性，但支持職業母親的職場環境卻落後了一個世代。</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- IMMIGRATION -->
+<section class="section section-dark" id="immigration">
+<div class="container">
+<div class="section-header">
+<div class="section-number">02</div>
+<h2 class="section-title">為什麼移民<br/>救不了我們</h2>
+<p class="section-lead">算術不留情面。即使移民人數增加三倍，也補不了以數十萬計的專業照護人力缺口。</p>
+</div>
+<div class="imm-comparison reveal">
+<div class="imm-card">
+<div class="imm-country">🇯🇵 日本</div>
+<div class="imm-program">特定技能（SSW）簽證</div>
+<div class="imm-data">
+<div class="imm-row"><span>至 2029 年 3 月的上限（所有產業）</span><span class="mono">~805,000</span></div>
+<div class="imm-row"><span>特定技能持有人數（2025 年底）</span><span class="mono">~390,000</span></div>
+<div class="imm-row"><span>照護領域 EPA 安置人數（2008–2023）</span><span class="mono">&lt;6,000</span></div>
+<div class="imm-row"><span>至 2040 財年需增加的照護人力</span><span class="mono amber">570,000</span></div>
+</div>
+<div class="imm-verdict">EPA 語言考試要求 JLPT N2–N3 的日語能力，光這一點就讓實際的申請者幾乎歸零。</div>
+</div>
+<div class="imm-card">
+<div class="imm-country">🇰🇷 南韓</div>
+<div class="imm-program">雇用許可制（EPS）</div>
+<div class="imm-data">
+<div class="imm-row"><span>年度配額（所有產業）</span><span class="mono">50K–110K</span></div>
+<div class="imm-row"><span>制度設計</span><span class="mono">僅限輪替</span></div>
+<div class="imm-row"><span>可取得永久居留？</span><span class="mono amber">否</span></div>
+<div class="imm-row"><span>2035 年照護人力缺口</span><span class="mono amber">未經查證</span></div>
+</div>
+<div class="imm-verdict">雇用許可制是為輪替而設計，不是為了定居。我們的看法是：韓國若不重新設計這套制度，就無法靠它補足長照人力。（先前在此列出的淨移民估計已經移除，因為我們無法查證。）</div>
+</div>
+<div class="imm-card">
+<div class="imm-country">🇹🇼 台灣</div>
+<div class="imm-program">外籍家庭看護工制度</div>
+<div class="imm-data">
+<div class="imm-row"><span>住家外籍看護工（2026 年 6 月）</span><span class="mono">~212,000</span></div>
+<div class="imm-row"><span>來自印尼的比例（2024 年）</span><span class="mono">~77%</span></div>
+<div class="imm-row"><span>可滿足 2030 年需求的比例</span><span class="mono amber">~15%</span></div>
+<div class="imm-row"><span>每日工時（一般情況）</span><span class="mono">16+</span></div>
+</div>
+<div class="imm-verdict">台灣的制度最務實 — 但印尼和菲律賓本身也在老化。供給在需求達到高峰之前就已經持平。</div>
+</div>
+</div>
+<div class="math-box reveal">
+<div class="math-title">移民的算術</div>
+<div class="math-content">
+<p>單靠移民補足日本 570,000 個新增照護職缺，代表要在大約 15 年內，招募並訓練一支比許多城市人口還多的照護大軍，而且要具備照護技能、日語能力和文化素養。人類史上，從來沒有任何一種職業做到過這件事。</p>
+<p>移民是必要且有價值的，只是在人口算術要求的規模下，它遠遠不夠。實體 AI 不是移民的替代方案 — 它是唯一能在人口規模上運作的解方。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ROBOT ECOSYSTEM -->
+<section class="section" id="robots">
+<div class="container">
+<div class="section-header">
+<div class="section-number">03</div>
+<h2 class="section-title">機器人<br/>生態系現況</h2>
+<p class="section-lead">六類實體 AI 正匯流成單一的照護平台。每一類都有自己的成熟曲線、AI 技術堆疊和部署時程。</p>
+</div>
+<div class="maturity-legend reveal">
+<div class="ml-item"><span class="dot dot-deployed"></span>已大規模部署</div>
+<div class="ml-item"><span class="dot dot-commercial"></span>初步商業化</div>
+<div class="ml-item"><span class="dot dot-pilot"></span>試點階段</div>
+<div class="ml-item"><span class="dot dot-research"></span>研究／商業化前</div>
+</div>
+<div class="robot-grid reveal">
+<div class="robot-card">
+<div class="robot-header">
+<div class="robot-icon">🧹</div>
+<div class="robot-meta">
+<div class="robot-name">清潔與消毒</div>
+<div class="robot-maturity"><span class="dot dot-deployed"></span>已大規模部署</div>
+</div>
+</div>
+<div class="robot-body">
+<p>iRobot、石頭科技（Roborock）和 UVD Robots 已經證明，消費者能接受大眾市場價位的產品。UV-C 消毒機器人可明顯降低院內感染率 — 這在長者照護中具有臨床意義。</p>
+<div class="robot-tech">
+<div class="tech-tag">LiDAR SLAM</div>
+<div class="tech-tag">RGB-D 視覺</div>
+<div class="tech-tag">邊緣 AI</div>
+</div>
+<div class="robot-relevance">在日本，已有超過 15% 的家庭擁有掃地機器人。對獨居、免疫力低下的長者來說，這是一種健康介入，不是小玩意。</div>
+</div>
+</div>
+<div class="robot-card">
+<div class="robot-header">
+<div class="robot-icon">🍱</div>
+<div class="robot-meta">
+<div class="robot-name">烹飪與營養</div>
+<div class="robot-maturity"><span class="dot dot-pilot"></span>試點階段</div>
+</div>
+</div>
+<div class="robot-body">
+<p>專業廚房機器人（Miso Robotics、鈴茂器工、Connected Robotics）已部署在日本的便利商店連鎖體系。符合醫療需求的居家烹飪機器人，仍是尚未解決的問題。</p>
+<div class="robot-tech">
+<div class="tech-tag">六自由度機械手臂</div>
+<div class="tech-tag">力矩感測</div>
+<div class="tech-tag">食物視覺 AI</div>
+</div>
+<div class="robot-relevance">「長尾問題」— 食材、質地、容器的變化無窮無盡 — 是最核心的未解難題。以大型語言模型做任務規劃，加上更好的操作能力，是可行的路徑。</div>
+</div>
+</div>
+<div class="robot-card">
+<div class="robot-header">
+<div class="robot-icon">🦾</div>
+<div class="robot-meta">
+<div class="robot-name">行動與肢體輔助</div>
+<div class="robot-maturity"><span class="dot dot-pilot"></span>試點階段</div>
+</div>
+</div>
+<div class="robot-body">
+<p>Cyberdyne 的 HAL 外骨骼已在日本和德國獲得核准，用於 260 多家機構的神經復健。RIKEN 的 ROBEAR 曾展示抱起病人的能力，但尚未進入商業部署。</p>
+<div class="robot-tech">
+<div class="tech-tag">氣動致動器</div>
+<div class="tech-tag">生物訊號偵測</div>
+<div class="tech-tag">軟體機器人</div>
+</div>
+<div class="robot-relevance">在消費者負擔得起的價位上，扶起跌倒的人仍是未解的問題。這是長者照護機器人領域中最迫切、也最難解的問題。</div>
+</div>
+</div>
+<div class="robot-card robot-card-highlight">
+<div class="robot-header">
+<div class="robot-icon">🔍</div>
+<div class="robot-meta">
+<div class="robot-name">監測與安全</div>
+<div class="robot-maturity"><span class="dot dot-deployed"></span>已大規模部署</div>
+</div>
+</div>
+<div class="robot-body">
+<p>SECOM 在日本監測超過 500,000 戶長者家庭。在受控環境中，跌倒偵測的準確率超過 95%。毫米波雷達不需要攝影機就能監測 — 對亞洲市場來說，更能保護隱私。</p>
+<div class="robot-tech">
+<div class="tech-tag">毫米波雷達</div>
+<div class="tech-tag">異常偵測 AI</div>
+<div class="tech-tag">地理圍欄</div>
+</div>
+<div class="robot-relevance">獨居長者跌倒後，有超過 30% 會在地上躺一小時以上。偵測已經不是問題，安全的自主應對才是前沿。</div>
+</div>
+</div>
+<div class="robot-card">
+<div class="robot-header">
+<div class="robot-icon">🤝</div>
+<div class="robot-meta">
+<div class="robot-name">陪伴與情感 AI</div>
+<div class="robot-maturity"><span class="dot dot-commercial"></span>初步商業化</div>
+</div>
+</div>
+<div class="robot-body">
+<p>PARO 經過臨床驗證，在歐洲取得醫療器材認證，已部署於 6,000 多家機構。ElliQ 用大型語言模型維持每天的對話 — 能明顯降低自評的孤獨感分數。</p>
+<div class="robot-tech">
+<div class="tech-tag">大型語言模型對話</div>
+<div class="tech-tag">情緒辨識</div>
+<div class="tech-tag">長期記憶</div>
+</div>
+<div class="robot-relevance">孤獨帶來的死亡風險，相當於每天抽 15 支菸。這不是養生小物，而是有實證成效的臨床介入。</div>
+</div>
+</div>
+<div class="robot-card">
+<div class="robot-header">
+<div class="robot-icon">📡</div>
+<div class="robot-meta">
+<div class="robot-name">遠端臨場與家人連結</div>
+<div class="robot-maturity"><span class="dot dot-commercial"></span>初步商業化</div>
+</div>
+</div>
+<div class="robot-body">
+<p>Double Robotics、OhmniLabs、Temi。行動式遠端臨場，拉近了移居城市的成年子女與留在家鄉的年邁父母之間的距離 — 這對亞洲的都市化模式至關重要。</p>
+<div class="robot-tech">
+<div class="tech-tag">自主導航</div>
+<div class="tech-tag">高畫質視訊</div>
+<div class="tech-tag">遠端臨場</div>
+</div>
+<div class="robot-relevance">這一類會併入多功能平台。今天的「會走路的螢幕」，將成為 2030 年的陪伴照護機器人。</div>
+</div>
+</div>
+</div>
+<div class="converge-block reveal">
+<h3 class="subsection-title">匯流願景：家就是邊緣伺服器</h3>
+<p class="subsection-body">合理的終點不是六台各自獨立的機器人，而是在智慧環境中運作的單一整合平台。家本身就成為一台邊緣伺服器：每一個感測器、家電和通訊裝置，都由本地 AI 協調，持續支援住在裡面的長者。</p>
+<div class="home-diagram">
+<div class="home-center">
+<div class="home-icon">🏠</div>
+<div class="home-label">AI 協調的<br/>邊緣環境</div>
+</div>
+<div class="home-spokes">
+<div class="spoke"><div class="spoke-icon">🤖</div><div class="spoke-label">人形機器人</div></div>
+<div class="spoke"><div class="spoke-icon">📊</div><div class="spoke-label">健康監測</div></div>
+<div class="spoke"><div class="spoke-icon">💊</div><div class="spoke-label">用藥管理</div></div>
+<div class="spoke"><div class="spoke-icon">👨‍👩‍👧</div><div class="spoke-label">家人入口</div></div>
+<div class="spoke"><div class="spoke-icon">🛒</div><div class="spoke-label">購物與跑腿</div></div>
+<div class="spoke"><div class="spoke-icon">🏥</div><div class="spoke-label">遠距醫療連線</div></div>
+<div class="spoke"><div class="spoke-icon">🛡️</div><div class="spoke-label">安全警示</div></div>
+<div class="spoke"><div class="spoke-icon">🧠</div><div class="spoke-label">失智症支援</div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2030 VISION -->
+<section class="section section-dark" id="vision2030">
+<div class="container">
+<div class="section-header">
+<div class="section-number">04</div>
+<h2 class="section-title">2030<br/>願景</h2>
+<p class="section-lead">2030 年，一位長者在實體 AI 協助下的一天是什麼樣子？要實現這樣的一天，需要哪些條件？</p>
+</div>
+<div class="day-in-life reveal">
+<div class="dil-header">生活中的一天：台北，2030</div>
+<div class="dil-subtitle">陳奶奶，81 歲，獨居在一間 65 平方公尺的公寓。輕度高血壓，有早期的記憶力問題。</div>
+<div class="timeline">
+<div class="tl-item">
+<div class="tl-time">06:45</div>
+<div class="tl-content">
+<div class="tl-title">溫柔起床與生命徵象</div>
+<div class="tl-body">環境感測器從陳奶奶的活動模式，偵測到她醒了。房間慢慢亮起來。陪伴機器人叫她的名字打招呼，記錄她的血壓和夜間血氧趨勢，並提醒她女兒今晚會打電話來。</div>
+<div class="tl-tech">毫米波雷達 · 持續健康 AI · 長期記憶</div>
+</div>
+</div>
+<div class="tl-item">
+<div class="tl-time">07:30</div>
+<div class="tl-content">
+<div class="tl-title">早餐與用藥</div>
+<div class="tl-body">小巧的廚房助手已依照心臟科醫師設定的飲食參數煮好了粥 — 低鈉，並根據診所同步過來的最新檢驗結果調整。給藥器確認她吃了早上的藥，她也口頭確認。</div>
+<div class="tl-tech">飲食 AI · 電子病歷整合 · 生物辨識驗證</div>
+</div>
+</div>
+<div class="tl-item">
+<div class="tl-time">09:15</div>
+<div class="tl-content">
+<div class="tl-title">晨間活動</div>
+<div class="tl-body">行動平台帶著陳奶奶做一套由物理治療師設計的坐姿運動，透過電腦視覺觀察她的活動範圍，並記錄她左肩的活動度比上個月進步了 8%。它把簡短的進度回報傳給她的物理治療師。</div>
+<div class="tl-tech">姿態估計 AI · 遠距醫療整合 · 進度追蹤</div>
+</div>
+</div>
+<div class="tl-item">
+<div class="tl-time">14:00</div>
+<div class="tl-content">
+<div class="tl-title">意外的一刻</div>
+<div class="tl-body">陳奶奶在浴室滑倒了。毫米波雷達在 300 毫秒內偵測到跌倒模式。陪伴機器人移動到浴室門口。她意識清楚 — 機器人伸出手臂讓她扶穩，引導她先坐在地上，再移到洗澡椅上，同時評估是否有受傷跡象。它用一段影片摘要通知她的女兒。不需要叫救護車。</div>
+<div class="tl-tech">跌倒偵測 · 具負重能力的行動機械臂 · 傷害評估 AI · 家人通報</div>
+</div>
+</div>
+<div class="tl-item">
+<div class="tl-time">17:30</div>
+<div class="tl-content">
+<div class="tl-title">家人通話與夜晚</div>
+<div class="tl-body">女兒的臉出現在陪伴機器人的螢幕上，她們聊了 40 分鐘。之後，陳奶奶告訴機器人，她對跌倒這件事感到焦慮。它直接回應她的感受，平實地回顧事情經過，並安排社區護理師明天早上來做一次簡短的關懷訪視。</div>
+<div class="tl-tech">遠端臨場 · 情感 AI · 升級處理</div>
+</div>
+</div>
+</div>
+</div>
+<div class="deployment-timeline reveal">
+<h3 class="subsection-title">部署時程：2026–2035</h3>
+<div class="dt-phases">
+<div class="dt-phase">
+<div class="dt-range">2026–2028</div>
+<div class="dt-name">監測與陪伴浪潮</div>
+<div class="dt-desc">由大型語言模型驅動的陪伴機器人、環境健康網路、智慧用藥管理。政府補助在公立照護機構部署，建立起裝機基礎，也為下一代系統累積訓練資料。</div>
+<div class="dt-price">單價：3,000–12,000 美元</div>
+<div class="dt-who">領先者：SECOM、Intuition Robotics、ElliQ 的後繼產品、Amazon Astro 第二代</div>
+</div>
+<div class="dt-phase">
+<div class="dt-range">2028–2031</div>
+<div class="dt-name">輕度肢體任務機器人</div>
+<div class="dt-desc">配備單臂操作器的小型行動機器人，負責拿取物品、協助進食、監測浴室安全。初期先部署在較高收入的家庭和政府計畫中。</div>
+<div class="dt-price">單價：8,000–25,000 美元</div>
+<div class="dt-who">領先者：Toyota HSR 的後繼產品、1X Technologies NEO、Fourier GR-1 的居家版本</div>
+</div>
+<div class="dt-phase dt-phase-frontier">
+<div class="dt-range">2031–2035</div>
+<div class="dt-name">肢體輔助的地平線</div>
+<div class="dt-desc">能夠協助病人移位、洗澡、跌倒後扶起的多功能平台，開始取得法規核准並初步商業部署。先從機構開始，再擴展到高照護需求的居家照護計畫。</div>
+<div class="dt-price">單價：20,000–50,000 美元（完整人形機器人）</div>
+<div class="dt-who">領先者：未定 — 這場競賽還沒有贏家</div>
+</div>
+</div>
+</div>
+<div class="constraint-block reveal">
+<h3 class="subsection-title">沒有人在設計時考慮的限制</h3>
+<p class="subsection-body">現在的人形機器人是為工廠設計的，但亞洲的家不是工廠。</p>
+<div class="constraint-table">
+<div class="ct-header">
+<div>參數</div>
+<div>東京公寓（平均）</div>
+<div>人形機器人（一般）</div>
+<div>挑戰</div>
+</div>
+<div class="ct-row">
+<div>樓地板面積</div><div class="mono">34 m²</div><div class="mono">需要 3–5 m² 的作業空間</div><div class="amber-text">嚴重限制</div>
+</div>
+<div class="ct-row">
+<div>走廊寬度</div><div class="mono">75–90 公分</div><div class="mono">機身 60–80 公分 + 迴轉空間</div><div class="amber-text">勉強</div>
+</div>
+<div class="ct-row">
+<div>玄關高低差</div><div class="mono">10–20 公分</div><div class="mono">跨越高度上限 2–5 公分</div><div class="amber-text">需改裝建物</div>
+</div>
+<div class="ct-row">
+<div>榻榻米地板</div><div class="mono">柔軟、會下陷</div><div class="mono">為硬地板設計</div><div class="amber-text">有損壞風險</div>
+</div>
+<div class="ct-row">
+<div>機器人高度</div><div class="mono">天花板 230–240 公分</div><div class="mono">機器人 160–180 公分</div><div class="green-text">可以應付</div>
+</div>
+</div>
+<p class="subsection-body" style="margin-top:2rem">能贏得亞洲長者照護市場的公司，不會去改造西方的工廠人形機器人。他們會設計專用平台：窄底盤行走、適應榻榻米的軟足系統、模組化的任務架構，以及為長者調校、以語音為優先的互動。</p>
+</div>
+</div>
+</section>
+<!-- MARKET -->
+<section class="section" id="market">
+<div class="container">
+<div class="section-header">
+<div class="section-number">05</div>
+<h2 class="section-title">市場<br/>機會</h2>
+<p class="section-lead">到 2035 年，亞太地區的潛在市場規模達 416 億美元。早期進入者的時機就是現在。政府採購將是主要的需求動力。</p>
+</div>
+<div class="market-chart-wrap reveal">
+<div class="mc-title">亞太實體 AI 長者照護潛在市場規模，依區隔（十億美元）</div>
+<div class="market-bars" id="marketBars">
+<!-- Rendered by JS -->
+</div>
+</div>
+<div class="players-section reveal">
+<h3 class="subsection-title">主要業者與競爭態勢</h3>
+<div class="players-grid">
+<div class="player-card player-japan">
+<div class="player-country">日本</div>
+<div class="player-list">
+<div class="player-item"><strong>Cyberdyne</strong> — HAL 外骨骼，已通過臨床核准</div>
+<div class="player-item"><strong>Toyota</strong> — HSR、T-HR3；與日本經濟產業省方向一致</div>
+<div class="player-item"><strong>Panasonic</strong> — 智慧沐浴、照護床系統</div>
+<div class="player-item"><strong>SECOM</strong> — 超過 50 萬戶居家監測用戶</div>
+<div class="player-item"><strong>SoftBank Robotics</strong> — Pepper，部署於照護機構</div>
+</div>
+</div>
+<div class="player-card player-korea">
+<div class="player-country">南韓</div>
+<div class="player-list">
+<div class="player-item"><strong>Hyundai Robotics</strong> — 整合 Boston Dynamics</div>
+<div class="player-item"><strong>Samsung</strong> — Bot Chef、智慧家庭生態系</div>
+<div class="player-item"><strong>LG</strong> — 服務型機器人系列、CLOi 平台</div>
+<div class="player-item"><strong>KIRIA</strong> — 政府認證與補助計畫</div>
+</div>
+</div>
+<div class="player-card player-global">
+<div class="player-country">全球挑戰者</div>
+<div class="player-list">
+<div class="player-item"><strong>Fourier Intelligence（傅利葉智能，中國）</strong> — GR-1，專注復健與照護</div>
+<div class="player-item"><strong>Unitree（宇樹科技，中國）</strong> — H1/G1，大幅壓低成本</div>
+<div class="player-item"><strong>1X Technologies（挪威）</strong> — NEO，居家人形機器人</div>
+<div class="player-item"><strong>Intuition Robotics（以色列）</strong> — ElliQ，與照護業者合作</div>
+<div class="player-item"><strong>Figure AI（美國）</strong> — 基礎模型路線</div>
+</div>
+</div>
+</div>
+</div>
+<div class="china-block reveal">
+<div class="china-title">⚠️ 中國因素：人口危機的同路人 + 機器人的競爭者</div>
+<div class="china-content">
+<div class="china-stat">
+<div class="china-num">400M</div>
+<div class="china-label">2035 年中國 60 歲以上人口</div>
+</div>
+<div class="china-stat">
+<div class="china-num">1.09</div>
+<div class="china-label">中國 2022 年官方總生育率（實際可能更低）</div>
+</div>
+<div class="china-text">
+<p>中國也面臨自己的人口緊急狀態 — 部分源自 1980–2015 年實施的一胎化政策。國內壓力正加速國家對人形機器人的投資，做出比西方同級產品便宜 50–70% 的平台（宇樹、傅利葉）。</p>
+<p>對台灣、日本和韓國來說：中國製照護機器人進入本國市場，會帶來資料主權的疑慮。照護機器人產生的私密資料 — 健康狀況、家中格局、家庭關係 — 流向境外雲端伺服器，是真實存在的地緣政治風險，也正在影響各國的認證框架。</p>
+</div>
+</div>
+</div>
+<div class="barriers-section reveal">
+<h3 class="subsection-title">導入障礙與突破方式</h3>
+<div class="barriers-grid">
+<div class="barrier">
+<div class="barrier-name">成本</div>
+<div class="barrier-current">具備照護能力的人形機器人要價 3 萬–15 萬美元（2026 年）</div>
+<div class="barrier-path">→ 規模化製造 + 致動器商品化 → 2032–2034 年降至 8,000–15,000 美元。政府部分負擔計畫可以補上差距。</div>
+</div>
+<div class="barrier">
+<div class="barrier-name">使用者信任</div>
+<div class="barrier-current">一開始會有疑慮 — 尤其是 70 歲以上族群</div>
+<div class="barrier-path">→ 2–4 週有人陪同的試用，總能扭轉接受度。在公立照護機構強制推動試用計畫，讓成果說話。</div>
+</div>
+<div class="barrier">
+<div class="barrier-name">法規核准</div>
+<div class="barrier-current">新型醫療器材類別需要 3–7 年</div>
+<div class="barrier-path">→ 現在就與主管機關合作，形塑分類框架。日本經濟產業省、韓國科學技術資訊通信部、台灣衛福部都需要在規則定型之前聽取製造商的意見。</div>
+</div>
+<div class="barrier">
+<div class="barrier-name">維護與可靠度</div>
+<div class="barrier-current">故障的照護機器人就是安全事故</div>
+<div class="barrier-path">→ 訂閱制維護合約 + 遠端診斷 + 安全的降級運作模式。為故障而設計，而不只是為功能而設計。</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- POLICY + STARTUP CALLS TO ACTION -->
+<section class="section section-dark" id="action">
+<div class="container">
+<div class="section-header">
+<div class="section-number">06</div>
+<h2 class="section-title">立即行動：<br/>給政策制定者<br/>與創辦人</h2>
+<p class="section-lead">人口時鐘不會等待完美的技術。未來三年做出的決定，將決定 2035 年誰能用上實體 AI 長者照護。</p>
+</div>
+<div class="action-split reveal">
+<div class="action-side">
+<div class="action-tag">給政策制定者</div>
+<div class="action-items">
+<div class="action-item">
+<div class="action-num">1</div>
+<div class="action-text"><strong>現在就建立給付途徑。</strong>實體 AI 長者照護必須先納入長照保險給付，部署才能規模化。日本經濟產業省與厚生勞動省的模式 — 結合研發補助與採購給付 — 就是範本。台灣和韓國需要在 2–3 年內建立同等的框架。</div>
+</div>
+<div class="action-item">
+<div class="action-num">2</div>
+<div class="action-text"><strong>在法規分類定型之前參與形塑。</strong>會接觸人體的照護機器人需要醫療器材認證。現在就與製造商合作，定義合適的安全框架 — 既確保安全，又不會讓一個 3 年內就需要答案的體系，背上 7 年的審查時程。</div>
+</div>
+<div class="action-item">
+<div class="action-num">3</div>
+<div class="action-text"><strong>把資料主權納入照護機器人認證。</strong>照護機器人產生的健康與行為資料，是你能想像到最敏感的資料。把在地處理與儲存資料列為認證條件，這既保護國民，也創造本國的競爭優勢。</div>
+</div>
+<div class="action-item">
+<div class="action-num">4</div>
+<div class="action-text"><strong>資助公立照護機構的陪同試用計畫。</strong>證據一再顯示：先有體驗，才有接受。政府資助的公立長照中心試用，能產生訓練資料、使用者接受度資料和社會認同 — 這些是私人市場無法單獨產生的。</div>
+</div>
+</div>
+</div>
+<div class="action-side">
+<div class="action-tag">給創辦人與投資人</div>
+<div class="action-items">
+<div class="action-item">
+<div class="action-num">1</div>
+<div class="action-text"><strong>為真實環境設計，而不是為工廠設計。</strong>能贏得亞洲長者照護市場的公司，是為 34 平方公尺的東京公寓打造產品，不是為 BMW 的工廠。窄底盤行走、能在榻榻米上行動的軟足、以語音為優先的互動、低於 50 公分的作業迴轉空間。這是設計規格，不是限制。</div>
+</div>
+<div class="action-item">
+<div class="action-num">2</div>
+<div class="action-text"><strong>AI 訓練資料的護城河，正在此刻建立。</strong>誰能在真實照護場景中，累積最大量的人機互動資料 — 跌倒、用藥事件、情緒危機、移位 — 誰就能在訓練下一代照護模型時取得決定性的優勢。部署要為了資料，而不只是為了營收。</div>
+</div>
+<div class="action-item">
+<div class="action-num">3</div>
+<div class="action-text"><strong>政府採購是你最快的規模化途徑。</strong>日本的照護機器人採購制度、韓國的 KIRIA 認證、台灣的長照 2.0 — 這些不是繁文縟節，而是訂單管道。取得認證，擠進名單。透過公共採購帶來的量，遠遠超過消費市場的早期採用。</div>
+</div>
+<div class="action-item">
+<div class="action-num">4</div>
+<div class="action-text"><strong>第三級肢體輔助的缺口，是十億美元等級的開放問題。</strong>跌倒後扶起、安全移位、協助洗澡 — 還沒有任何公司能在真實的居家環境中，以可部署的成本做到。哪個團隊能針對亞洲住家的空間條件，以低於 2 萬美元的單價解決安全抱起的問題，就能贏下這個市場的下一個十年。</div>
+</div>
+</div>
+</div>
+</div>
+<div class="final-quote reveal">
+<blockquote class="final-bq">在 2026–2035 年間，實體 AI 不會取代人類照顧者。它能做到的，是擴大人類照顧者的有效照護範圍 — 在人員探訪之間，為長者提供持續監測、日常任務支援與安全保障。這不是比較差的結果。這正是讓長者能在自己家中老去、而不是住進機構的關鍵 — 而在研究的三種文化中，這都是絕大多數人的心願。</blockquote>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-brand">長壽簡報</div>
+<div class="footer-sub">研究彙整依據：聯合國經濟和社會事務部人口推估 · 日本國立社會保障・人口問題研究所 · 韓國統計廳 · 台灣行政院主計總處 · Omdia Physical AI Series 2026 · IFR 世界機器人報告 · 日本機器人戰略 2035 · WHO 全球高齡化報告</div>
+<div class="footer-note">本網站是開放給政策與新創社群的研究報告，歡迎自由分享。資料反映截至 2026 年年中的最佳可得估計，推估本身帶有不確定性。</div>
+<div class="footer-meta">使用開放資料建置 · GitHub Pages · <a href="https://github.com/brucebateman/elderlycare" target="_blank">查看原始碼</a></div>
+</div>
+</footer>
+<script>window.I18N={"Taiwan": "台灣", "USA": "美國", "South Korea": "南韓", "Japan": "日本", "Italy": "義大利", "Spain": "西班牙", "Germany": "德國", "China": "中國", "Japan 2024": "日本 2024", "Korea 2030↗": "韓國 2030↗", "Taiwan 2030↗": "台灣 2030↗", "Germany 2024": "德國 2024", "Japan 2040↗": "日本 2040↗", "Korea 2040↗": "韓國 2040↗", "USA 2040↗": "美國 2040↗", "Companion & Monitor": "陪伴與監測", "Physical Assist": "肢體輔助", "Smart Home / Ambient": "智慧家庭／環境", "Software & Services": "軟體與服務", "Total": "合計"};</script><script src="/asia/main.js"></script>
+</body>
+</html>

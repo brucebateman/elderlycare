@@ -1,3 +1,5 @@
+/* Chart labels: pages can set window.I18N = {English: translation}. */
+const T = s => (window.I18N && window.I18N[s]) || s;
 /* ══════════════════════════════════════════════════════════
    main.js — The Longevity Brief
    ══════════════════════════════════════════════════════════ */
@@ -67,7 +69,7 @@ function buildTFRChart() {
     const row = document.createElement('div');
     row.className = 'tfr-country-row';
     row.innerHTML = `
-      <div class="tfr-country-name">${d.name}</div>
+      <div class="tfr-country-name">${T(d.name)}</div>
       <div class="tfr-bar-container">
         <div class="tfr-bar" style="width:0%; background:${d.color}40; border-right:3px solid ${d.color}">
           <span class="tfr-bar-label">${d.val2024}</span>
@@ -114,7 +116,7 @@ function buildDepBars() {
     const row = document.createElement('div');
     row.className = 'dep-row';
     row.innerHTML = `
-      <div class="dep-name">${d.name}</div>
+      <div class="dep-name">${T(d.name)}</div>
       <div class="dep-bar-wrap">
         <div class="dep-bar" style="width:0%; background:${d.color}50; border-right:3px solid ${d.color}">
           <span class="dep-bar-inner">${d.val}</span>
@@ -179,7 +181,7 @@ function buildMarketBars() {
   legend.style.cssText = 'display:flex;gap:1.5rem;flex-wrap:wrap;margin-bottom:1.5rem';
   marketData[0].segs.forEach(s => {
     legend.innerHTML += `<div style="display:flex;align-items:center;gap:0.4rem;font-size:0.78rem;color:#888">
-      <div style="width:10px;height:10px;border-radius:2px;background:${s.color};flex-shrink:0"></div>${s.name}
+      <div style="width:10px;height:10px;border-radius:2px;background:${s.color};flex-shrink:0"></div>${T(s.name)}
     </div>`;
   });
   container.appendChild(legend);
@@ -187,14 +189,14 @@ function buildMarketBars() {
   marketData.forEach(yr => {
     const group = document.createElement('div');
     group.className = 'market-group';
-    group.innerHTML = `<div class="market-year">${yr.year} — Total: $${yr.total}B</div>`;
+    group.innerHTML = `<div class="market-year">${yr.year} — ${T('Total')}: $${yr.total}B</div>`;
 
     yr.segs.forEach(s => {
       const pct = (s.val / MARKET_MAX * 100).toFixed(1);
       const row = document.createElement('div');
       row.className = 'market-seg-row';
       row.innerHTML = `
-        <div class="market-seg-name">${s.name}</div>
+        <div class="market-seg-name">${T(s.name)}</div>
         <div class="market-bar-wrap">
           <div class="market-bar-fill" data-pct="${pct}" style="width:0%;background:${s.color}80;border-right:3px solid ${s.color}"></div>
         </div>
