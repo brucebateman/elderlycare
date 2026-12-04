@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Comment moderation · ElderlyCare.io</title>
+<style>
+:root{--ink:#1d2321;--muted:#56605c;--paper:#faf7f2;--card:#fff;--line:#e4ddd2;--accent:#2f6f5e;--warm:#c0643b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:32px 16px}
+h1{font-family:Georgia,serif;margin:0 0 .3em}
+button{font:inherit;border:0;border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:600}
+.primary{background:var(--accent);color:#fff}
+.danger{background:#f7e6dc;color:var(--warm)}
+.ghost{background:transparent;border:1.5px solid var(--accent);color:var(--accent)}
+.muted{color:var(--muted);font-size:.9rem}
+.tabs{display:flex;gap:8px;margin:20px 0}
+.tabs button[aria-pressed=true]{background:var(--accent);color:#fff}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.item p{white-space:pre-wrap;overflow-wrap:anywhere;margin:.4em 0 .8em}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+code{background:#eee;padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Comment moderation</h1>
+  <p class="muted">Comments stay hidden until you approve them. Only the admin account set in <code>firebase/firestore.rules</code> can see or change them.</p>
+  <div id="auth"></div>
+  <div id="panel" hidden>
+    <div class="tabs">
+      <button data-status="pending" aria-pressed="true">Waiting for review</button>
+      <button data-status="approved" aria-pressed="false">Approved</button>
+    </div>
+    <div id="list"></div>
+  </div>
+</div>
+<script type="module">
+import { firebaseConfig, FIREBASE_SDK_VERSION as v } from "../community/config.js";
+import { QUESTIONS } from "../community/questions.js";
+
+const authEl = document.getElementById("auth");
+const panel = document.getElementById("panel");
+const list = document.getElementById("list");
+const qText = Object.fromEntries(QUESTIONS.map((q) => [q.id, q.text]));
+let current = "pending";
+
+if (!firebaseConfig.apiKey) {
+  authEl.innerHTML = "<p>Firebase is not configured yet. Fill in <code>community/config.js</code> first.</p>";
+} else {
+  const appMod = await import(`https://www.gstatic.com/firebasejs/${v}/firebase-app.js`);
+  const authMod = await import(`https://www.gstatic.com/firebasejs/${v}/firebase-auth.js`);
+  const fs = await import(`https://www.gstatic.com/firebasejs/${v}/firebase-firestore.js`);
+  const app = appMod.initializeApp(firebaseConfig);
+  const auth = authMod.getAuth(app);
+  const db = fs.getFirestore(app);
+
+  const el = (tag, attrs = {}, text) => {
+    const e = document.createElement(tag);
+    Object.assign(e, attrs);
+    if (text != null) e.textContent = text;
+    return e;
+  };
+
+  async function load() {
+    list.textContent = "Loading…";
+    const q = fs.query(
+      fs.collection(db, "comments"),
+      fs.where("status", "==", current),
+      fs.orderBy("createdAt", current === "pending" ? "asc" : "desc"),
+      fs.limit(100)
+    );
+    try {
+      const snap = await fs.getDocs(q);
+      list.replaceChildren();
+      if (snap.empty) list.append(el("p", { className: "muted" }, current === "pending" ? "Nothing waiting. All caught up." : "No approved comments yet."));
+      snap.forEach((d) => {
+        const c = d.data();
+        const item = el("div", { className: "item" });
+        const where = c.kind === "daily" ? `Question of the Day: ${qText[c.questionId] || c.questionId}` : "General comments";
+        const when = c.createdAt?.toDate ? c.createdAt.toDate().toLocaleString() : "";
+        item.append(el("div", { className: "muted" }, `${where} · ${when}`));
+        item.append(el("strong", {}, c.name));
+        item.append(el("p", {}, c.text));
+        const row = el("div", { className: "row" });
+        if (current === "pending") {
+          const ok = el("button", { className: "primary" }, "Approve");
+          ok.onclick = async () => { await fs.updateDoc(fs.doc(db, "comments", d.id), { status: "approved" }); item.remove(); };
+          row.append(ok);
+        } else {
+          const hide = el("button", { className: "ghost" }, "Hide again");
+          hide.onclick = async () => { await fs.updateDoc(fs.doc(db, "comments", d.id), { status: "pending" }); item.remove(); };
+          row.append(hide);
+        }
+        const del = el("button", { className: "danger" }, "Delete");
+        del.onclick = async () => { await fs.deleteDoc(fs.doc(db, "comments", d.id)); item.remove(); };
+        row.append(del);
+        item.append(row);
+        list.append(item);
+      });
+    } catch (err) {
+      console.error(err);
+      list.replaceChildren(el("p", {}, "Could not load comments. If you just signed in for the first time, add your UID (below) to firebase/firestore.rules and deploy the rules. " + err.message));
+    }
+  }
+
+  document.querySelectorAll(".tabs button").forEach((b) => {
+    b.onclick = () => {
+      current = b.dataset.status;
+      document.querySelectorAll(".tabs button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      load();
+    };
+  });
+
+  authMod.onAuthStateChanged(auth, (user) => {
+    authEl.replaceChildren();
+    if (!user) {
+      const b = el("button", { className: "primary" }, "Sign in with Google");
+      b.onclick = () => authMod.signInWithPopup(auth, new authMod.GoogleAuthProvider());
+      authEl.append(b);
+      panel.hidden = true;
+      return;
+    }
+    const info = el("p", { className: "muted" }, `Signed in as ${user.email}. Your UID: `);
+    info.append(el("code", {}, user.uid));
+    const out = el("button", { className: "ghost" }, "Sign out");
+    out.onclick = () => authMod.signOut(auth);
+    authEl.append(info, out);
+    panel.hidden = false;
+    load();
+  });
+}
+</script>
+</body>
+</html>
