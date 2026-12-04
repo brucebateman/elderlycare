@@ -127,6 +127,7 @@ tr:last-child td{border-bottom:none}
 .sources li{break-inside:avoid;margin-bottom:.4em}
 footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
 </style>
+<link rel="stylesheet" href="/community/community.css">
 </head>
 <body>
 
@@ -142,6 +143,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
       <li><a href="#day">A day in 2035</a></li>
       <li><a href="#contrarian">Contrarian</a></li>
       <li><a href="#act">Act now</a></li>
+      <li><a href="#daily">Your say</a></li>
       <li><a href="#future">2030 · 2035</a></li>
     </ul>
     <a class="lang" href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-label="切換至繁體中文">中文</a>
@@ -445,6 +447,54 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
   </div>
 </section>
 
+<!-- QUESTION OF THE DAY -->
+<section id="daily" class="qd">
+  <div class="wrap">
+    <div class="kicker">Question of the day</div>
+    <h2>What do you think?</h2>
+    <p class="lead">Each day we ask one question about living in 2030 or caring for our elders. Share your view and read what others think.</p>
+    <div class="qd-card" style="margin-top:28px">
+      <div class="qd-meta"><span class="qd-date"></span><span class="qd-theme"></span></div>
+      <p class="qd-question">Loading today's question…</p>
+      <div class="cm-grid">
+        <form class="cm-form" novalidate>
+          <label>Your name <input name="name" maxlength="60" autocomplete="name" required></label>
+          <label>Your answer <textarea name="text" maxlength="2000" required></textarea></label>
+          <div class="cm-hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-primary" type="submit">Share my answer</button>
+          <p class="cm-status" role="status" aria-live="polite"></p>
+          <p class="cm-note">Answers are reviewed before they appear. Please don't include phone numbers, addresses or private health details.</p>
+        </form>
+        <div class="cm-list qd-answers" aria-label="Answers"></div>
+      </div>
+    </div>
+    <div class="qd-archive-wrap">
+      <h3>Recent questions</h3>
+      <div class="qd-archive"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GENERAL COMMENTS -->
+<section id="talk">
+  <div class="wrap">
+    <div class="kicker">Join the conversation</div>
+    <h2>Your experience matters</h2>
+    <p class="lead">Caring for a parent, working in care, or planning for your own later years? Tell us what you think about the future of elder care.</p>
+    <div class="cm-grid">
+      <form class="cm-form" novalidate>
+        <label>Your name <input name="name" maxlength="60" autocomplete="name" required></label>
+        <label>Your comment <textarea name="text" maxlength="2000" required></textarea></label>
+        <div class="cm-hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-primary" type="submit">Post comment</button>
+        <p class="cm-status" role="status" aria-live="polite"></p>
+        <p class="cm-note">Comments are reviewed before they appear. Please don't include phone numbers, addresses or private health details.</p>
+      </form>
+      <div class="cm-list" aria-label="Comments"></div>
+    </div>
+  </div>
+</section>
+
 <!-- SISTER SITES -->
 <section id="future" class="sisters">
   <div class="wrap">
@@ -530,5 +580,6 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
   </div>
 </footer>
 
+<script type="module" src="/community/community.js"></script>
 </body>
 </html>
