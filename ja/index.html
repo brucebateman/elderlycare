@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ElderlyCare.io — 2030年以降、私たちは高齢者をどう支えるのか</title>
+<meta name="description" content="ロボット、フィジカルAI、環境センシング、医療の進歩。2030年から2035年の高齢者ケアを、出典に基づいて現実的に見通します。">
+<meta property="og:title" content="ElderlyCare.io — 2030年以降の高齢者ケア">
+<meta property="og:description" content="2030年代半ばには、80歳以上の人口が赤ちゃんの数を上回ります。誰が介護を担うのでしょうか。">
+<meta property="og:url" content="https://www.elderlycare.io/ja/">
+<link rel="alternate" hreflang="en" href="https://www.elderlycare.io/">
+<link rel="alternate" hreflang="zh-Hant" href="https://www.elderlycare.io/zh/">
+<link rel="alternate" hreflang="ja" href="https://www.elderlycare.io/ja/">
+<link rel="alternate" hreflang="x-default" href="https://www.elderlycare.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1d2321; --muted:#56605c; --paper:#faf7f2; --card:#ffffff;
+  --line:#e4ddd2; --accent:#2f6f5e; --accent-soft:#e3efe9;
+  --warm:#c0643b; --warm-soft:#f7e6dc; --gold:#b8892b;
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.8 Inter,"Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,sans-serif}
+h1,h2,h3{font-family:Fraunces,"Noto Serif JP",Georgia,serif;line-height:1.3;margin:0 0 .5em}
+h1{font-size:clamp(2rem,4.6vw,3.3rem);font-weight:700}
+h2{font-size:clamp(1.6rem,3vw,2.3rem);font-weight:700}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0 0 1em}
+a{color:var(--accent)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:80px 0;border-top:1px solid var(--line)}
+.kicker{font-size:.85rem;letter-spacing:.1em;color:var(--warm);font-weight:700;margin-bottom:.6em}
+.lead{font-size:1.15rem;color:var(--muted);max-width:760px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(250,247,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:1.25rem;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0;font-size:.9rem}
+nav ul a{text-decoration:none;color:var(--muted)}
+nav ul a:hover{color:var(--accent)}
+.lang{flex:none;display:flex;border:1.5px solid var(--accent);border-radius:999px;overflow:hidden;font:600 .82rem/1 Inter,"Noto Sans TC","Noto Sans JP",sans-serif}
+.lang a{padding:9px 11px;color:var(--accent);text-decoration:none;white-space:nowrap}
+.lang a+a{border-left:1px solid var(--accent)}
+.lang a:hover{background:var(--accent-soft)}
+.lang a[aria-current]{background:var(--accent);color:#fff}
+@media(max-width:420px){nav .wrap{padding:0 14px;gap:8px}.logo{font-size:1.1rem}.lang a{padding:9px 8px}}
+nav ul li{white-space:nowrap}
+nav .wrap{max-width:1320px}
+@media(max-width:1360px){nav ul{gap:14px;font-size:.84rem}}
+@media(max-width:1210px){nav ul{display:none}}
+
+/* hero */
+.hero{padding:110px 0 90px;border-top:none;background:
+  radial-gradient(circle at 85% 20%,var(--accent-soft) 0,transparent 45%),
+  radial-gradient(circle at 10% 90%,var(--warm-soft) 0,transparent 40%)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-ghost{border:1.5px solid var(--accent);color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.stat b{display:block;font-family:Fraunces,serif;font-size:2rem;color:var(--accent);line-height:1.1}
+.stat span{font-size:.92rem;color:var(--muted)}
+
+/* confidence tags */
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:999px;vertical-align:middle;margin-left:6px;white-space:normal;max-width:100%}
+.t-fact{background:#dfeee6;color:#24584a}
+.t-fcst{background:#e7e5f6;color:#4a4290}
+.t-syn{background:#f6ead2;color:#7a5513}
+.t-vend{background:#f7dfd6;color:#8a3b1d}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.85rem;color:var(--muted);margin-top:18px;align-items:center}
+.legend .tag{margin-left:0}
+
+/* cards & grids */
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card.accent{border-top:5px solid var(--accent)}
+.card.warm{border-top:5px solid var(--warm)}
+.card.gold{border-top:5px solid var(--gold)}
+.card ul{padding-left:1.1em;margin:.4em 0 0}
+.card li{margin-bottom:.35em}
+.card ol{padding-left:1.3em;margin:.4em 0 0}
+.card ol li{margin-bottom:.7em}
+.note{font-size:.88rem;color:var(--muted)}
+blockquote{margin:24px 0;padding:18px 24px;border-left:4px solid var(--warm);background:var(--warm-soft);border-radius:0 12px 12px 0;font-family:"Noto Serif JP",Fraunces,serif;font-size:1.2rem}
+
+/* tables */
+.tbl{overflow-x:auto;margin:24px 0;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f2ede4;font-weight:700;font-size:.85rem;letter-spacing:.03em}
+tr:last-child td{border-bottom:none}
+
+/* timeline */
+.layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0;margin-top:30px;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.layer{padding:26px;background:var(--card)}
+.layer:nth-child(2){background:#f3f8f5}
+.layer:nth-child(3){background:var(--accent-soft)}
+.layer .when{font-family:Fraunces,"Noto Serif JP",serif;font-size:1.5rem;color:var(--accent);font-weight:700}
+
+/* day in life */
+.day{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:800px){.day{grid-template-columns:1fr}}
+.day .card h3{font-size:1.6rem}
+.day .y2030 h3{color:var(--accent)}
+.day .y2035 h3{color:var(--warm)}
+
+/* contrarian */
+.takes{counter-reset:t}
+.take{position:relative;padding:22px 22px 22px 74px;background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:14px}
+.take::before{counter-increment:t;content:counter(t);position:absolute;left:22px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--warm);color:#fff;font-weight:700;display:grid;place-items:center;font-family:Fraunces,serif}
+
+/* sister sites */
+.sisters{background:var(--ink);color:#f3efe8}
+.sisters h2,.sisters h3{color:#fff}
+.sisters .lead{color:#c9c3b8}
+.sister{display:block;text-decoration:none;color:#f3efe8;border:1px solid #3a4441;border-radius:18px;padding:28px;transition:.2s}
+.sister:hover{border-color:#8fc7b5;background:#252c2a}
+.sister .url{font-family:Fraunces,serif;font-size:1.7rem;color:#8fc7b5;font-weight:700}
+.sister ul{padding-left:1.1em;color:#c9c3b8;font-size:.95rem}
+
+/* sources */
+.sources ol{font-size:.86rem;color:var(--muted);columns:2;column-gap:40px;padding-left:1.2em}
+@media(max-width:800px){.sources ol{columns:1}}
+.sources li{break-inside:avoid;margin-bottom:.4em}
+footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+td:first-child{min-width:5.5em}
+body{line-break:strict}
+h1,h2,h3,.qd-question{word-break:auto-phrase}
+</style>
+<link rel="stylesheet" href="/community/community.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Elderly<span>Care</span>.io</a>
+    <ul>
+      <li><a href="#daily">みんなの声</a></li>
+      <li><a href="#gap">介護ギャップ</a></li>
+      <li><a href="#asia">少子化と外国人材</a></li>
+      <li><a href="#physical-ai">フィジカルAI</a></li>
+      <li><a href="#tasks">タスク別</a></li>
+      <li><a href="#medicine">医療</a></li>
+      <li><a href="#day">2035年の1日</a></li>
+      <li><a href="#contrarian">逆張りの視点</a></li>
+      <li><a href="#act">今すぐ行動</a></li>
+      <li><a href="#future">2030 · 2035</a></li>
+    </ul>
+    <div class="lang" role="group" aria-label="言語"><a href="/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文">中文</a><a href="/ja/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="page">日本語</a></div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="kicker">高齢者ケア · 2030 – 2035</div>
+    <h1>2030年代半ばには、80歳以上の人口が赤ちゃんの数を上回ります。<br><em>誰が介護を担うのでしょうか。</em></h1>
+    <p class="lead">答えはヒューマノイドではありません。少なくとも最初は違います。介護ギャップは段階的に埋まっていきます。まず家庭内のセンサーとAI、次に特定の作業をこなすロボット、そして最後にフィジカルAI、つまり自分の頭脳を持つ機械です。何がすでに現実で、何が起こりそうで、何がまだ誇大宣伝なのかを整理しました。</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#physical-ai">ロボットとフィジカルAIの違い</a>
+      <a class="btn btn-ghost" href="#day">2030年と2035年の1日</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>約2.65億人</b><span>2030年代半ばの世界の80歳以上人口。乳児の総数を上回る（国連 WPP 2024）</span></div>
+      <div class="stat"><b>272万人</b><span>2040年度に日本で必要とされる介護職員数。2022年度より57万人多い（厚生労働省）</span></div>
+      <div class="stat"><b>+1,350万人</b><span>現在の比率を維持するだけでも、OECD諸国が2040年までに追加で必要とする介護人材（OECD）</span></div>
+      <div class="stat"><b>約10%</b><span>2019年に何らかの介護ロボットを導入していた日本の介護施設の割合。移乗支援ロボットはわずか2.3%</span></div>
+    </div>
+    <div class="legend">このサイトの読み方： <span class="tag t-fact">出典あり</span> 公表データ <span class="tag t-fcst">予測</span> 出典が明確な予測 <span class="tag t-vend">メーカー発表</span> 企業の発表で、第三者の検証なし <span class="tag t-syn">私たちの見解</span> 分析と総合的な見解
+    </div>
+  </div>
+</header>
+
+<!-- QUESTION OF THE DAY -->
+<section id="daily" class="qd">
+  <div class="wrap">
+    <div class="kicker">今日の質問</div>
+    <h2>あなたはどう思いますか？</h2>
+    <p class="lead">2030年の暮らしや高齢者の介護について、毎日ひとつ質問をお届けします。あなたの考えを共有し、ほかの人の意見も読んでみてください。</p>
+    <div class="qd-card" style="margin-top:28px">
+      <div class="qd-meta"><span class="qd-date"></span><span class="qd-theme"></span></div>
+      <p class="qd-question">今日の質問を読み込んでいます…</p>
+      <div class="cm-grid">
+        <form class="cm-form" novalidate>
+          <label>お名前 <input name="name" maxlength="60" autocomplete="name" required></label>
+          <label>あなたの回答 <textarea name="text" maxlength="2000" required></textarea></label>
+          <div class="cm-hp" aria-hidden="true"><label>ウェブサイト <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-primary" type="submit">回答を送る</button>
+          <p class="cm-status" role="status" aria-live="polite"></p>
+          <p class="cm-note">回答は確認後に掲載されます。電話番号、住所、個人の健康情報は書かないでください。</p>
+        </form>
+        <div class="cm-list qd-answers" aria-label="回答"></div>
+      </div>
+    </div>
+    <div class="qd-archive-wrap">
+      <h3>最近の質問</h3>
+      <div class="qd-archive"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CARE GAP -->
+<section id="gap">
+  <div class="wrap">
+    <div class="kicker">01 · 介護ギャップ</div>
+    <h2>介護を必要とする人は、もう生まれています。介護する人は、まだいません。</h2>
+    <p class="lead">2035年に80歳以上になる人は、全員が今すでに生きています。そのため、これはあらゆる予測の中でも特に確実な数字です。わからないのは、誰がその人たちを支えるのかです。</p>
+    <div class="tbl"><table>
+      <tr><th>地域</th><th>2030年</th><th>2035年</th><th>出典</th></tr>
+      <tr><td>世界、80歳以上</td><td>—</td><td>2030年代半ばに約2億6,500万人</td><td>国連「世界人口推計2024年版」 <span class="tag t-fact">出典あり</span></td></tr>
+      <tr><td>EU27カ国、65歳以上</td><td>1億720万人（23.7%）</td><td>1億1,540万人（25.5%）</td><td>Eurostat EUROPOP2023 <span class="tag t-fcst">予測</span></td></tr>
+      <tr><td>EU27カ国、80歳以上</td><td>3,110万人（6.9%）</td><td>3,510万人（7.8%）</td><td>Eurostat EUROPOP2023 <span class="tag t-fcst">予測</span></td></tr>
+      <tr><td>日本、65歳以上</td><td>3,696万人（30.8%）</td><td>3,773万人（32.3%）</td><td>国立社会保障・人口問題研究所 2023年推計（中位） <span class="tag t-fcst">予測</span></td></tr>
+      <tr><td>米国、65歳以上</td><td>7,120万人（85歳以上：860万人）</td><td>—</td><td>米国国勢調査局 NP2023（agingstats.gov 経由） <span class="tag t-fcst">予測</span></td></tr>
+      <tr><td>中国、60歳以上</td><td>—</td><td>4億人超（30%超）</td><td>国家衛生健康委員会 <span class="tag t-fcst">予測</span></td></tr>
+      <tr><td>台湾、65歳以上</td><td>—</td><td>総人口2,197万人の28.7%</td><td>国家発展委員会 <span class="tag t-fcst">予測</span></td></tr>
+      <tr><td>韓国、65歳以上</td><td>—</td><td>2036年に30%に到達</td><td>韓国統計庁 中位推計 <span class="tag t-fcst">予測</span></td></tr>
+    </table></div>
+    <div class="grid g3">
+      <div class="card accent"><h3>制約はお金ではなく人手</h3><p>日本と台湾には介護費用を負担する力がありますが、人手を確保できません。日本の介護職の有効求人倍率は2026年8月に約3.9倍で、全職業の約1.1倍を大きく上回りました。介護職の賃金は平均賃金の約79%です。 <span class="tag t-fact">出典あり（二次資料）</span></p></div>
+      <div class="card warm"><h3>家族が見えない負担を背負っている</h3><p>EUでは、家族による無償の介護はGDPの約2.5%に相当します。これは公的な介護支出を上回る規模です。公的支出は2070年までにGDP比1.7%から2.6%に増えると予測されています。 <span class="tag t-fact">出典あり（欧州委員会、OECD経由）</span></p></div>
+      <div class="card gold"><h3>台湾の高齢化は速い</h3><p>台湾では2026年時点で、高齢者1人を約3.2人の現役世代が支えており、この比率は下がり続けています。認知症の人は約35万人で、2031年までに47万人を超える見込みです。 <span class="tag t-fcst">予測（国家発展委員会／衛生福利部）</span></p></div>
+    </div>
+    <p class="note" style="margin-top:18px">注：日本の「57万人」は、現在の介護のあり方を前提に算出した<em>必要数</em>です。埋まらない求人数の予測ではありません。また、そのうちどれだけをテクノロジーで減らせるかについて、公式な数字はありません。</p>
+  </div>
+</section>
+
+<!-- BABIES & BORDERS (merged from the SilverTeck Asia brief) -->
+<section id="asia">
+  <div class="wrap">
+    <div class="kicker">02 · 少子化と外国人材</div>
+    <h2>東アジアは、出生数の増加や外国人材の受け入れだけでは解決できない</h2>
+    <p class="lead">台湾、韓国、日本の介護ギャップは、2つの数字に行き着きます。生まれる子どもの数と、受け入れられる介護人材の数です。どちらも、2035年までに状況を変えるほどの速さでは動いていません。</p>
+    <div class="tbl"><table>
+      <tr><th>国</th><th>合計特殊出生率 2024年</th><th>合計特殊出生率 2025年</th><th>何が起きたか</th></tr>
+      <tr><td><strong>台湾</strong></td><td>0.885</td><td><strong>0.695</strong></td><td>過去最大の落ち込み。出生数は107,812人。現在は世界最低（内政部） <span class="tag t-fact">出典あり</span></td></tr>
+      <tr><td><strong>韓国</strong></td><td>0.75</td><td><strong>0.80</strong></td><td>2023年の過去最低0.72から2年連続で上昇。出生数は約25万4,500人で、2021年以降で最多 <span class="tag t-fact">出典あり</span></td></tr>
+      <tr><td><strong>日本</strong></td><td>1.15</td><td><strong>1.14</strong></td><td>10年連続の低下。日本人の出生数は671,236人で、1899年の統計開始以来最少 <span class="tag t-fact">出典あり</span></td></tr>
+    </table></div>
+    <p class="note">人口を維持できる水準（人口置換水準）は2.1です。韓国は回復したとはいえ、その半分にも遠く及びません。</p>
+    <div class="grid g3">
+      <div class="card warm"><h3>お金では出生数は増えなかった</h3><p>韓国の保健福祉相は2023年、2006年以降の少子化対策に約320兆ウォンを投じたと国会で説明しました。それでも出生率は2023年まで下がり続けました。 <span class="tag t-fact">出典あり</span></p><p>2025年の回復を主導したのは、人口の多い1990年代前半生まれの「エコーブーム」世代で、結婚が遅かった30代の女性です。私たちは、これは一部が世代の人数による効果であり、政策がようやく効いた証拠ではないと見ています。人数の少ない世代が30代になれば、回復は弱まるでしょう。 <span class="tag t-syn">私たちの見解</span></p></div>
+      <div class="card accent"><h3>日本は働き手を受け入れているが、介護人材は足りない</h3><p>2025年末の特定技能の在留者は過去最多の390,296人でした。2029年3月までの受け入れ上限は、全分野の合計で約80万5,000人です。介護は、家族の帯同が可能で在留期間の上限がない「特定技能2号」の対象外となっている分野のひとつです。一方、日本が2040年度までに追加で必要とする介護職員は57万人です。 <span class="tag t-fact">出典あり</span></p></div>
+      <div class="card gold"><h3>台湾の外国人介護労働者モデルは限界に近い</h3><p>2026年6月時点で、台湾では約21万2,000人の外国人が住み込みの家庭介護に従事しており、その約4分の3がインドネシア出身です。24時間の住み込みの仕事に就く台湾人はほとんどいません。国家発展委員会は、2030年までに経済全体で48万人の労働力が不足すると予測しています。 <span class="tag t-fact">出典あり</span> 送り出し国でも高齢化が進んでいるため、この供給源は今後さらに細ります。 <span class="tag t-syn">私たちの見解</span></p></div>
+    </div>
+    <p class="note" style="margin-top:18px">私たちの見解：外国人材の受け入れは必要ですが、稼げる時間は数年であって、数十年ではありません。センサーやロボットが介護職の時間を1時間節約するたびに、これ以上増えない人手をより広く活かせます。より詳しいアジア版レポートはこちら： <a href="/ja/asia/">elderlycare.io/ja/asia</a></p>
+  </div>
+</section>
+
+<!-- ROBOTS VS PHYSICAL AI -->
+<section id="physical-ai">
+  <div class="wrap">
+    <div class="kicker">03 · 違いを知る</div>
+    <h2>ロボットとフィジカルAIは同じではない</h2>
+    <p class="lead">どちらも「ロボット」と呼ばれますが、別の機械です。この違いが、何なら人を安全に介護できるのかを決めます。</p>
+    <blockquote>フィジカルAIとは、自律的な頭脳を持つ装置です。自ら認識し、推論し、計画し、行動します。状況が変わっても立て直せます。従来型ロボットは、決められたプログラムか人の操作に従います。</blockquote>
+    <div class="grid g3">
+      <div class="card warm">
+        <h3>従来型ロボット</h3>
+        <p><strong>体はあるが、自分の頭脳はない。</strong>同じ手順を非常に正確に繰り返します。ただし、部屋や相手や作業が変わると対応できません。</p>
+        <ul><li>アザラシ型セラピーロボット「パロ」</li><li>移乗支援ロボット（RIBA／ROBEAR、FUJI「Hug」）</li><li>パナソニック「リショーネ」（ベッドが車いすに変わる介護機器）</li><li>自動服薬支援機</li><li>人が遠隔操作している間のあらゆるヒューマノイド</li></ul>
+      </div>
+      <div class="card gold">
+        <h3>アンビエントAI</h3>
+        <p><strong>頭脳はあるが、体はない。</strong>感知し推論しますが、物を動かすことはできません。2030年には、この第3のカテゴリーが仕事の大半を担います。</p>
+        <ul><li>ミリ波レーダーによる転倒検知（カメラなし）</li><li>ElliQのような音声コンパニオン</li><li>遠隔患者モニタリング、ウェアラブル機器</li><li>LLMを使った健康・記憶支援エージェント</li></ul>
+      </div>
+      <div class="card accent">
+        <h3>フィジカルAI</h3>
+        <p><strong>頭脳と体の両方を持つ。</strong>搭載された基盤モデル（視覚・言語・行動モデルや世界モデル）が、場面を見て、目的を理解し、計画して動き、想定外の事態からも立て直します。</p>
+        <ul><li>フォックスコン／川崎重工「Nurabot」（台湾の病棟）</li><li>Fourier GR-3 ケアボット</li><li>Helixを搭載したFigure 03</li><li>自律動作時の1X NEO</li><li>作為科技（Zuowei）の「天枢」「天璣」介護ヒューマノイド（中国）</li></ul>
+      </div>
+    </div>
+    <div class="tbl"><table>
+      <tr><th></th><th>従来型の介護ロボット</th><th>フィジカルAIの介護システム</th></tr>
+      <tr><td><strong>制御</strong></td><td>固定プログラム、または人による遠隔操作</td><td>搭載AIモデルが認識、計画、行動、立て直しを行う</td></tr>
+      <tr><td><strong>演算</strong></td><td>マイコン／小型チップ</td><td>NVIDIA Jetson Orin／Thorクラス、40–130 W。消費電力500–1,000 Wのロボット内で動作</td></tr>
+      <tr><td><strong>なぜ本体で処理するのか</strong></td><td>—</td><td>制御ループには約10ミリ秒の応答が必要ですが、クラウドとの往復には50–200ミリ秒かかります。映像や健康データも家の中にとどめるべきです。</td></tr>
+      <tr><td><strong>失敗の仕方</strong></td><td>融通が利かず、職員の仕事をかえって増やしがち</td><td>確率的な誤りを起こすため、厳格な安全範囲の設定が必要</td></tr>
+      <tr><td><strong>安全規則</strong></td><td>ISO 13482（2014年）</td><td>ISO 13482 第2版（2026年9月に最終投票）、EU AI法の高リスク規則（2027年12月／2028年8月から）</td></tr>
+      <tr><td><strong>実証データ</strong></td><td>数十年にわたる実証実験、導入は低調</td><td>病院で数カ月分のデータ、家庭のデータはほぼなし</td></tr>
+    </table></div>
+    <div class="card" style="background:var(--warm-soft);border-color:#ecd2c3">
+      <h3>遠隔操作という落とし穴</h3>
+      <p>離れた場所にいる人が操作しているヒューマノイドは、どれほど未来的に見えても、その瞬間は<em>従来型</em>ロボットです。1X NEOなど最初の家庭用ヒューマノイドは、難しい作業を遠隔の操作者に頼っています。ですから、問うべきは「自律型かどうか」ではなく、<strong>「作業時間の何割が自律か」</strong>です。 <span class="tag t-syn">私たちの見解</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- LAYERS -->
+<section id="layers">
+  <div class="wrap">
+    <div class="kicker">04 · 普及の道筋</div>
+    <h2>1台のロボットではなく、3つの層</h2>
+    <p class="lead">制約はAIの賢さではありません。安全性の検証、保険給付、機器の価格、そして介護職の実際の働き方に合うかどうかです。</p>
+    <div class="layers">
+      <div class="layer"><div class="when">現在</div><h3>センサーとソフトウェア</h3><p>見守り、転倒検知、音声エージェント、施設内の搬送ロボット。日本では、調査対象施設の約47%がすでに見守り機器を使っています。 <span class="tag t-fact">出典あり（厚生労働省 2026年）</span></p></div>
+      <div class="layer"><div class="when">2027–2030年</div><h3>作業特化型ロボット</h3><p>移動支援、移乗支援、リハビリ用外骨格、病院内の搬送ロボット、夜間巡回。 <span class="tag t-fcst">予測</span></p></div>
+      <div class="layer"><div class="when">2030年以降</div><h3>身体に触れる介護ヒューマノイド</h3><p>採算と安全認証の両方が成り立つ特定の役割で、ヒューマノイドを導入。日本、中国、台湾の施設が先行します。 <span class="tag t-fcst">予測</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TASKS -->
+<section id="tasks">
+  <div class="wrap">
+    <div class="kicker">05 · ロボットとフィジカルAIが実際に担うこと</div>
+    <h2>タスク別に見る2030年と2035年</h2>
+    <p class="lead">まず失敗例を見てみましょう。日本のある介護施設では、移乗支援ロボットが入居者を「荷物のように」動かすとして、職員が使用を拒みました（James Wright、<em>Robots Won't Save Japan</em>、2023年）。購入されたロボットの多くは、数週間使われただけでしまい込まれました。センサーの導入率は高く、人に触れるロボットの導入率は低い。この差こそが重要な事実です。</p>
+    <div class="tbl"><table>
+      <tr><th>タスク</th><th>2030年：可能性が高い</th><th>2035年：可能性がある</th></tr>
+      <tr><td><strong>抱え上げと移乗</strong></td><td>施設では電動リフトやベッドから車いすへの移乗機器、介護者用の外骨格。家庭での利用はわずか</td><td>認証を受けた日本と中国の施設で、フィジカルAIによる移乗支援</td></tr>
+      <tr><td><strong>移動</strong></td><td>リハビリ用外骨格が医療機関で標準に（Fourier、CYBERDYNE）</td><td>消費者向けの転倒予防ウェアラブルと柔らかい外骨格スーツ</td></tr>
+      <tr><td><strong>転倒</strong></td><td>カメラを使わないミリ波レーダーが介護施設の標準となり、多くの家庭にも普及</td><td>検知だけでなく、歩き方の変化から転倒を予測</td></tr>
+      <tr><td><strong>夜間巡回</strong></td><td>日本と台湾の施設で、センサーと移動ロボットによる巡回</td><td>実際に体を動かして対応できるロボットと連携</td></tr>
+      <tr><td><strong>服薬</strong></td><td>スマート服薬支援機と遠隔モニタリング、病院内の搬送ロボット（Nurabot、DiligentのMoxi）</td><td>家庭用ロボットが薬を取ってきて、用量を確認</td></tr>
+      <tr><td><strong>食事、入浴、排泄の介助</strong></td><td>ほとんどは人が担い、福祉用具で補助</td><td>初の限定的な実証実験。手先の器用さと法的責任が壁</td></tr>
+      <tr><td><strong>家事</strong></td><td>早期導入者が遠隔操作の補助付きヒューマノイドを利用。ロボット掃除機</td><td>約2万ドル以下の消費者向けヒューマノイドが、半自律で洗濯や片付け</td></tr>
+      <tr><td><strong>話し相手と認知機能</strong></td><td>ElliQのようなエージェント、LLMコンパニオン、認知症ケアでのパロ</td><td>記憶と健康支援の機能を備えた、体を持つコンパニオン</td></tr>
+    </table></div>
+
+    <h3 style="margin-top:40px">誰が作っているのか（2026年11月時点）</h3>
+    <div class="grid g2">
+      <div class="card"><h3>フォックスコン Nurabot · 台湾</h3><p>川崎重工、台中栄民総医院と共同で、NVIDIA Jetson Orinを使って開発されました。フォックスコンによると、1日75–80件の作業をこなし、看護業務の負担を約30%減らし、看護師1人あたり1日2–3時間を節約します。「健康台湾」計画のもとで、ほかの病院や介護施設にも広がっています。 <span class="tag t-vend">メーカー発表</span></p></div>
+      <div class="card"><h3>1X NEO · 家庭用ヒューマノイド</h3><p>価格は2万ドル、または月額499ドル。2025年10月に予約受付を開始し、年産1万台の工場が2026年4月に稼働しました。2026年10月中旬の時点で、顧客への納入は確認できていません。難しい作業は遠隔の操作者に頼っています。 <span class="tag t-fact">出典あり</span></p></div>
+      <div class="card"><h3>Fourier GR-3 ケアボット</h3><p>身長165cmの介護用ヒューマノイドで、稼働時間は約3時間。まず高齢者施設と病院を対象としています。発表済みですが、まだ広く商用化されていません。販売代理店の提示価格は約10万ドルから25万ドルと幅があります。 <span class="tag t-syn">価格は未確認</span></p></div>
+      <div class="card"><h3>ElliQ · ニューヨーク州</h3><p>ニューヨーク州高齢者局は2022年からElliQのプログラムを実施しており、孤独感が大きく減ったと報告しています。ただし、データは自己申告で、メーカーと共同で発表されたものであり、対照群もありません。 <span class="tag t-vend">メーカー関与のデータ</span></p></div>
+      <div class="card"><h3>Tesla OptimusとFigure 03</h3><p>Optimusは商用化されておらず、テスラの計画は何度も遅れています。Figureは2026年4月までに350台以上を、主にBMWのスパータンバーグ工場などに納入したとしています。家庭向けはまだアルファ段階です。 <span class="tag t-fact">出典あり</span></p></div>
+      <div class="card"><h3>中国の国家実証事業</h3><p>2025–2027年の高齢者介護ロボット実証事業では、家庭用製品ごとに少なくとも200世帯での試験が求められます。深圳の作為科技は2026年6月に介護ヒューマノイドを公開しました。 <span class="tag t-fact">出典あり</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDICINE -->
+<section id="medicine">
+  <div class="wrap">
+    <div class="kicker">06 · 医療のブレークスルー</div>
+    <h2>静かな革命：衰えをより早く見つける</h2>
+    <p class="lead">介護需要にとって、2030年までの最大の変化は、おそらく治療薬ではありません。安価な早期診断と予防です。これによって、ケアの始まりが何年も早まり、場所も家庭へと移ります。</p>
+    <div class="tbl"><table>
+      <tr><th>技術</th><th>現状</th><th>わかっていること</th></tr>
+      <tr><td><strong>アルツハイマー病の血液検査（p-tau217）</strong></td><td><span class="tag t-fact">確立済み</span></td><td>米FDAは、富士レビオのLumipulse検査を2025年5月に、ロシュのElecsys pTau217を2026年に認可しました。2030年までに、かかりつけ医での日常的な検査になる可能性が高いと見られます。</td></tr>
+      <tr><td><strong>抗アミロイド抗体</strong></td><td><span class="tag t-fact">確立済み</span> 価値には議論あり</td><td>レカネマブとドナネマブは承認済みで、進行をわずかに遅らせます。患者がどの程度の恩恵を受けるかについては、専門家の間でまだ意見が分かれています。</td></tr>
+      <tr><td><strong>GLP-1薬と認知症</strong></td><td>症状のあるアルツハイマー病では失敗</td><td>セマグルチドはEVOKE試験で主要評価項目を達成できませんでした（2025年11月）。予防効果はまだ試験されていません。GLP-1薬による筋肉量の減少は、超高齢者にとってフレイルのリスクになります。</td></tr>
+      <tr><td><strong>遠隔患者モニタリング</strong></td><td><span class="tag t-fact">確立済み</span></td><td>2026年1月から、米国のメディケアは月にわずか2日分のデータでもモニタリングに支払いを行っています（新コード99445、99470）。</td></tr>
+      <tr><td><strong>レーダーによる転倒検知、ウェアラブル</strong></td><td>確立済み。2030年までに標準へ</td><td>家庭と介護施設での、カメラを使わない検知。</td></tr>
+      <tr><td><strong>AIが発見した薬</strong></td><td><span class="tag t-fcst">可能性が高い 2030–31年ごろ</span></td><td>Insilicoのrentosertib（肺線維症）は2026年9月に第3相試験に入り、主要評価の完了は2029年10月ごろの見込みです。</td></tr>
+      <tr><td><strong>体内での遺伝子編集</strong></td><td><span class="tag t-fcst">2035年までに可能性あり</span></td><td>Verve（現在はイーライリリー傘下）の、1回の投与でLDLコレステロールを下げる治療は有望です。一方、Intelliaの試験では2025年に患者1人が死亡し、FDAが試験を差し止めました。安全性が関門です。</td></tr>
+      <tr><td><strong>ブレイン・コンピューター・インターフェース</strong></td><td><span class="tag t-fcst">2035年までに可能性あり</span> 麻痺の患者向け</td><td>Neuralink、Synchron、Precisionは、重度の麻痺とALSを対象としています。一般的な老化への利用は、まだ推測の域を出ません。</td></tr>
+      <tr><td><strong>老化細胞除去薬、細胞の初期化、長寿薬</strong></td><td><span class="tag t-syn">推測段階</span></td><td>Altos、Retro、NewLimit、Calicoは豊富な資金を持っています。2035年までの承認は見込まれていません。また「生物学的年齢」の時計はバイオマーカーであり、臨床上の成果ではありません。</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section id="stack">
+  <div class="wrap">
+    <div class="kicker">07 · 機械の中身</div>
+    <h2>ボトルネックは知能ではなく、メモリーと触覚</h2>
+    <div class="grid g2">
+      <div class="card accent"><h3>頭脳</h3><p>NVIDIA Jetson Thorの演算性能は約2,070 FP4 TFLOPSですが、メモリー帯域幅は273 GB/sしかありません。70億パラメーターのロボット用モデルでは、自分の重みを読み込むだけで、20ミリ秒の制御ループ1回分の時間を超えることがあります。<strong>ロボットの限界を決めるのはTOPSではなく帯域幅です。</strong> <span class="tag t-syn">Omdiaの分析</span></p></div>
+      <div class="card warm"><h3>触覚</h3><p>ヒューマノイドは、6–12台のカメラ、レーダー、手首と足首の力・トルクセンサー、約28個の関節トルクセンサー、触覚を持つ皮膚を備えています。低コストの力覚・触覚センサーは、まだ量産規模では実現していません。高齢者ケアに必要なのは、まさにこのやさしく正確な力です。 <span class="tag t-syn">Omdiaの分析</span></p></div>
+      <div class="card gold"><h3>コストの推移</h3><p>ヒューマノイド1台あたりのセンサー費用の合計は、現在の約3,500ドルから2035年には約350ドルに下がると予測されています。固体LiDARは約5,000ドルから約50ドルになります。消費者向けヒューマノイドは2028年ごろに2万ドルを下回ります。 <span class="tag t-fcst">予測（Omdia）</span></p></div>
+      <div class="card"><h3>バッテリー</h3><p>約3時間という稼働時間（GR-3）は、介護ならではの弱点です。夜間巡回には8時間以上の稼働か、自動充電が必要です。 <span class="tag t-syn">私たちの見解</span></p></div>
+    </div>
+    <h3 style="margin-top:40px">ヒューマノイドは何台になるのか。予測には約7倍の開きがある</h3>
+    <div class="tbl"><table>
+      <tr><th>出典</th><th>2030年</th><th>2035年</th></tr>
+      <tr><td>Omdia（2026年1月）</td><td>—</td><td>年間260万台、フィジカルAI市場は1兆1,450億ドル</td></tr>
+      <tr><td>ゴールドマン・サックス（2024年2月、基本シナリオ）</td><td>出荷25万台超</td><td>140万台、380億ドル</td></tr>
+      <tr><td>ゴールドマン・サックス（2026年9月改定、二次報道）</td><td>約89万台</td><td>約650万台、約1,380億ドル</td></tr>
+      <tr><td>BofAグローバル・リサーチ</td><td>—</td><td>年間出荷1,000万台</td></tr>
+      <tr><td>モルガン・スタンレー</td><td>—</td><td>稼働台数1,300万台</td></tr>
+    </table></div>
+    <p class="note">すべて予測値です。どの予測でも、最初に購入するのは工場と物流です。2035年までに高齢者ケアが占める割合は、ヒューマノイド台数の数%にとどまるでしょう。この数字を単独で示した資料はありません。 <span class="tag t-syn">私たちの見解</span></p>
+  </div>
+</section>
+
+<!-- ECONOMICS & POLICY -->
+<section id="policy">
+  <div class="wrap">
+    <div class="kicker">08 · 資金と政策</div>
+    <h2>介護は突破口となる市場。アジアの政府が補助するから</h2>
+    <p class="lead">介護ロボット市場は、約36億ドル（2026年）から100億ドル以上（2035年）に成長すると推定されています。 <span class="tag t-fcst">予測（Omdia）</span></p>
+    <div class="grid g2">
+      <div class="card"><h3>日本</h3><p>経済産業省の2026年度フィジカルAI予算は3,873億円で、2040年までに約1,000万台のAIロボットを目標としています。44者が参加する国家プラットフォームは、2028年の稼働を目指しています。厚生労働省はこれまで経済産業省より慎重で、それが導入を遅らせてきました。</p></div>
+      <div class="card"><h3>中国</h3><p>国務院の2025年の高齢者ケア改革指針、2025–2027年のロボット実証事業、2026年1月の措置は、いずれもリハビリ・介護ロボットの施設への導入を後押ししています。シルバー経済は、2035年以降の「重要な柱」と公式に位置づけられています。</p></div>
+      <div class="card"><h3>台湾</h3><p>「長期ケア3.0」は、「10分で届くケア圏」、退院から介護サービス開始まで1日未満、認知症の対象拡大を目標としています。フォックスコンのロボットは「健康台湾」計画の中で稼働しています。</p></div>
+      <div class="card"><h3>米国とEU</h3><p>米国のメディケアは遠隔モニタリングに支払いますが、ヒューマノイドやコンパニオンロボットは対象外です。EU AI法の高リスク規則は、デジタル・オムニバスによる延期を経て、2027年12月（附属書III）と2028年8月（規制対象製品に組み込まれたAI）に始まります。</p></div>
+    </div>
+    <p class="note" style="margin-top:18px">私たちの見解：支払いは、測定された成果についてきます。見守りは2030年までに給付対象となり、作業特化型ロボットは施設の人件費削減で賄われるでしょう。家庭用ヒューマノイドには、サブスクリプション（NEOの月額499ドルなど）か、まだ存在しない介護保険商品が必要です。</p>
+  </div>
+</section>
+
+<!-- ETHICS -->
+<section id="ethics">
+  <div class="wrap">
+    <div class="kicker">09 · 倫理と人のぬくもり</div>
+    <h2>まず尊厳、次に効率</h2>
+    <div class="grid g2">
+      <div class="card accent"><h3>尊厳</h3><p>人に触れるロボットは、介護職のために設計するのではなく、介護職と一緒に設計しなければなりません。介護職が最も大切にしているのは、作業の速さではなく、関係を築く時間です。</p></div>
+      <div class="card warm"><h3>監視</h3><p>環境センシングは、近い将来に最も役立つ技術であると同時に、最もプライバシーに踏み込む技術でもあります。映像と健康データは、家の中の機器で処理すべきです。遠隔操作ロボットでは、見知らぬ人が家の中を見ることができるため、同意と記録が欠かせません。</p></div>
+      <div class="card gold"><h3>正直なコンパニオン</h3><p>AIコンパニオンは愛着を生みます。自分が機械であることを常に伝えるべきであり、利用時間を増やすために人間関係を装ってはなりません。EU AI法の透明性規則は2026年8月から適用されています。</p></div>
+      <div class="card"><h3>雇用</h3><p>証拠を見る限り、2035年までに大量の失業が起きる可能性は低そうです。NBERのある研究では、ロボットを導入した日本の介護施設は、職員数が3–8%<em>多い</em>という結果でした。本当のリスクは、技能の低下と、働く人への監視の強化です。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DAY IN LIFE -->
+<section id="day">
+  <div class="wrap">
+    <div class="kicker">10 · ある1日</div>
+    <h2>林さん、85歳、台北</h2>
+    <p class="lead">ひとりの女性、2つの未来。どちらも、上で紹介した証拠をもとに描いたシナリオです。 <span class="tag t-syn">私たちの見解</span></p>
+    <div class="day">
+      <div class="card y2030">
+        <h3>2030年</h3>
+        <p>天井のレーダーが、カメラを使わずに、夜間の睡眠と歩行を記録します。音声コンパニオンは心臓の薬の時間を知らせ、カフのいらないウェアラブル機器から血圧を記録します。2年前の血液検査で早期のアミロイドが見つかったため、エージェントが毎月、記憶のチェックを行います。薬はスマート服薬支援機から出てきます。</p>
+        <p>週に3回ヘルパーが訪れ、床はロボット掃除機が掃除します。転倒すると、レーダーが数秒で助けを呼びますが、抱え起こすには、やはり人が来なければなりません。入院中は、Nurabotのようなロボットが薬を運び、体に触れる仕事は看護師が行います。<strong>自宅にヒューマノイドはいません。</strong></p>
+      </div>
+      <div class="card y2035">
+        <h3>2035年</h3>
+        <p>娘が、月およそ300–500ドルで家庭用ヒューマノイドをリースしています（私たちの推定であり、公表された予測ではありません）。片付けや洗濯をし、物を取ってきて、階段では体を支えてくれます。ベッドから起こすときは、今も電動リフトか介護職の手を借ります。</p>
+        <p>デイサービスセンターでは、認証を受けたフィジカルAIロボットが移乗と夜間巡回を手伝います。コンパニオンは長期記憶を持ち、主治医のAIとも連携します。<strong>2030年からの最大の恩恵は、ロボットではありません。</strong>認知症が5年早く見つかり、フレイルの進行を遅らせられたことです。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTRARIAN -->
+<section id="contrarian">
+  <div class="wrap">
+    <div class="kicker">11 · 逆張りの視点</div>
+    <h2>誇大宣伝が見誤っていること</h2>
+    <div class="takes">
+      <div class="take"><h3>少なくとも2032年までは、アンビエントAIと単純なロボットの組み合わせがヒューマノイドに勝る</h3><p>調査対象となった日本の施設の約47%が見守り機器を使う一方、人に触れるロボットは10%前後で頭打ちです。協働ロボットと移動ロボットの波はすでに来ています。ヒューマノイドの物語は、まだ始まったばかりです。</p></div>
+      <div class="take"><h3>薬と診断が減らす需要は、ロボットが増やす供給より大きいかもしれない</h3><p>フレイルを1年遅らせるごとに、24時間介護が1年分減ります。反対の見方もあります。GLP-1薬は症状のあるアルツハイマー病では失敗し、筋肉量の減少は超高齢者にとって現実のリスクです。</p></div>
+      <div class="take"><h3>ボトルネックは知能ではなく、メモリーと触覚</h3><p>ロボット用DRAMは高くなっており、力覚・触覚センサーは産業化されていません。高齢者ケアは、どんな工場の仕事よりも、やさしく正確な力を必要とします。</p></div>
+      <div class="take"><h3>遠隔操作は隠れたビジネスモデル</h3><p>初期の家庭用ヒューマノイドは、一部が遠隔操作です。労働を<em>代替</em>する前に、まず労働の<em>裁定取引</em>（遠隔の介護者の活用）になります。</p></div>
+      <div class="take"><h3>独立した証拠を求めよう</h3><p>看護業務の30%削減や孤独感の大幅な低下といった数字は、メーカーやその提携先によるもので、対照群がありません。心強い結果ですが、まだ証明されてはいません。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACT NOW (merged from the SilverTeck Asia brief) -->
+<section id="act">
+  <div class="wrap">
+    <div class="kicker">12 · 今すぐ行動</div>
+    <h2>今後3年間にすべきこと</h2>
+    <p class="lead">以下は提言であり、調査結果ではありません。2029年ごろまでの決断が、2035年に誰がフィジカルAIのケアを受けられるかを決めます。 <span class="tag t-syn">私たちの見解</span></p>
+    <div class="grid g2">
+      <div class="card accent">
+        <h3>政策立案者の方へ</h3>
+        <ol>
+          <li><strong>給付の対象にする。</strong>普及を広げるには、まず介護保険に見守り機器と作業特化型ロボットの給付項目が必要です。経済産業省の研究開発費と、介護保険による購入補助を組み合わせる日本の方式は、出発点となるひな型です。</li>
+          <li><strong>固まる前にルールづくりに加わる。</strong>ISO 13482第2版とEU AI法における、身体に触れるケアの要件づくりに、今すぐ参加しましょう。3年で答えが必要な仕組みの承認に、7年かかることがないようにするためです。</li>
+          <li><strong>介護データを国内・家庭内にとどめる。</strong>健康データと映像データを機器上または国内で処理することを、認証の条件にしましょう。利用者を守ると同時に、安価な輸入プラットフォームに対する国内メーカーの強みにもなります。</li>
+          <li><strong>失敗が許される試験に資金を出す。</strong>公的な介護施設で、対照群を置いた支援付きの試験に資金を出しましょう。次の証拠を、メーカーから独立したものにするためです。</li>
+        </ol>
+      </div>
+      <div class="card warm">
+        <h3>起業家と投資家の方へ</h3>
+        <ol>
+          <li><strong>工場ではなく、アジアの住まいに合わせて設計する。</strong>狭い住戸、玄関の段差、畳、細い廊下は、工場向けに作られたヒューマノイドの大半を立ち往生させます。幅の狭い台座、柔らかい足、音声優先で考えましょう。</li>
+          <li><strong>売上だけでなく、データのために導入する。</strong>転倒、移乗、服薬、苦痛や動揺といった実際の介護場面こそ、勝者を分ける学習データです。</li>
+          <li><strong>公共調達を販売チャネルと考える。</strong>日本の介護ロボット補助対象リスト、台湾の「長期ケア3.0」、中国の200世帯試験ルールは、いずれも受注につながる経路です。</li>
+          <li><strong>安全な抱え上げが、まだ誰も手にしていない大きな賞です。</strong>転倒後の抱え起こし、移乗、入浴介助を、実際の家庭で、家族が払える価格で実現した例はまだありません。</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GENERAL COMMENTS -->
+<section id="talk">
+  <div class="wrap">
+    <div class="kicker">会話に参加する</div>
+    <h2>あなたの経験を聞かせてください</h2>
+    <p class="lead">親の介護をしている方、介護の仕事をしている方、自分の老後を考えている方。高齢者ケアの未来について、考えをお聞かせください。</p>
+    <div class="cm-grid">
+      <form class="cm-form" novalidate>
+        <label>お名前 <input name="name" maxlength="60" autocomplete="name" required></label>
+        <label>コメント <textarea name="text" maxlength="2000" required></textarea></label>
+        <div class="cm-hp" aria-hidden="true"><label>ウェブサイト <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-primary" type="submit">コメントを送る</button>
+        <p class="cm-status" role="status" aria-live="polite"></p>
+        <p class="cm-note">コメントは確認後に掲載されます。電話番号、住所、個人の健康情報は書かないでください。</p>
+      </form>
+      <div class="cm-list" aria-label="コメント"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SISTER SITES -->
+<section id="future" class="sisters">
+  <div class="wrap">
+    <div class="kicker" style="color:#e9a07d">さらに詳しく</div>
+    <h2>より大きな全体像を見る</h2>
+    <p class="lead">高齢者ケアは、より大きな変化の一部です。同じ技術が日常生活をどう変えるのかも見てみましょう。</p>
+    <div class="grid g2" style="margin-top:28px">
+      <a class="sister" href="https://www.lifein2030.ai" target="_blank" rel="noopener">
+        <div class="url">lifein2030.ai →</div>
+        <p>近い未来：壁の中のAI。</p>
+        <ul><li>見えない介護者：レーダー、遠隔モニタリング、音声エージェント</li><li>p-tau217の10年：認知症の早期診断</li><li>ロボットの実験場となる病院</li><li>日本の介護ロボットが物置にしまわれた理由</li></ul>
+      </a>
+      <a class="sister" href="https://lifein2035.ai" target="_blank" rel="noopener">
+        <div class="url">lifein2035.ai →</div>
+        <p>次の段階：フィジカルAIがやって来る。</p>
+        <ul><li>2万ドルのヒューマノイドが登場、まずは施設から</li><li>年間260万台のヒューマノイド、そのうち何台が介護を担うのか</li><li>センサー費用は3,500ドルから350ドルへ</li><li>ISO 13482第2版とEU AI法：「触れる」ための免許</li></ul>
+      </a>
+      <a class="sister" href="/ja/asia/">
+        <div class="url">アジア版レポート →</div>
+        <p>台湾、日本、韓国に関する、より詳しい政策・スタートアップ向けレポート。</p>
+        <ul><li>外国人材の受け入れだけではギャップを埋められない理由</li><li>6種類のロボットと、それぞれの成熟度</li><li>30 m²の住戸と畳に合わせた設計</li><li>市場の主要企業と中国という要因</li></ul>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SOURCES -->
+<section class="sources" id="sources">
+  <div class="wrap">
+    <div class="kicker">出典</div>
+    <h2>数字の出どころ</h2>
+    <p class="note">フィジカルAI市場、ヒューマノイド、センサー費用、介護ロボットの数字は、Bruce Batemanが発表したOmdiaの調査に基づきます（"Unlocking Physical AI" 2026年10月、"Physical AI in Japan" 2026年7月）。メーカー発表の数字には、その旨を表示しています。予測は事実ではありません。数字を利用する前に、必ず一次資料をご確認ください。以下の出典の多くは英語です。</p>
+    <ol>
+      <li><a href="https://population.un.org/wpp/assets/Files/WPP2024_Key-Messages.pdf">国連経済社会局「世界人口推計2024年版」主なメッセージ</a></li>
+      <li><a href="https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/proj_23np?geo=EU27_2020&projection=BSL&sex=T&age=Y_GE65&age=Y_GE80&sinceTimePeriod=2030&untilTimePeriod=2035&format=JSON&lang=EN">Eurostat EUROPOP2023 人口推計</a></li>
+      <li><a href="https://www.ipss.go.jp/pp-zenkoku/j/zenkoku2023/pp2023_gaiyou.pdf">国立社会保障・人口問題研究所「日本の将来推計人口（令和5年推計）」</a></li>
+      <li><a href="https://agingstats.gov/docs/LatestReport/Excel/2024/Population.xlsx">米国 高齢化関連統計に関する連邦省庁間フォーラム</a></li>
+      <li><a href="https://english.www.gov.cn/news/202501/10/content_WS67805ca4c6d0868f4e8eea64.html">中国政府網：高齢者ケア改革指針</a></li>
+      <li><a href="https://rti.org.tw/en/news?pid=228978&uid=3">RTI（台湾国際放送）：国家発展委員会の人口推計</a></li>
+      <li><a href="https://www.taipeitimes.com/News/front/archives/2025/12/23/2003849347">Taipei Times：台湾の認知症人口の推計</a></li>
+      <li><a href="https://www.oecd.org/en/publications/beyond-applause-improving-working-conditions-in-long-term-care_27d33ab3-en/full-report/component-9.html">OECD：Beyond Applause（介護人材に関する報告書）</a></li>
+      <li><a href="https://www.digitaltoday.co.kr/en/view/125285/can-ai-robots-help-japan-tackle-care-worker-shortages-driven-by-ageing">Digital Today：日本の介護人材不足</a></li>
+      <li><a href="https://nobusato.jp/en/blog/japan-care-workers-2040-shortfall">厚生労働省の2040年介護職員必要数の分析</a></li>
+      <li><a href="https://www.cornellpress.cornell.edu/robots-wont-save-japan-eldercare-reality-care-robots-james-wright-09-12-2023/">James Wright, Robots Won't Save Japan（コーネル大学出版局、2023年）</a></li>
+      <li><a href="https://aparc.fsi.stanford.edu/asiahealthpolicy/node/21242">スタンフォード大学APARC：Egglestonほか、日本の介護施設におけるロボット</a></li>
+      <li><a href="https://news.northeastern.edu/2026/05/22/physical-ai-explained-robotics/">ノースイースタン大学：フィジカルAIの解説</a></li>
+      <li><a href="https://blogs.nvidia.com/blog/foxconn-smart-hospital-robot/">NVIDIA：フォックスコンのNurabot</a></li>
+      <li><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Foxconn-and-Taiwan-Medical-Centers-Bring-Agentic-and-Physical-AI-to-Healthy-Taiwan/default.aspx">NVIDIA／フォックスコン：健康台湾（2026年）</a></li>
+      <li><a href="https://www.cnn.com/2025/09/12/tech/taiwan-nursing-robots-nurabot-foxconn-nvidia-hnk-spc">CNN：台湾の看護ロボット</a></li>
+      <li><a href="https://physicalailab.io/en/1x-neo-price-preorder-delivery-status/">1X NEOの価格と納入状況の追跡</a></li>
+      <li><a href="https://robozaps.com/products/fourier-gr-3">Fourier GR-3 製品ページ</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Optimus_(robot)">Tesla Optimus：概要</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Figure_AI">Figure AI：概要</a></li>
+      <li><a href="https://aging.ny.gov/news/nysofa-extends-partnership-provide-elliq-ai-companion-program-older-adults-announces-new">ニューヨーク州高齢者局：ElliQプログラム</a></li>
+      <li><a href="https://triviumchina.com/2025/06/11/regulators-launch-pilot-program-for-elderly-care-robots/">Trivium China：高齢者介護ロボットの実証事業</a></li>
+      <li><a href="https://english.www.gov.cn/policies/policywatch/202604/29/content_WS69f19a6bc6d00ca5f9a0ab0c.html">中国政府網：シルバー経済のロードマップ（2026年）</a></li>
+      <li><a href="https://www.taiwannews.com.tw/news/6059633">Taiwan News：長期ケア3.0</a></li>
+      <li><a href="https://glp-1.science/blog/semaglutide-alzheimers-evoke-trial-results">EVOKE試験：セマグルチドのアルツハイマー病に対する結果</a></li>
+      <li><a href="https://clinicaltrials.gov/study/NCT07687459">ClinicalTrials.gov：rentosertib 第3相試験</a></li>
+      <li><a href="https://www.sec.gov/Archives/edgar/data/1652130/000119312526076550/ntla-20251231.htm">Intellia 2025会計年度 年次報告書（10-K）</a></li>
+      <li><a href="https://www.nixonlawgroup.com/resources/cms-finalizes-2026-remote-monitoring-reimbursement-updates-what-changed-for-rpm-and-rtm">CMS：2026年の遠隔モニタリングコード</a></li>
+      <li><a href="https://www.goldmansachs.com/insights/articles/the-global-market-for-robots-could-reach-38-billion-by-2035">ゴールドマン・サックス：ヒューマノイドロボット市場</a></li>
+      <li><a href="https://www.cnbc.com/2025/04/29/how-to-play-a-5-trillion-market-for-humanoid-robots-by-2050.html">CNBC：モルガン・スタンレーとBofAのヒューマノイド予測</a></li>
+      <li><a href="https://www.oecd.org/en/publications/health-at-a-glance-europe-2024_b3704e14-en/full-report/component-76.html">OECD：Health at a Glance: Europe 2024</a></li>
+      <li><a href="https://www.taipeitimes.com/News/taiwan/archives/2026/04/06/2003855103">Taipei Times：台湾の2025年の合計特殊出生率0.695（内政部）</a></li>
+      <li><a href="https://focustaiwan.tw/society/202603160014">Focus Taiwan：台湾の2025年の出生数</a></li>
+      <li><a href="https://www.koreatimes.co.kr/economy/20260225/no-of-newborns-hits-4-year-high-in-2025">Korea Times：韓国の2025年の出生数と出生率</a></li>
+      <li><a href="https://www.asiae.co.kr/en/article/2026022509505496898">Asia Economy：韓国の2025年の回復を30代女性が主導</a></li>
+      <li><a href="https://www.asiae.co.kr/en/article/2023033115065594764">Asia Economy：2006年以降の少子化対策に320兆ウォン</a></li>
+      <li><a href="https://www.nippon.com/en/japan-data/h02802/">Nippon.com：日本の2025年の出生数と出生率（厚生労働省）</a></li>
+      <li><a href="https://www.nippon.com/en/news/yjj2026032700648">時事通信／Nippon.com：特定技能の在留者390,296人（2025年末）</a></li>
+      <li><a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2025/12/23/japan-eyes-capping-foreign-workers-at-426000-under-new-training-system">The Star：日本の特定技能の受け入れ上限、2029年3月までに約80万5,000人</a></li>
+      <li><a href="https://focustaiwan.tw/society/202608290002">Focus Taiwan：住み込みの外国人介護労働者21万2,000人、国家発展委員会の2030年人手不足予測</a></li>
+      <li><a href="https://www.taipeitimes.com/News/front/archives/2026/04/26/2003856247">Taipei Times：住み込み介護に就く台湾人はほとんどいない</a></li>
+      <li><a href="https://taipeitimes.com/News/taiwan/archives/2024/08/09/2003821988">Taipei Times：外国人介護労働者の77%がインドネシア出身（2024年）</a></li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © 2026 ElderlyCare.io · <a href="https://www.lifein2030.ai">lifein2030.ai</a>、<a href="https://lifein2035.ai">lifein2035.ai</a> と同じシリーズのサイトです · 最終更新：2026年11月。予測は変わることがあります。このページは医学的な助言ではありません。
+  </div>
+</footer>
+
+<script type="module" src="/community/community.js"></script>
+</body>
+</html>

@@ -10,6 +10,8 @@
 <meta property="og:url" content="https://www.elderlycare.io/zh/">
 <link rel="alternate" hreflang="en" href="https://www.elderlycare.io/">
 <link rel="alternate" hreflang="zh-Hant" href="https://www.elderlycare.io/zh/">
+<link rel="alternate" hreflang="ja" href="https://www.elderlycare.io/ja/">
+<link rel="alternate" hreflang="x-default" href="https://www.elderlycare.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
@@ -42,11 +44,16 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0;font-size:.9rem}
 nav ul a{text-decoration:none;color:var(--muted)}
 nav ul a:hover{color:var(--accent)}
-.lang{flex:none;padding:6px 14px;border:1.5px solid var(--accent);border-radius:999px;color:var(--accent);text-decoration:none;font-size:.85rem;font-weight:600;font-family:Inter,sans-serif}
-.lang:hover{background:var(--accent);color:#fff}
+.lang{flex:none;display:flex;border:1.5px solid var(--accent);border-radius:999px;overflow:hidden;font:600 .82rem/1 Inter,"Noto Sans TC","Noto Sans JP",sans-serif}
+.lang a{padding:9px 11px;color:var(--accent);text-decoration:none;white-space:nowrap}
+.lang a+a{border-left:1px solid var(--accent)}
+.lang a:hover{background:var(--accent-soft)}
+.lang a[aria-current]{background:var(--accent);color:#fff}
+@media(max-width:420px){nav .wrap{padding:0 14px;gap:8px}.logo{font-size:1.1rem}.lang a{padding:9px 8px}}
 nav ul li{white-space:nowrap}
-@media(max-width:1240px){nav ul{gap:14px;font-size:.84rem}}
-@media(max-width:1100px){nav ul{display:none}}
+nav .wrap{max-width:1320px}
+@media(max-width:1360px){nav ul{gap:14px;font-size:.84rem}}
+@media(max-width:1210px){nav ul{display:none}}
 
 /* hero */
 .hero{padding:110px 0 90px;border-top:none;background:
@@ -126,7 +133,9 @@ tr:last-child td{border-bottom:none}
 @media(max-width:800px){.sources ol{columns:1}}
 .sources li{break-inside:avoid;margin-bottom:.4em}
 footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+td:first-child{min-width:5.5em}
 </style>
+<link rel="stylesheet" href="/community/community.css">
 </head>
 <body>
 
@@ -134,6 +143,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
   <div class="wrap">
     <a class="logo" href="#top">Elderly<span>Care</span>.io</a>
     <ul>
+      <li><a href="#daily">每日一問</a></li>
       <li><a href="#gap">照護缺口</a></li>
       <li><a href="#asia">少子化與移工</a></li>
       <li><a href="#physical-ai">機器人與實體 AI</a></li>
@@ -144,7 +154,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
       <li><a href="#act">現在就行動</a></li>
       <li><a href="#future">2030 · 2035</a></li>
     </ul>
-    <a class="lang" href="/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+    <div class="lang" role="group" aria-label="語言"><a href="/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文" aria-current="page">中文</a><a href="/ja/" hreflang="ja" lang="ja" aria-label="日本語">日本語</a></div>
   </div>
 </nav>
 
@@ -172,6 +182,34 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
     </div>
   </div>
 </header>
+
+<!-- QUESTION OF THE DAY -->
+<section id="daily" class="qd">
+  <div class="wrap">
+    <div class="kicker">每日一問</div>
+    <h2>您怎麼看？</h2>
+    <p class="lead">我們每天提出一個問題，關於 2030 年的生活或長者照護。歡迎分享您的看法，也看看其他人怎麼想。</p>
+    <div class="qd-card" style="margin-top:28px">
+      <div class="qd-meta"><span class="qd-date"></span><span class="qd-theme"></span></div>
+      <p class="qd-question">正在載入今天的問題…</p>
+      <div class="cm-grid">
+        <form class="cm-form" novalidate>
+          <label>您的姓名 <input name="name" maxlength="60" autocomplete="name" required></label>
+          <label>您的回答 <textarea name="text" maxlength="2000" required></textarea></label>
+          <div class="cm-hp" aria-hidden="true"><label>網站 <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-primary" type="submit">送出我的回答</button>
+          <p class="cm-status" role="status" aria-live="polite"></p>
+          <p class="cm-note">回答經審核後才會顯示。請勿填寫電話、地址或個人健康資訊。</p>
+        </form>
+        <div class="cm-list qd-answers" aria-label="回答"></div>
+      </div>
+    </div>
+    <div class="qd-archive-wrap">
+      <h3>近期問題</h3>
+      <div class="qd-archive"></div>
+    </div>
+  </div>
+</section>
 
 <!-- CARE GAP -->
 <section id="gap">
@@ -346,7 +384,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
       <tr><td>美銀全球研究</td><td>—</td><td>每年出貨 1,000 萬台</td></tr>
       <tr><td>摩根士丹利</td><td>—</td><td>1,300 萬台人形機器人投入使用</td></tr>
     </table></div>
-    <p class="note">以上皆為預測。每一份預測都是工廠與物流業者先買。到 2035 年，長者照護大概只佔人形機器人出貨的個位數百分比，但沒有任何來源單獨估算這個數字。 <span class="tag t-syn">我們的觀點</span></p>
+    <p class="note">以上皆為預測。每一份預測都是工廠與物流業者先買。到 2035 年，長者照護大概只佔人形機器人數量的低個位數百分比，但沒有任何來源單獨估算這個數字。 <span class="tag t-syn">我們的觀點</span></p>
   </div>
 </section>
 
@@ -375,7 +413,7 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
       <div class="card accent"><h3>尊嚴</h3><p>會接觸人體的機器人，必須和照護人員一起設計，而不是替他們設計。照護人員最重視的是經營關係的時間，而不是做事的速度。</p></div>
       <div class="card warm"><h3>監控</h3><p>環境感測是近期最有用的技術，也是最侵入隱私的技術。影像與健康資料應在家中的裝置上處理。使用遠端操控的機器人時，陌生人可以看見家裡的狀況，因此取得同意與留存紀錄非常重要。</p></div>
       <div class="card gold"><h3>誠實的陪伴者</h3><p>AI 陪伴裝置會讓人產生依戀。它們應該隨時表明自己是機器，也絕不能為了提高使用黏著度而假裝成人與人的關係。歐盟 AI 法案的透明度規則自 2026 年 8 月起適用。</p></div>
-      <div class="card"><h3>工作機會</h3><p>證據顯示，2035 年前不太會出現大規模失業。一項 NBER 研究發現，導入機器人的日本照護機構反而多了 3–8% 的員工。真正的風險是技能退化，以及對員工更嚴密的監控。</p></div>
+      <div class="card"><h3>工作機會</h3><p>證據顯示，2035 年前不太會出現大規模失業。一項 NBER 研究發現，導入機器人的日本照護機構員工人數反而<em>多出</em> 3–8%。真正的風險是技能退化，以及對員工更嚴密的監控。</p></div>
     </div>
   </div>
 </section>
@@ -441,6 +479,26 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
           <li><strong>安全移位是尚未有人拿下的大獎。</strong>目前還沒有人證明，在真實住家中、以家庭負擔得起的價格，做到跌倒後扶起、移位或協助洗澡。</li>
         </ol>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- GENERAL COMMENTS -->
+<section id="talk">
+  <div class="wrap">
+    <div class="kicker">加入對話</div>
+    <h2>您的經驗很重要</h2>
+    <p class="lead">您正在照顧父母、從事照護工作，或正在規劃自己的晚年嗎？告訴我們您對長者照護未來的看法。</p>
+    <div class="cm-grid">
+      <form class="cm-form" novalidate>
+        <label>您的姓名 <input name="name" maxlength="60" autocomplete="name" required></label>
+        <label>您的留言 <textarea name="text" maxlength="2000" required></textarea></label>
+        <div class="cm-hp" aria-hidden="true"><label>網站 <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="btn btn-primary" type="submit">送出留言</button>
+        <p class="cm-status" role="status" aria-live="polite"></p>
+        <p class="cm-note">留言經審核後才會顯示。請勿填寫電話、地址或個人健康資訊。</p>
+      </form>
+      <div class="cm-list" aria-label="留言"></div>
     </div>
   </div>
 </section>
@@ -530,5 +588,6 @@ footer{padding:40px 0;font-size:.85rem;color:var(--muted);border-top:1px solid v
   </div>
 </footer>
 
+<script type="module" src="/community/community.js"></script>
 </body>
 </html>

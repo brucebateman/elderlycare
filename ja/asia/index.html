@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>誰が介護を担うのか — 2030年、アジアのフィジカルAIと高齢者ケア</title>
+<meta name="description" content="東アジアの人口急減とフィジカルAIの交差点を扱う、政策・スタートアップ向けレポート。今すぐ行動すべき意思決定者のために。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=IBM+Plex+Mono:wght@400;500;600&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/asia/style.css">
+<!--lang-switch--><style id="lang-switch-css">.lang-switch{display:inline-flex;flex:none;border:1px solid var(--amber);border-radius:6px;overflow:hidden;margin-left:1.25rem;font-size:13px;font-weight:600;line-height:1}.lang-switch a{padding:10px 9px;color:var(--amber);text-decoration:none;white-space:nowrap}.lang-switch a+a{border-left:1px solid var(--amber)}.lang-switch a[aria-current]{background:var(--amber);color:var(--black)}html[lang^="zh"] body,html[lang^="ja"] body{word-break:normal;line-break:strict}html[lang^="zh"] .eyebrow,html[lang^="zh"] small{letter-spacing:.04em}@media (max-width:640px){.nav-inner{gap:.75rem}.lang-switch{margin-left:auto}}@media (max-width:420px){.nav-brand{letter-spacing:.05em;font-size:.68rem;white-space:normal}.lang-switch a{padding:10px 7px}}html[lang="ja"]{--serif:"Playfair Display","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;--sans:"DM Sans","Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;--mono:"IBM Plex Mono","Noto Sans JP",monospace}html[lang="ja"] .hero-title{font-size:clamp(2.6rem,7.5vw,6rem);line-height:1.15;word-break:keep-all}html[lang="ja"] :is(.imm-row,.cc-fact) .mono{white-space:nowrap}html[lang="ja"] .section-title{line-height:1.2}html[lang="ja"] :is(em,blockquote,.imm-verdict,.band-inner span){font-style:normal}html[lang="ja"] :is(.hero-eyebrow,.nav-brand,.hero-cta,.action-tag){letter-spacing:.06em}</style><link rel="alternate" hreflang="en" href="https://www.elderlycare.io/asia/"><link rel="alternate" hreflang="zh-Hant" href="https://www.elderlycare.io/zh/asia/"><link rel="alternate" hreflang="ja" href="https://www.elderlycare.io/ja/asia/"><link rel="alternate" hreflang="x-default" href="https://www.elderlycare.io/asia/"><!--/lang-switch--></head>
+<body>
+<div style="background:#1d2321;color:#f3efe8;font:14px/1.5 sans-serif;padding:10px 20px;text-align:center;position:fixed;bottom:0;left:0;right:0;z-index:1000;border-top:1px solid #3a4441">このページは <a href="/ja/" style="color:#8fc7b5;font-weight:600">ElderlyCare.io</a> の一部で、最初に作成したアジア版レポート（2026年半ば）です。出生率と労働力の主な数字は2026年11月に更新しました。 <a href="/ja/" style="color:#8fc7b5">← メインサイト</a></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-inner">
+    <div class="nav-brand">長寿ブリーフ</div>
+    <ul class="nav-links">
+      <li><a href="#crisis">危機</a></li>
+      <li><a href="#immigration">外国人材</a></li>
+      <li><a href="#robots">ロボットの現状</a></li>
+      <li><a href="#vision2030">2030年の姿</a></li>
+      <li><a href="#market">市場</a></li>
+      <li><a href="#action">今すぐ行動</a></li>
+    </ul><!--lang-switch--><div class="lang-switch" role="group" aria-label="言語" id="lang-switch"><a href="/asia/" hreflang="en" lang="en" aria-label="English">EN</a><a href="/zh/asia/" hreflang="zh-Hant" lang="zh-Hant" aria-label="繁體中文">中文</a><a href="/ja/asia/" hreflang="ja" lang="ja" aria-label="日本語" aria-current="page">日本語</a></div><!--/lang-switch-->
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">政策・スタートアップ向けレポート · 東アジア · 2026–2035</div>
+    <h1 class="hero-title">
+      <span class="line1">あなたが</span>
+      <span class="line2">老いたとき、</span>
+      <span class="line3"><em>誰が</em><br>支えて<br>くれるのか</span>
+    </h1>
+    <div class="hero-subtitle">アジアの出生率は崩れ落ちた。外国人材の受け入れだけでは、その穴を埋められない。規模を広げられる答えは、新世代のフィジカルAIだけだ。</div>
+    <div class="hero-stats">
+      <div class="hstat">
+        <div class="hstat-num" data-target="0.695" data-decimals="3" data-prefix="" data-suffix="">0.695</div>
+        <div class="hstat-label">台湾の合計特殊出生率 2025年<br><span>世界最低（内政部）</span></div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-num" data-target="570000" data-decimals="0" data-prefix="" data-suffix="">0</div>
+        <div class="hstat-label">日本で追加で必要な介護職員<br><span>2040年度まで（厚生労働省）</span></div>
+      </div>
+      <div class="hstat">
+        <div class="hstat-num" data-target="416" data-decimals="0" data-prefix="" data-suffix="億ドル">0億ドル</div>
+        <div class="hstat-label">アジア太平洋のフィジカルAI<br><span>高齢者ケアの市場規模（2035年）</span></div>
+      </div>
+    </div>
+    <a href="#crisis" class="hero-cta">レポートを読む ↓</a>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- SECTION INTRO BAND -->
+<div class="band band-amber">
+  <div class="band-inner">
+    <span>3つの国、同じ人口の崖。介護する人の手は足りない。フィジカルAIを導入するなら、今だ。</span>
+  </div>
+</div>
+
+<!-- THE CRISIS -->
+<section id="crisis" class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">01</div>
+      <h2 class="section-title">人口の<br>非常事態</h2>
+      <p class="section-lead">台湾、日本、韓国の人口は、どの政策も食い止められなかった速さで減っている。2035年に必要な介護人材は、そもそも存在しない。</p>
+    </div>
+
+    <div class="tfr-table-wrap reveal">
+      <div class="table-title">国別の合計特殊出生率：数字で見る急落</div>
+      <div class="tfr-bar-chart" id="tfrChart">
+        <!-- Rendered by JS -->
+      </div>
+      <div class="table-note">2024年の公式値。2025年は台湾0.695、韓国0.80、日本1.14。人口置換水準は2.1。この線を下回る国は、いずれ人口が減っていく。出典：韓国統計庁、日本の厚生労働省、台湾内政部、Eurostat、米国CDC NCHS、中国国家統計局、国連経済社会局。</div>
+    </div>
+
+    <div class="cards-3 reveal">
+      <div class="country-card card-tw">
+        <div class="cc-flag">🇹🇼</div>
+        <div class="cc-name">台湾</div>
+        <div class="cc-tfr">0.695</div>
+        <div class="cc-label">2025年の合計特殊出生率（内政部）。2024年の0.885から過去最大の落ち込みで、現在は世界最低</div>
+        <div class="cc-facts">
+          <div class="cc-fact"><span class="mono">1984年</span> 人口置換水準を下回る</div>
+          <div class="cc-fact"><span class="mono">60–75 m²</span> 新築マンションの平均面積</div>
+          <div class="cc-fact"><span class="mono">16倍</span> 台北の住宅価格の年収倍率</div>
+          <div class="cc-fact"><span class="mono">約21.2万人</span> 住み込みの外国人介護労働者（2026年6月）</div>
+        </div>
+      </div>
+      <div class="country-card card-jp">
+        <div class="cc-flag">🇯🇵</div>
+        <div class="cc-name">日本</div>
+        <div class="cc-tfr">1.14</div>
+        <div class="cc-label">2025年の合計特殊出生率。10年連続で過去最低を更新。日本人の出生数は671,236人。</div>
+        <div class="cc-facts">
+          <div class="cc-fact"><span class="mono">1974年</span> 人口置換水準を下回る</div>
+          <div class="cc-fact"><span class="mono">34 m²</span> 東京の賃貸住宅の平均面積</div>
+          <div class="cc-fact"><span class="mono">48</span> 現役世代100人あたりの高齢者数（現在）</div>
+          <div class="cc-fact"><span class="mono">57万人</span> 2040年度までに追加で必要な介護職員</div>
+        </div>
+      </div>
+      <div class="country-card card-kr">
+        <div class="cc-flag">🇰🇷</div>
+        <div class="cc-name">韓国</div>
+        <div class="cc-tfr">0.80</div>
+        <div class="cc-label">2025年の合計特殊出生率。30代女性が主導し、2年連続で上昇（0.72 → 0.75 → 0.80）。</div>
+        <div class="cc-facts">
+          <div class="cc-fact"><span class="mono">1984年</span> 人口置換水準を下回る</div>
+          <div class="cc-fact"><span class="mono">19倍</span> ソウルの住宅価格の年収倍率</div>
+          <div class="cc-fact"><span class="mono">月1,200ドル</span> 子ども1人あたりの平均塾費用</div>
+          <div class="cc-fact"><span class="mono">25.4万人</span> 2025年の出生数。2021年以降で最多</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dependency-section reveal">
+      <h3 class="subsection-title">老年従属人口指数の崖</h3>
+      <p class="subsection-body">老年従属人口指数は、現役世代100人に対する65歳以上の高齢者の人数を示す。これが40を超えると、公的介護を支える税基盤は持続できないほど圧迫され始める。日本はすでにこの線を越えた。台湾と韓国も2030年までに越える。</p>
+      <div class="dep-bars" id="depBars">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <div class="pull-quote reveal">
+      <blockquote>「日本だけを見ても、介護人材の不足は、国内の働き手の拡大、外国人材の受け入れ、生産性の向上を現実的にどう組み合わせても埋められない規模だ。これこそ、フィジカルAIにとっての根本的な市場機会である。」</blockquote>
+      <cite>— Physical AI &amp; Elderly Care in Asia、Omdia 2026</cite>
+    </div>
+
+    <div class="crisis-context reveal">
+      <h3 class="subsection-title">出生促進策はなぜ失敗したのか</h3>
+      <div class="context-grid">
+        <div class="context-item">
+          <div class="context-icon">💰</div>
+          <div class="context-text">
+            <strong>2,000億ドルを投入</strong> 韓国は2006年以降、出生促進策に推定2,000億ドルを費やした。1人あたりでは史上最も高額な少子化対策である。それでも出生率は下がり続けた。
+          </div>
+        </div>
+        <div class="context-item">
+          <div class="context-icon">🏠</div>
+          <div class="context-text">
+            <strong>最大の要因は住宅</strong> ソウルの中位価格のマンションは、2022年に年収の19.3倍に達した。若い夫婦には家庭を持つ余裕がない。現金給付では、この計算は変わらない。
+          </div>
+        </div>
+        <div class="context-item">
+          <div class="context-icon">📚</div>
+          <div class="context-text">
+            <strong>教育の罠</strong> 韓国の家庭は、子ども1人の塾費用に平均で月1,200ドルを使う。合理的な反応は、子どもを減らすことだ。文化の変化は、政策の変化より何十年も先を行く。
+          </div>
+        </div>
+        <div class="context-item">
+          <div class="context-icon">👩‍💼</div>
+          <div class="context-text">
+            <strong>仕事と育児の隔たり</strong> 3カ国すべてで、女性の大学卒業率は男性を上回った。しかし、働く母親を支える職場の仕組みは一世代遅れている。
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMMIGRATION -->
+<section id="immigration" class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">02</div>
+      <h2 class="section-title">外国人材だけでは<br>なぜ足りないのか</h2>
+      <p class="section-lead">算数は容赦がない。受け入れを3倍にしても、数十万人規模の専門的な介護人材の不足は埋まらない。</p>
+    </div>
+
+    <div class="imm-comparison reveal">
+      <div class="imm-card">
+        <div class="imm-country">🇯🇵 日本</div>
+        <div class="imm-program">特定技能（SSW）</div>
+        <div class="imm-data">
+          <div class="imm-row"><span>2029年3月までの受け入れ上限（全分野）</span><span class="mono">約805,000人</span></div>
+          <div class="imm-row"><span>特定技能の在留者（2025年末）</span><span class="mono">約390,000人</span></div>
+          <div class="imm-row"><span>EPAによる介護分野の受け入れ人数（2008–2023年）</span><span class="mono">6,000人未満</span></div>
+          <div class="imm-row"><span>2040年度までに追加で必要な介護職員</span><span class="mono amber">570,000人</span></div>
+        </div>
+        <div class="imm-verdict">EPAの語学要件は、日本語能力試験N2–N3相当。これだけで、実質的な応募者はほぼゼロまで減る。</div>
+      </div>
+      <div class="imm-card">
+        <div class="imm-country">🇰🇷 韓国</div>
+        <div class="imm-program">雇用許可制（EPS）</div>
+        <div class="imm-data">
+          <div class="imm-row"><span>年間受け入れ枠（全分野）</span><span class="mono">5万–11万人</span></div>
+          <div class="imm-row"><span>制度の設計</span><span class="mono">循環型のみ</span></div>
+          <div class="imm-row"><span>永住への道</span><span class="mono amber">なし</span></div>
+          <div class="imm-row"><span>2035年の介護人材の不足数</span><span class="mono amber">未確認</span></div>
+        </div>
+        <div class="imm-verdict">雇用許可制は、定住ではなく入れ替わりを前提に作られている。私たちの見解では、制度を設計し直さない限り、韓国はこの制度で介護人材を確保できない。（以前ここに載せていた純移民数の推定は、確認できなかったため削除した。）</div>
+      </div>
+      <div class="imm-card">
+        <div class="imm-country">🇹🇼 台湾</div>
+        <div class="imm-program">外国人家庭介護労働者制度</div>
+        <div class="imm-data">
+          <div class="imm-row"><span>住み込みの外国人介護労働者（2026年6月）</span><span class="mono">約212,000人</span></div>
+          <div class="imm-row"><span>インドネシア出身の割合（2024年）</span><span class="mono">約77%</span></div>
+          <div class="imm-row"><span>2030年の需要に対する充足率</span><span class="mono amber">約15%</span></div>
+          <div class="imm-row"><span>1日の労働時間（一般的な例）</span><span class="mono">16時間以上</span></div>
+        </div>
+        <div class="imm-verdict">台湾の制度は最も現実的だ。しかし、インドネシアやフィリピンも高齢化が進んでいる。需要がピークを迎える前に、供給は頭打ちになりつつある。</div>
+      </div>
+    </div>
+
+    <div class="math-box reveal">
+      <div class="math-title">受け入れ人数の計算</div>
+      <div class="math-content">
+        <p>日本で追加で必要な57万人の介護職員を外国人材だけで満たすには、多くの都市の人口を上回る規模の人材を採用し、約15年で育てなければならない。しかも、介護技能、日本語、文化への理解が必要だ。ひとつの職種でこれを成し遂げた例は、人類の歴史上どこにもない。</p>
+        <p>外国人材の受け入れは必要であり、価値がある。ただ、人口の計算が求める規模には届かない。フィジカルAIは受け入れの代わりではない。人口規模で機能しうる唯一の解決策である。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROBOT ECOSYSTEM -->
+<section id="robots" class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">03</div>
+      <h2 class="section-title">ロボットの<br>現在地</h2>
+      <p class="section-lead">6種類のフィジカルAIが、ひとつの介護プラットフォームへと収束しつつある。成熟度、AIの技術構成、導入時期はそれぞれ異なる。</p>
+    </div>
+
+    <div class="maturity-legend reveal">
+      <div class="ml-item"><span class="dot dot-deployed"></span>大規模に導入済み</div>
+      <div class="ml-item"><span class="dot dot-commercial"></span>商用化の初期</div>
+      <div class="ml-item"><span class="dot dot-pilot"></span>実証段階</div>
+      <div class="ml-item"><span class="dot dot-research"></span>研究・商用化前</div>
+    </div>
+
+    <div class="robot-grid reveal">
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">🧹</div>
+          <div class="robot-meta">
+            <div class="robot-name">清掃と衛生</div>
+            <div class="robot-maturity"><span class="dot dot-deployed"></span>大規模に導入済み</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>iRobot、Roborock、UVD Robotsは、手の届く価格なら消費者に受け入れられることを示した。UV-C除菌ロボットは院内感染率を測定可能なほど下げる。高齢者ケアでは臨床的に意味のある効果だ。</p>
+          <div class="robot-tech">
+            <div class="tech-tag">LiDAR SLAM</div>
+            <div class="tech-tag">RGB-Dビジョン</div>
+            <div class="tech-tag">エッジAI</div>
+          </div>
+          <div class="robot-relevance">日本では、すでに15%以上の世帯が床掃除ロボットを持っている。免疫力の低下した一人暮らしの高齢者にとって、これは便利グッズではなく健康を守る手段である。</div>
+        </div>
+      </div>
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">🍱</div>
+          <div class="robot-meta">
+            <div class="robot-name">調理と栄養</div>
+            <div class="robot-maturity"><span class="dot dot-pilot"></span>実証段階</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>業務用の調理ロボット（Miso Robotics、鈴茂器工、コネクテッドロボティクス）は、日本のコンビニチェーンで導入されている。療養食に対応した家庭用調理ロボットは、まだ実現していない。</p>
+          <div class="robot-tech">
+            <div class="tech-tag">6自由度アーム</div>
+            <div class="tech-tag">力・トルクセンシング</div>
+            <div class="tech-tag">食品認識AI</div>
+          </div>
+          <div class="robot-relevance">食材、食感、容器の組み合わせが無限にある「ロングテール問題」が、未解決の核心だ。LLMによる作業計画と、より優れた操作能力の組み合わせが解決への道となる。</div>
+        </div>
+      </div>
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">🦾</div>
+          <div class="robot-meta">
+            <div class="robot-name">移動と身体介助</div>
+            <div class="robot-maturity"><span class="dot dot-pilot"></span>実証段階</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>CYBERDYNEの外骨格HALは日本とドイツで承認され、260以上の施設で神経疾患のリハビリに使われている。理化学研究所のROBEARは患者の抱え上げを実演したが、商用化には至っていない。</p>
+          <div class="robot-tech">
+            <div class="tech-tag">空気圧アクチュエーター</div>
+            <div class="tech-tag">生体信号の検出</div>
+            <div class="tech-tag">ソフトロボティクス</div>
+          </div>
+          <div class="robot-relevance">転倒した人を抱え起こすことは、消費者が買える価格ではまだ実現していない。介護ロボットの分野で最も緊急性が高く、最も難しい課題だ。</div>
+        </div>
+      </div>
+
+      <div class="robot-card robot-card-highlight">
+        <div class="robot-header">
+          <div class="robot-icon">🔍</div>
+          <div class="robot-meta">
+            <div class="robot-name">見守りと安全</div>
+            <div class="robot-maturity"><span class="dot dot-deployed"></span>大規模に導入済み</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>セコムは日本で50万世帯以上の高齢者宅を見守っている。管理された環境では、転倒検知の精度は95%を超える。ミリ波レーダーはカメラなしで見守れるため、アジア市場でもプライバシーを守れる。</p>
+          <div class="robot-tech">
+            <div class="tech-tag">ミリ波レーダー</div>
+            <div class="tech-tag">異常検知AI</div>
+            <div class="tech-tag">ジオフェンシング</div>
+          </div>
+          <div class="robot-relevance">一人暮らしの高齢者の転倒では、30%以上が1時間以上床に倒れたままになる。検知は解決済みだ。次の最前線は、安全な自律対応である。</div>
+        </div>
+      </div>
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">🤝</div>
+          <div class="robot-meta">
+            <div class="robot-name">コンパニオンと感情AI</div>
+            <div class="robot-maturity"><span class="dot dot-commercial"></span>商用化の初期</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>パロは臨床的に検証され、欧州で医療機器として認証を受け、6,000以上の施設に導入されている。ElliQはLLMを使って毎日の会話を続け、自己申告による孤独感スコアを測定可能なほど下げる。</p>
+          <div class="robot-tech">
+            <div class="tech-tag">LLM会話</div>
+            <div class="tech-tag">感情認識</div>
+            <div class="tech-tag">長期記憶</div>
+          </div>
+          <div class="robot-relevance">孤独による死亡リスクは、1日15本の喫煙に匹敵する。これは癒やしグッズではなく、成果が実証された臨床的な介入である。</div>
+        </div>
+      </div>
+
+      <div class="robot-card">
+        <div class="robot-header">
+          <div class="robot-icon">📡</div>
+          <div class="robot-meta">
+            <div class="robot-name">テレプレゼンスと家族</div>
+            <div class="robot-maturity"><span class="dot dot-commercial"></span>商用化の初期</div>
+          </div>
+        </div>
+        <div class="robot-body">
+          <p>Double Robotics、OhmniLabs、Temi。移動型テレプレゼンスは、都市に出た子ども世代と故郷に残る高齢の親との距離を縮める。都市化が進むアジアでは特に重要だ。</p>
+          <div class="robot-tech">
+            <div class="tech-tag">自律走行</div>
+            <div class="tech-tag">HD映像</div>
+            <div class="tech-tag">遠隔プレゼンス</div>
+          </div>
+          <div class="robot-relevance">このカテゴリーは多機能プラットフォームに統合されていく。今日の「車輪付きの画面」が、2030年には話し相手と介護を兼ねるロボットになる。</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="converge-block reveal">
+      <h3 class="subsection-title">収束の構想：エッジサーバーとしての家</h3>
+      <p class="subsection-body">行き着く先は、6台の別々のロボットではない。知的な環境の中で働く、ひとつの統合プラットフォームだ。家そのものがエッジサーバーになり、あらゆるセンサー、家電、通信機器をローカルAIが連携させて、暮らす高齢者を絶え間なく支える。</p>
+      <div class="home-diagram">
+        <div class="home-center">
+          <div class="home-icon">🏠</div>
+          <div class="home-label">AIが連携する<br>エッジ環境</div>
+        </div>
+        <div class="home-spokes">
+          <div class="spoke"><div class="spoke-icon">🤖</div><div class="spoke-label">ヒューマノイドロボット</div></div>
+          <div class="spoke"><div class="spoke-icon">📊</div><div class="spoke-label">健康モニタリング</div></div>
+          <div class="spoke"><div class="spoke-icon">💊</div><div class="spoke-label">服薬管理</div></div>
+          <div class="spoke"><div class="spoke-icon">👨‍👩‍👧</div><div class="spoke-label">家族ポータル</div></div>
+          <div class="spoke"><div class="spoke-icon">🛒</div><div class="spoke-label">買い物と用事</div></div>
+          <div class="spoke"><div class="spoke-icon">🏥</div><div class="spoke-label">遠隔医療の接続</div></div>
+          <div class="spoke"><div class="spoke-icon">🛡️</div><div class="spoke-label">安全アラート</div></div>
+          <div class="spoke"><div class="spoke-icon">🧠</div><div class="spoke-label">認知症の支援</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2030 VISION -->
+<section id="vision2030" class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">04</div>
+      <h2 class="section-title">2030年の<br>姿</h2>
+      <p class="section-lead">フィジカルAIに支えられた高齢者の1日は、2030年にはどうなっているのか。そして、それを実現するには何が必要なのか。</p>
+    </div>
+
+    <div class="day-in-life reveal">
+      <div class="dil-header">ある1日：台北、2030年</div>
+      <div class="dil-subtitle">陳さん（女性）、81歳。65 m²のマンションで一人暮らし。軽い高血圧があり、物忘れが始まっている。</div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-time">06:45</div>
+          <div class="tl-content">
+            <div class="tl-title">やさしい目覚めと体調チェック</div>
+            <div class="tl-body">環境センサーが、体の動きから陳さんの目覚めを検知する。部屋がゆっくり明るくなる。コンパニオンが名前を呼んで挨拶し、夜間の血圧と血中酸素の推移を確認し、今晩娘から電話があることを伝える。</div>
+            <div class="tl-tech">ミリ波レーダー · 常時健康AI · 長期記憶</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">07:30</div>
+          <div class="tl-content">
+            <div class="tl-title">朝食と服薬</div>
+            <div class="tl-body">小型の調理アシスタントが、循環器の医師が決めた食事条件に沿っておかゆを用意している。減塩で、クリニックから同期された最新の検査結果に合わせてある。服薬支援機が朝の薬を確認し、陳さんも声で答える。</div>
+            <div class="tl-tech">食事AI · 電子カルテ連携 · 生体認証</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">09:15</div>
+          <div class="tl-content">
+            <div class="tl-title">朝の運動</div>
+            <div class="tl-body">移動型プラットフォームが、理学療法士の考えた座位の体操を案内する。コンピュータービジョンで関節の可動域を見守り、左肩の動きが先月より8%改善したことを記録する。担当の理学療法士にも短い報告を送る。</div>
+            <div class="tl-tech">姿勢推定AI · 遠隔医療連携 · 経過の記録</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">14:00</div>
+          <div class="tl-content">
+            <div class="tl-title">予期せぬ瞬間</div>
+            <div class="tl-body">陳さんが浴室で足を滑らせる。ミリ波レーダーが300ミリ秒以内に転倒を検知する。コンパニオンロボットが浴室の入り口へ向かう。意識ははっきりしている。ロボットは腕を差し出して体を支え、まず床に座らせ、それから浴室用の椅子へと導きながら、けがの兆候がないかを確かめる。娘には動画の要約で知らせる。救急車は必要ない。</div>
+            <div class="tl-tech">転倒検知 · 重さを支えられる移動アーム · けがの評価AI · 家族への通知</div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-time">17:30</div>
+          <div class="tl-content">
+            <div class="tl-title">家族との通話、そして夜</div>
+            <div class="tl-body">コンパニオンの画面いっぱいに娘の顔が映る。2人は40分話す。そのあと陳さんは、転んだことが不安だとロボットに打ち明ける。ロボットはその気持ちを正面から受け止め、出来事を事実に沿って振り返り、翌朝に地域の看護師による短い訪問を手配する。</div>
+            <div class="tl-tech">テレプレゼンス · 感情AI · エスカレーション管理</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="deployment-timeline reveal">
+      <h3 class="subsection-title">導入のスケジュール：2026–2035年</h3>
+      <div class="dt-phases">
+        <div class="dt-phase">
+          <div class="dt-range">2026–2028</div>
+          <div class="dt-name">見守りとコンパニオンの波</div>
+          <div class="dt-desc">LLMを使ったコンパニオンロボット、環境型の健康ネットワーク、スマートな服薬管理。政府の補助による公的施設への導入が、設置台数と次世代システムの学習データを生む。</div>
+          <div class="dt-price">1台の価格：3,000–12,000ドル</div>
+          <div class="dt-who">主導する企業：セコム、Intuition Robotics、ElliQの後継機、Amazon Astro第2世代</div>
+        </div>
+        <div class="dt-phase">
+          <div class="dt-range">2028–2031</div>
+          <div class="dt-name">軽作業ロボット</div>
+          <div class="dt-desc">片腕を備えた小型の移動ロボットが、物の運搬、食事の補助、浴室の見守りを担う。家庭への導入は、高所得世帯と政府の事業から始まる。</div>
+          <div class="dt-price">1台の価格：8,000–25,000ドル</div>
+          <div class="dt-who">主導する企業：トヨタHSRの後継機、1X TechnologiesのNEO、Fourier GR-1の家庭向けモデル</div>
+        </div>
+        <div class="dt-phase dt-phase-frontier">
+          <div class="dt-range">2031–2035</div>
+          <div class="dt-name">身体介助の地平</div>
+          <div class="dt-desc">移乗、入浴の補助、転倒後の抱え起こしができる多機能プラットフォームが、規制当局の承認を受け、商用導入が始まる。施設から始まり、介護度の高い在宅ケアへと広がる。</div>
+          <div class="dt-price">1台の価格：20,000–50,000ドル（完全なヒューマノイド）</div>
+          <div class="dt-who">主導する企業：未定。この競争にまだ勝者はいない</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="constraint-block reveal">
+      <h3 class="subsection-title">誰も設計に織り込んでいない制約</h3>
+      <p class="subsection-body">現在のヒューマノイドは工場の床に合わせて設計されている。アジアの住まいは工場ではない。</p>
+      <div class="constraint-table">
+        <div class="ct-header">
+          <div>項目</div>
+          <div>東京の住戸（平均）</div>
+          <div>ヒューマノイド（一般的）</div>
+          <div>課題</div>
+        </div>
+        <div class="ct-row">
+          <div>床面積</div><div class="mono">34 m²</div><div class="mono">動作に3–5 m²が必要</div><div class="amber-text">深刻な制約</div>
+        </div>
+        <div class="ct-row">
+          <div>廊下の幅</div><div class="mono">75–90 cm</div><div class="mono">本体60–80 cm＋余裕</div><div class="amber-text">ぎりぎり</div>
+        </div>
+        <div class="ct-row">
+          <div>玄関の段差</div><div class="mono">10–20 cm</div><div class="mono">越えられる段差は2–5 cm</div><div class="amber-text">住宅の改修が必要</div>
+        </div>
+        <div class="ct-row">
+          <div>畳</div><div class="mono">柔らかく沈む</div><div class="mono">硬い床を前提に設計</div><div class="amber-text">損傷のおそれ</div>
+        </div>
+        <div class="ct-row">
+          <div>ロボットの高さ</div><div class="mono">天井高230–240 cm</div><div class="mono">ロボット160–180 cm</div><div class="green-text">対応可能</div>
+        </div>
+      </div>
+      <p class="subsection-body" style="margin-top:2rem">アジアの高齢者ケア市場で勝つのは、欧米の工場用ヒューマノイドを手直しする企業ではない。幅の狭い移動機構、畳に対応した柔らかい足、モジュール式の作業構成、高齢者向けに調整した音声優先の操作を備えた、専用のプラットフォームを設計する企業だ。</p>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET -->
+<section id="market" class="section">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">05</div>
+      <h2 class="section-title">市場の<br>機会</h2>
+      <p class="section-lead">アジア太平洋の市場規模は2035年に416億ドル。先行者にとっての好機は今だ。需要を最も強く引っ張るのは政府調達になる。</p>
+    </div>
+
+    <div class="market-chart-wrap reveal">
+      <div class="mc-title">アジア太平洋のフィジカルAI高齢者ケア市場規模、分野別（10億ドル）</div>
+      <div class="market-bars" id="marketBars">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <div class="players-section reveal">
+      <h3 class="subsection-title">主要企業と競争の構図</h3>
+      <div class="players-grid">
+        <div class="player-card player-japan">
+          <div class="player-country">日本</div>
+          <div class="player-list">
+            <div class="player-item"><strong>CYBERDYNE</strong>：外骨格HAL、臨床承認済み</div>
+            <div class="player-item"><strong>トヨタ</strong>：HSR、T-HR3。経済産業省の方針と一致</div>
+            <div class="player-item"><strong>パナソニック</strong>：スマート入浴、介護ベッド</div>
+            <div class="player-item"><strong>セコム</strong>：在宅見守りの契約50万件以上</div>
+            <div class="player-item"><strong>ソフトバンクロボティクス</strong>：Pepper、施設への導入</div>
+          </div>
+        </div>
+        <div class="player-card player-korea">
+          <div class="player-country">韓国</div>
+          <div class="player-list">
+            <div class="player-item"><strong>Hyundai Robotics</strong>：Boston Dynamicsとの統合</div>
+            <div class="player-item"><strong>Samsung</strong>：Bot Chef、スマートホームのエコシステム</div>
+            <div class="player-item"><strong>LG</strong>：サービスロボット群、CLOiプラットフォーム</div>
+            <div class="player-item"><strong>KIRIA</strong>：政府の認証と補助制度</div>
+          </div>
+        </div>
+        <div class="player-card player-global">
+          <div class="player-country">世界の挑戦者</div>
+          <div class="player-list">
+            <div class="player-item"><strong>Fourier Intelligence（中国）</strong>：GR-1、リハビリとケアに特化</div>
+            <div class="player-item"><strong>Unitree（中国）</strong>：H1／G1、大幅な低コスト化</div>
+            <div class="player-item"><strong>1X Technologies（ノルウェー）</strong>：NEO、家庭用ヒューマノイド</div>
+            <div class="player-item"><strong>Intuition Robotics（イスラエル）</strong>：ElliQ、介護事業者との提携</div>
+            <div class="player-item"><strong>Figure AI（米国）</strong>：基盤モデルを軸とする手法</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="china-block reveal">
+      <div class="china-title">⚠️ 中国という要因：同じ人口危機を抱えるロボット分野の競争相手</div>
+      <div class="china-content">
+        <div class="china-stat">
+          <div class="china-num">4億人</div>
+          <div class="china-label">2035年の中国の60歳以上人口</div>
+        </div>
+        <div class="china-stat">
+          <div class="china-num">1.09</div>
+          <div class="china-label">中国の公式な合計特殊出生率、2022年（実際はさらに低い可能性）</div>
+        </div>
+        <div class="china-text">
+          <p>中国も独自の人口危機に直面している。その一因は、1980–2015年に実施された一人っ子政策だ。この国内の圧力がヒューマノイドへの国家投資を加速させ、欧米の同等品より50–70%安いプラットフォーム（Unitree、Fourier）を生み出している。</p>
+          <p>台湾、日本、韓国にとって、自国市場への中国製介護ロボットの導入は、データ主権への懸念を招く。介護ロボットが生み出すのは、健康状態、家の間取り、家族関係といった極めて私的なデータだ。それが国外のクラウドサーバーに流れることは現実の地政学的リスクであり、認証制度のあり方にも影響を与えている。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="barriers-section reveal">
+      <h3 class="subsection-title">導入の壁と、その越え方</h3>
+      <div class="barriers-grid">
+        <div class="barrier">
+          <div class="barrier-name">コスト</div>
+          <div class="barrier-current">介護ができるヒューマノイドは3万–15万ドル（2026年）</div>
+          <div class="barrier-path">→ 量産化とアクチュエーターの汎用品化により、2032–2034年に8,000–15,000ドルへ。それまでの差は、政府による費用の一部負担で埋める。</div>
+        </div>
+        <div class="barrier">
+          <div class="barrier-name">利用者の信頼</div>
+          <div class="barrier-current">最初は懐疑的。特に70歳以上</div>
+          <div class="barrier-path">→ 2–4週間の支援付きの試用で、受け止め方は一貫して好転する。公的施設での試用プログラムを義務づけ、成果に語らせよう。</div>
+        </div>
+        <div class="barrier">
+          <div class="barrier-name">規制当局の承認</div>
+          <div class="barrier-current">新しい医療機器の区分では3–7年</div>
+          <div class="barrier-path">→ 今すぐ規制当局と対話し、分類の枠組みづくりに関わる。日本の経済産業省、韓国の科学技術情報通信部、台湾の衛生福利部は、規則が固まる前にメーカーの意見を必要としている。</div>
+        </div>
+        <div class="barrier">
+          <div class="barrier-name">保守と信頼性</div>
+          <div class="barrier-current">介護ロボットの故障は、安全上の事故である</div>
+          <div class="barrier-path">→ 定額の保守契約、遠隔診断、機能を落としても安全に動く予備モード。機能だけでなく、故障を前提に設計する。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POLICY + STARTUP CALLS TO ACTION -->
+<section id="action" class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-number">06</div>
+      <h2 class="section-title">今すぐ行動：<br>政策立案者と<br>起業家へ</h2>
+      <p class="section-lead">人口の時計は、技術の完成を待ってくれない。今後3年間の決断が、2035年に誰がフィジカルAIのケアを受けられるかを決める。</p>
+    </div>
+
+    <div class="action-split reveal">
+      <div class="action-side">
+        <div class="action-tag">政策立案者へ</div>
+        <div class="action-items">
+          <div class="action-item">
+            <div class="action-num">1</div>
+            <div class="action-text">
+              <strong>今すぐ給付への道を作る。</strong> 普及を広げるには、まずフィジカルAIによる高齢者ケアを介護保険の対象にしなければならない。研究開発の補助と調達費の給付を組み合わせた、日本の経済産業省・厚生労働省の方式がひな型になる。台湾と韓国も、2–3年以内に同等の枠組みが必要だ。
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">2</div>
+            <div class="action-text">
+              <strong>固まる前に規制の分類づくりに関わる。</strong> 人の体に触れる介護ロボットには、医療機器の認証が必要になる。今すぐメーカーと協議し、適切な安全の枠組みを定めよう。3年で答えが必要な仕組みに7年の承認期間を課すことなく、安全を確保する枠組みである。
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">3</div>
+            <div class="action-text">
+              <strong>介護ロボットの認証にデータ主権を義務づける。</strong> 介護ロボットが生み出す健康と行動のデータは、考えうる限り最も機微なデータのひとつだ。国内での処理と保存を認証の条件にしよう。国民を守り、国内企業の競争力も生む。
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">4</div>
+            <div class="action-text">
+              <strong>公的な介護施設での支援付き試用に資金を出す。</strong> 証拠は一貫して、体験が受け入れにつながることを示している。自治体の高齢者施設で政府が資金を出す試用は、民間市場だけでは得られない学習データ、受容度のデータ、社会的な信頼を生む。
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="action-side">
+        <div class="action-tag">起業家と投資家へ</div>
+        <div class="action-items">
+          <div class="action-item">
+            <div class="action-num">1</div>
+            <div class="action-text">
+              <strong>工場ではなく、実際の環境に合わせて設計する。</strong> アジアの高齢者ケアで勝つのは、BMWの工場ではなく、34 m²の東京の住戸に合わせて作る企業だ。幅の狭い移動機構、畳の上を歩ける柔らかい足、音声優先の操作、50 cm未満の動作余裕。これは制約ではなく、設計の要件である。
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">2</div>
+            <div class="action-text">
+              <strong>AI学習データの堀は、今まさに築かれている。</strong> 転倒、服薬、感情の危機、移乗といった、実際の介護現場での人とロボットのやり取りを最も多く蓄積した者が、次世代の介護モデルの学習で決定的な優位に立つ。売上だけでなく、データのための導入を優先しよう。
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">3</div>
+            <div class="action-text">
+              <strong>政府調達が、規模拡大への最短の道だ。</strong> 日本の介護ロボット調達制度、韓国のKIRIA認証、台湾の「長期ケア2.0」は、お役所仕事ではなく受注への経路である。認証を取り、リストに載ろう。公共調達がもたらす数量は、消費者市場の初期需要をはるかに上回る。
+            </div>
+          </div>
+          <div class="action-item">
+            <div class="action-num">4</div>
+            <div class="action-text">
+              <strong>第3段階の身体介助の空白は、10億ドル規模の未解決課題だ。</strong> 転倒後の抱え起こし、安全な移乗、入浴介助。実際の家庭環境で、導入できる価格で実現した企業はまだない。アジアの住まいに合った安全な抱え上げを、1台2万ドル未満で実現したチームが、この市場の次の10年を制する。
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="final-quote reveal">
+      <blockquote class="final-bq">2026–2035年の間に、フィジカルAIが人間の介護者に取って代わることはない。実現するのは、人間の介護者の手が届く範囲を広げることだ。人の訪問と訪問の間に、継続的な見守り、日常の手助け、安全の確保を提供する。これは見劣りする成果ではない。高齢者が施設ではなく自宅で年を重ねることを可能にするのは、まさにこれだ。そしてそれは、調査した3つの文化すべてで、圧倒的に多くの人が望んでいることである。</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">長寿ブリーフ</div>
+    <div class="footer-sub">次の資料をもとにまとめた調査：国連経済社会局の人口推計 · 国立社会保障・人口問題研究所 · 韓国統計庁 · 台湾行政院主計総処 · Omdia Physical AI Series 2026 · IFR World Robotics Report · 日本のロボット戦略2035 · WHO 高齢化に関する世界報告書</div>
+    <div class="footer-note">このサイトは、政策とスタートアップのコミュニティに向けた公開レポートです。自由に共有してください。データは2026年半ば時点で得られる最善の推定です。予測には不確実性が伴います。</div>
+    <div class="footer-meta">オープンデータを使用 · GitHub Pages · <a href="https://github.com/brucebateman/elderlycare" target="_blank">ソースを見る</a></div>
+  </div>
+</footer>
+
+<script>window.I18N={"Taiwan":"台湾","USA":"米国","South Korea":"韓国","Japan":"日本","Italy":"イタリア","Spain":"スペイン","Germany":"ドイツ","China":"中国","Japan 2024":"日本 2024","Korea 2030↗":"韓国 2030↗","Taiwan 2030↗":"台湾 2030↗","Germany 2024":"ドイツ 2024","Japan 2040↗":"日本 2040↗","Korea 2040↗":"韓国 2040↗","USA 2040↗":"米国 2040↗","Companion & Monitor":"コンパニオン・見守り","Physical Assist":"身体介助","Smart Home / Ambient":"スマートホーム・環境","Software & Services":"ソフト・サービス","Total":"合計"};</script><script src="/asia/main.js"></script>
+</body>
+</html>
