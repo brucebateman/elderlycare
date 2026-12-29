@@ -2,6 +2,7 @@
 // Comments are stored in Firestore as "pending" and only appear once approved on /admin/.
 import { firebaseConfig, QUESTION_START_DATE, FIREBASE_SDK_VERSION } from "./config.js";
 import { QUESTIONS } from "./questions.js";
+import { LOCALE, t, localizeQuestion } from "./i18n.js";
 
 const DAY_MS = 86400000;
 const MIN_FILL_MS = 4000;        // forms submitted faster than this are treated as bots
@@ -20,7 +21,7 @@ export function questionForDayOffset(offset = 0) {
   // Before the start date, show question 1 as today's question and no archive.
   if (elapsed < 0 && offset > 0) return null;
   const date = new Date(day * DAY_MS);
-  return { ...QUESTIONS[Math.max(0, elapsed) % QUESTIONS.length], date };
+  return { ...localizeQuestion(QUESTIONS[Math.max(0, elapsed) % QUESTIONS.length]), date };
 }
 
 // ---------- Firebase (loaded only when configured) ----------
@@ -62,14 +63,14 @@ async function submit(kind, questionId, name, text) {
 }
 
 // ---------- Rendering ----------
-const fmtDate = (d) => d.toLocaleDateString(undefined, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+const fmtDate = (d) => d.toLocaleDateString(LOCALE, { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
 
 function renderList(listEl, items, emptyText) {
   listEl.replaceChildren();
   if (!items.length) {
     const p = document.createElement("p");
     p.className = "cm-empty";
-    p.textContent = emptyText;
+    p.textContent = t(emptyText);
     listEl.append(p);
     return;
   }
@@ -83,7 +84,7 @@ function renderList(listEl, items, emptyText) {
     head.append(who);
     if (c.createdAt && c.createdAt.toDate) {
       const when = document.createElement("span");
-      when.textContent = " · " + c.createdAt.toDate().toLocaleDateString();
+      when.textContent = " · " + c.createdAt.toDate().toLocaleDateString(LOCALE);
       head.append(when);
     }
     const body = document.createElement("p");
@@ -95,7 +96,7 @@ function renderList(listEl, items, emptyText) {
 
 function setStatus(form, msg, kind = "") {
   const s = form.querySelector(".cm-status");
-  s.textContent = msg;
+  s.textContent = t(msg);
   s.dataset.kind = kind;
 }
 
@@ -138,12 +139,12 @@ function wireForm(form, kind, getQuestionId, onPosted) {
 
 async function fillList(listEl, field, value, emptyText) {
   if (!configured) return renderList(listEl, [], emptyText);
-  listEl.textContent = "Loading…";
+  listEl.textContent = t("Loading…");
   try {
     renderList(listEl, await loadApproved(field, value), emptyText);
   } catch (err) {
     console.error(err);
-    listEl.textContent = "Comments could not be loaded right now.";
+    listEl.textContent = t("Comments could not be loaded right now.");
   }
 }
 

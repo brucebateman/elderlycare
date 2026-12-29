@@ -1,6 +1,6 @@
 # Comments and Question of the Day
 
-Two sections on the home page let visitors take part:
+Two sections on the home page (English, Chinese and Japanese) let visitors take part:
 
 - **Question of the day** (`#daily`): one question per day from `community/questions.js`, in order, then the list repeats. The rotation starts on `QUESTION_START_DATE` in `community/config.js` and changes at midnight UTC. The last 7 questions are listed under "Recent questions" with their answers.
 - **Join the conversation** (`#talk`): general comments about the site.
@@ -33,3 +33,5 @@ Console menu names change over time; if a step doesn't match what you see, check
 ## Editing questions
 
 Edit `community/questions.js`. Keep existing ids unchanged once live (answers are stored by id). Add new questions at the end with the next id.
+
+The Chinese and Japanese versions are in `community/i18n.js`, keyed by the same ids. When you reword or add an English question, update them there too; a question with no translation shows in English. Answers are shared across languages, so visitors to any version see every approved answer to that question in the language it was written.
